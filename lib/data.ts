@@ -34509,7 +34509,7 @@ export const PROPERTIES: Property[] = [
     "tenure": "—",
     "type": "Condo/Apartment",
     "images": [
-      "https://drive.google.com/thumbnail?id=1TezQZ5_CLv9e4jkbt1o6KLxUuE6di3U8&sz=w800"
+      "https://drive.google.com/thumbnail?id=1l1kgmHppfdCLBHB_XMF8SfVfs8m2EF0p&sz=w800"
     ]
   },
   {
@@ -34624,6 +34624,24 @@ export const PROPERTIES: Property[] = [
   },
   {
     "id": "1992",
+    "title": "Condominium",
+    "address": "Block 3, Sri Palma Villa, 71700 Mantin, Negeri Sembilan",
+    "postcode": "71700",
+    "state": "Negeri Sembilan",
+    "area": "Mantin",
+    "reservePrice": 120000,
+    "auctionDate": "29th Dec 2026 (Tue)",
+    "landArea": "—",
+    "builtUp": "1,020 sq.ft",
+    "tenure": "Leasehold",
+    "type": "Condo/Apartment",
+    "images": [
+      "https://drive.google.com/thumbnail?id=1LPK-utlXj0kgbRorQy_N7EEgLqrpcJg0&sz=w800",
+      "https://drive.google.com/thumbnail?id=1qT7os76cr1NBsTfLyZDOmHikp-7HOYOY&sz=w800"
+    ]
+  },
+  {
+    "id": "1993",
     "title": "1 Storey Terrace House",
     "address": "Jalan Desa Puteri 13 (Jalan Puteri 13), Taman Desa Puteri, 72100 Bahau, Negeri Sembilan",
     "postcode": "72100",
@@ -34641,7 +34659,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "1993",
+    "id": "1994",
     "title": "1 Storey Terrace House",
     "address": "Taman KSNS, 71300 Rembau, Negeri Sembilan",
     "postcode": "71300",
@@ -34658,7 +34676,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "1994",
+    "id": "1995",
     "title": "1 Storey Terrace House",
     "address": "Jalan Kasih Putera 6, Taman Kasih Putera, 72100 Bahau, Negeri Sembilan",
     "postcode": "72100",
@@ -34676,7 +34694,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "1995",
+    "id": "1996",
     "title": "1 Storey Terrace House",
     "address": "No. 533, Jalan BIL 17, Taman Bayu Indera Lukut, 71010 Port Dickson, Negeri Sembilan",
     "postcode": "71010",
@@ -34695,7 +34713,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "1996",
+    "id": "1997",
     "title": "2 Storey Terrace House",
     "address": "No. 62, Jalan Seremban Tiga 2, Seremban 3, 70300 Seremban, Negeri Sembilan",
     "postcode": "70300",
@@ -34712,7 +34730,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "1997",
+    "id": "1998",
     "title": "2 Storey Terrace House",
     "address": "No. 66, Jalan Tembaga 1/5, Taman Bukit Desa, 70200 Seremban, Negeri Sembilan",
     "postcode": "70200",
@@ -34729,7 +34747,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "1998",
+    "id": "1999",
     "title": "1 Storey Terrace House",
     "address": "No. 907, Jalan BIL 18, Taman Bayu Indera, Lukut, 71010 Port Dickson, Negeri Sembilan",
     "postcode": "71010",
@@ -34748,7 +34766,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "1999",
+    "id": "2000",
     "title": "2 Storey Detached House",
     "address": "No. 61, Sri Carcosa, Jalan S2 J3, Seremban 2, 70300 Seremban, Negeri Sembilan",
     "postcode": "70300",
@@ -34766,7 +34784,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2000",
+    "id": "2001",
     "title": "2 Storey Terrace House",
     "address": "No. 41, Jalan Bukit Sarimban 1, Taman Bukit Sarimban, 70400 Seremban, Negeri Sembilan",
     "postcode": "70400",
@@ -34786,7 +34804,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2001",
+    "id": "2002",
     "title": "2 Storey Terrace House",
     "address": "No. 1277, Jalan Nusa Intan 1/11, Taman Nusa Intan, 70400 Seremban, Negeri Sembilan",
     "postcode": "70400",
@@ -34804,7 +34822,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2002",
+    "id": "2003",
     "title": "2 Storey Terrace House",
     "address": "Jalan Tiara Sendayan 4/3, Taman Tiara Sendayan, 71900 Labu, Negeri Sembilan",
     "postcode": "71900",
@@ -34824,7 +34842,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2003",
+    "id": "2004",
     "title": "2 Storey Terrace House",
     "address": "No. 563, Lorongan Iringan Bayu 41/8, Precint 8, Taman Iringan Bayu, 70300 Seremban, Negeri Sembilan",
     "postcode": "70300",
@@ -34842,7 +34860,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2004",
+    "id": "2005",
     "title": "1 Storey Terrace House",
     "address": "No. 282, Jalan Matahari 11, Taman Matahari Heights Senawang, 70450, Seremban, Negeri Sembilan",
     "postcode": "70450",
@@ -34859,7 +34877,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2005",
+    "id": "2006",
     "title": "2 Storey Terrace House",
     "address": "No. 83, Jalan Sengkang 5, Taman Sengkang, 71250 Pasir Panjang, Negeri Sembilan",
     "postcode": "71250",
@@ -34878,7 +34896,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2006",
+    "id": "2007",
     "title": "2 Storey Terrace House",
     "address": "No.168, Jalan Laman Kenanga 3, Laman Kenanga, Nilai Impian, 71800 Nilai, Negeri Sembilan",
     "postcode": "71800",
@@ -34895,7 +34913,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2007",
+    "id": "2008",
     "title": "2 Storey Terrace House",
     "address": "No. 107, Jalan BSS 1/3C, Bandar Seremban Selatan, 71450 Seremban, Negeri Sembilan",
     "postcode": "71450",
@@ -34912,7 +34930,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2008",
+    "id": "2009",
     "title": "1 Storey Semi Detached House",
     "address": "No. 169, Lorong Iringan Bayu 38/6, Precint 8, Taman Iringan Bayu, 70300 Seremban, Negeri Sembilan",
     "postcode": "70300",
@@ -34930,7 +34948,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2009",
+    "id": "2010",
     "title": "2 Storey Semi Detached House",
     "address": "No. 20, Jalan D'Palma 1, D'Palma @ Taman Pinang Gading, 70400 Seremban, Negeri Sembilan",
     "postcode": "70400",
@@ -34947,7 +34965,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2010",
+    "id": "2011",
     "title": "2 Storey Terrace House",
     "address": "No. 456, Jalan RPPD 6, Residensi Prima Port Dickson, 71010 Port Dickson, Negeri Sembilan",
     "postcode": "71010",
@@ -34964,7 +34982,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2011",
+    "id": "2012",
     "title": "1 Storey Terrace House",
     "address": "PT. 5274, Jalan Desa Puteri 13 (Jalan Puteri 13), Taman Desa Puteri, 72100 Bahau, Negeri Sembilan",
     "postcode": "72100",
@@ -34982,7 +35000,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2012",
+    "id": "2013",
     "title": "1 Storey Terrace House",
     "address": "No. PT 2413, Taman KSNS, 71300 Rembau, Negeri Sembilan",
     "postcode": "71300",
@@ -34999,7 +35017,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2013",
+    "id": "2014",
     "title": "1 Storey Terrace House",
     "address": "No. 199, Jalan Kasih Putera 6, Taman Kasih Putera, 72100 Bahau, Negeri Sembilan",
     "postcode": "72100",
@@ -35017,7 +35035,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2014",
+    "id": "2015",
     "title": "2 Storey Terrace House",
     "address": "No. 1443, Jalan Tiara Sendayan 4/3, Taman Tiara Sendayan, 71900 Labu, Negeri Sembilan",
     "postcode": "71900",
@@ -35037,7 +35055,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2015",
+    "id": "2016",
     "title": "1 Storey Terrace House",
     "address": "No. 149 (PT 2673), Jalan Musytari 10, Taman Musytari, 72200 Batu Kikir, Negeri Sembilan",
     "postcode": "72200",
@@ -35056,7 +35074,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2016",
+    "id": "2017",
     "title": "2 Storey Semi Detached House",
     "address": "No. 20, Jalan Palma 1, D'Palma @ Taman Pinang Gading, 70400 Seremban, Negeri Sembilan",
     "postcode": "70400",
@@ -35073,7 +35091,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2017",
+    "id": "2018",
     "title": "2 Storey Terrace House",
     "address": "No. 1277, Jalan Nusa Intan 1/11, Taman Nusa Intan, 70450 Seremban, Negeri Sembilan",
     "postcode": "70450",
@@ -35091,7 +35109,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2018",
+    "id": "2019",
     "title": "1 Storey Terrace House",
     "address": "No. 282, Jalan Matahari 11, Taman Matahari Heights Senawang, 70450 Seremban, Negeri Sembilan",
     "postcode": "70450",
@@ -35108,7 +35126,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2019",
+    "id": "2020",
     "title": "2 Storey Detached House",
     "address": "No. 61, Jalan S2 J3, Sri Carcosa, Seremban 2, 70300 Seremban, Negeri Sembilan",
     "postcode": "70300",
@@ -35126,7 +35144,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2020",
+    "id": "2021",
     "title": "1 Storey Terrace House",
     "address": "PT 15392, Jalan Cempaka 25, Desa Cempaka 2, Putra Nilai, 71800 Nilai, Negeri Sembilan",
     "postcode": "15392",
@@ -35143,7 +35161,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2021",
+    "id": "2022",
     "title": "2 Storey Terrace House",
     "address": "Jalan Ainsdale 7/9, Bandar Ainsdale, 70200 Labu, Negeri Sembilan",
     "postcode": "70200",
@@ -35153,7 +35171,7 @@ export const PROPERTIES: Property[] = [
     "auctionDate": "5th Jan 2027 (Tue)",
     "landArea": "1,303 sq.ft",
     "builtUp": "—",
-    "tenure": "Freehold",
+    "tenure": "—",
     "type": "Terrace",
     "images": [
       "https://drive.google.com/thumbnail?id=1mXM_nzvbKOsMyQMOWD6kNB6R6TVTQ-Sn&sz=w800",
@@ -35161,7 +35179,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2022",
+    "id": "2023",
     "title": "2 Storey Terrace House with Extra Land",
     "address": "No. 315, Jalan Suriaman 2/6, Suriaman 2, 71950 Bandar Sri Sendayan, Negeri Sembilan",
     "postcode": "71950",
@@ -35180,7 +35198,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2023",
+    "id": "2024",
     "title": "2 Storey Terrace House",
     "address": "No. 20, Jalan Suriaman 1/1, Suriaman 1, 71950 Bandar Sri Sendayan, Negeri Sembilan",
     "postcode": "71950",
@@ -35198,7 +35216,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2024",
+    "id": "2025",
     "title": "1 Storey Terrace House",
     "address": "No. 8, Jalan TRP 4, Taman Rembau Permata, 71300 Rembau, Negeri Sembilan",
     "postcode": "71300",
@@ -35215,7 +35233,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2025",
+    "id": "2026",
     "title": "2 Storey Terrace House",
     "address": "No. 1067, Jalan Bukit Eka 3/9, Taman Bukit Eka, 71760 Seremban, Negeri Sembilan",
     "postcode": "71760",
@@ -35232,7 +35250,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2026",
+    "id": "2027",
     "title": "2.5 Storey Semi Detached House",
     "address": "Premises No. 1520, Jalan TBK 7/10, Kepayang Heights, Taman Bukit Kepayang, 70200 Seremban, Negeri Sembilan",
     "postcode": "70200",
@@ -35250,7 +35268,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2027",
+    "id": "2028",
     "title": "2 Storey Terrace House",
     "address": "No. 53, Jalan Nusari Bayu 6/1E, Nusari Bayu 2, 71950 Bandar Sri Sendayan, Negeri Sembilan",
     "postcode": "71950",
@@ -35267,7 +35285,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2028",
+    "id": "2029",
     "title": "2 Storey Terrace House",
     "address": "No 1763, Jalan Tiara Sendayan 5/6, Tiara Sendayan, 71900 Labu, Negeri Sembilan",
     "postcode": "71900",
@@ -35287,7 +35305,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2029",
+    "id": "2030",
     "title": "2.5 Storey Semi Detached House",
     "address": "No. 119, Jalan TTJS 3/10, Taman Tuanku Jaafar, 71450 Seremban, Negeri Sembilan",
     "postcode": "71450",
@@ -35304,7 +35322,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2030",
+    "id": "2031",
     "title": "2 Storey Terrace House",
     "address": "Jalan Nada Alam 3/1, Taman Nada Alam, 71700 Mantin, Negeri Sembilan",
     "postcode": "71700",
@@ -35321,7 +35339,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2031",
+    "id": "2032",
     "title": "Residential Land designated for a Detached House",
     "address": "PT 12983, Lorong Makmal 5, College Heights, Garden Resort, 71700 Mantin, Negeri Sembilan",
     "postcode": "12983",
@@ -35338,7 +35356,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2032",
+    "id": "2033",
     "title": "2 Storey Terrace House",
     "address": "No. 1970, Jalan Tiara Sendayan 6/5, Taman Tiara Sendayan, 71900 Labu, Negeri Sembilan",
     "postcode": "71900",
@@ -35358,7 +35376,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2033",
+    "id": "2034",
     "title": "2 Storey Terrace House",
     "address": "No. 160, Jalan Ainsdale 7/9, Bandar Ainsdale, 70200 Labu, Negeri Sembilan",
     "postcode": "70200",
@@ -35376,7 +35394,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2034",
+    "id": "2035",
     "title": "2 Storey Terrace House",
     "address": "No. 24, Jalan Indah 1/2, Taman Desa Indah, Putra Nilai, 71800 Nilai, Negeri Sembilan",
     "postcode": "71800",
@@ -35393,7 +35411,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2035",
+    "id": "2036",
     "title": "2 Storey Terrace House",
     "address": "No. 238, Jalan Nada Alam 3/1, Taman Nada Alam, Batang Benar, 71700 Mantin, Negeri Sembilan",
     "postcode": "71700",
@@ -35410,7 +35428,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2036",
+    "id": "2037",
     "title": "2 Storey Terrace House",
     "address": "No. 1763, Jalan Tiara Sendayan 5/6, Tiara Sendayan, 71900 Labu, Negeri Sembilan",
     "postcode": "71900",
@@ -35430,7 +35448,58 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2037",
+    "id": "2038",
+    "title": "Service Apartment",
+    "address": "Unit No. A-L35-18, Menara A (Akasia) @ Bandar Belia, Jalan Bandar Belia 1/1, Bandar Wawasan, Putra Nilai, 71800 Nilai, Negeri Sembilan",
+    "postcode": "71800",
+    "state": "Negeri Sembilan",
+    "area": "Nilai",
+    "reservePrice": 243000,
+    "auctionDate": "5th Jan 2027 (Tue)",
+    "landArea": "—",
+    "builtUp": "732 sq.ft",
+    "tenure": "—",
+    "type": "Condo/Apartment",
+    "images": [
+      "https://drive.google.com/thumbnail?id=1l1kgmHppfdCLBHB_XMF8SfVfs8m2EF0p&sz=w800"
+    ]
+  },
+  {
+    "id": "2039",
+    "title": "Service Apartment",
+    "address": "Unit No. C-L19-15, Menara C (Camelia) @ Bandar Belia, Jalan Bandar Belia 1/2, Bandar Wawasan, Putra Nilai, 71800 Nilai, Negeri Sembilan",
+    "postcode": "71800",
+    "state": "Negeri Sembilan",
+    "area": "Nilai",
+    "reservePrice": 198300,
+    "auctionDate": "5th Jan 2027 (Tue)",
+    "landArea": "—",
+    "builtUp": "753 sq.ft",
+    "tenure": "—",
+    "type": "Condo/Apartment",
+    "images": [
+      "https://drive.google.com/thumbnail?id=1l1kgmHppfdCLBHB_XMF8SfVfs8m2EF0p&sz=w800"
+    ]
+  },
+  {
+    "id": "2040",
+    "title": "Agricultural Land",
+    "address": "Lot 3555, RTP Bukit Kempas, Linggi, Negeri Sembilan",
+    "postcode": "",
+    "state": "Negeri Sembilan",
+    "area": "Linggi",
+    "reservePrice": 250000,
+    "auctionDate": "7th Jan 2027 (Thu)",
+    "landArea": "—",
+    "builtUp": "—",
+    "tenure": "Freehold",
+    "type": "Land",
+    "images": [
+      "https://drive.google.com/thumbnail?id=1IR0ZqHScLlHqFkDhht_Cfr72DyA4Df5d&sz=w800"
+    ]
+  },
+  {
+    "id": "2041",
     "title": "1 Storey Terrace House",
     "address": "No. 255, Jalan Desa Beringin 6, Taman Desa Beringin, Sikamat, 70400 Seremban, Negeri Sembilan",
     "postcode": "70400",
@@ -35447,7 +35516,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2038",
+    "id": "2042",
     "title": "Condominium",
     "address": "PD Perdana, Batu 5, Jalan Pantai, 71000 Port Dickson, Negeri Sembilan",
     "postcode": "71000",
@@ -35464,7 +35533,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2039",
+    "id": "2043",
     "title": "2 Storey Semi Detached House",
     "address": "No. 57, Jalan Desa Saga 3, Taman Desa Saga, 71800 Nilai, Negeri Sembilan",
     "postcode": "71800",
@@ -35481,7 +35550,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2040",
+    "id": "2044",
     "title": "Condominium",
     "address": "Unit No. N-503, PD Perdana, Batu 5, Jalan Pantai, 71000 Port Dickson, Negeri Sembilan",
     "postcode": "71000",
@@ -35498,7 +35567,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2041",
+    "id": "2045",
     "title": "Condominium",
     "address": "Unit No. N-503, Blok N, PD Perdana Condo Resort, Batu 5 1/2, Jalan Pantai, 71000 Port Dickson, Negeri Sembilan",
     "postcode": "71000",
@@ -35515,7 +35584,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2042",
+    "id": "2046",
     "title": "Condominium",
     "address": "Unit No. N-503, Blok N, PD Perdana Condo Resort, Batu 5, Jalan Pantai, 71000 Port Dickson, Negeri Sembilan",
     "postcode": "71000",
@@ -35532,7 +35601,24 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2043",
+    "id": "2047",
+    "title": "2 Storey Semi Detached House",
+    "address": "Jalan Desa Saga 3, Taman Desa Saga, 71800 Nilai, Negeri Sembilan",
+    "postcode": "71800",
+    "state": "Negeri Sembilan",
+    "area": "Nilai",
+    "reservePrice": 467000,
+    "auctionDate": "11th Jan 2027 (Mon)",
+    "landArea": "2,813 sq.ft",
+    "builtUp": "—",
+    "tenure": "Freehold",
+    "type": "Semi-D/Bungalow",
+    "images": [
+      "https://drive.google.com/thumbnail?id=18FdAKTXdYYoRsqbKqTsEydoIgj4btA3o&sz=w800"
+    ]
+  },
+  {
+    "id": "2048",
     "title": "1 Storey Detached House",
     "address": "Jalan Tasik Senangin 8/2, Bandar Tasik Senangin, 71750 Lenggeng, Negeri Sembilan",
     "postcode": "71750",
@@ -35550,7 +35636,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2044",
+    "id": "2049",
     "title": "1 Storey Detached House",
     "address": "No. 90, Jalan Tasik Senangin 8/2, Bandar Tasik Senangin, 71750 Lenggeng, Negeri Sembilan",
     "postcode": "71750",
@@ -35568,7 +35654,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2045",
+    "id": "2050",
     "title": "2 Storey Terrace House",
     "address": "No. 585, Jalan Bayu Sutera 2/5, Taman Bayu Sutera, 71960 Port Dickson, Negeri Sembilan",
     "postcode": "71960",
@@ -35585,7 +35671,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2046",
+    "id": "2051",
     "title": "2 Storey Terrace House",
     "address": "No. 62, Jalan Suriaman 1/4, Suriaman 1, 71950 Bandar Sri Sendayan, Negeri Sembilan",
     "postcode": "71950",
@@ -35603,7 +35689,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2047",
+    "id": "2052",
     "title": "2 Storey Terrace House",
     "address": "Jalan Tiara Sendayan 14/11, Taman Tiara Sendayan, 71900 Labu, Negeri Sembilan",
     "postcode": "71900",
@@ -35623,7 +35709,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2048",
+    "id": "2053",
     "title": "2 Storey Terrace House",
     "address": "Jalan Irama Sendayan 2/1E, Taman Irama Sendayan, 71900 Labu, Negeri Sembilan",
     "postcode": "71900",
@@ -35644,7 +35730,65 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2049",
+    "id": "2054",
+    "title": "2 Storey Terrace House",
+    "address": "No. 782, Jalan Tiara Sendayan 14/11, Taman Tiara Sendayan, 71900 Labu, Negeri Sembilan",
+    "postcode": "71900",
+    "state": "Negeri Sembilan",
+    "area": "Labu",
+    "reservePrice": 432000,
+    "auctionDate": "13th Jan 2027 (Wed)",
+    "landArea": "1,400 sq.ft",
+    "builtUp": "—",
+    "tenure": "Freehold",
+    "type": "Terrace",
+    "images": [
+      "https://drive.google.com/thumbnail?id=1dWvAsqXzRvOX2zKHvWmLszrByHvTgHuP&sz=w800",
+      "https://drive.google.com/thumbnail?id=1lVEv20L3kzoeM4jMZURlWzs8cLIue4WV&sz=w800",
+      "https://drive.google.com/thumbnail?id=1d6GT_sfmTSyzP2XRqrJ5QQYpdF7CJK3Y&sz=w800",
+      "https://drive.google.com/thumbnail?id=119gdkLu5-aEz7kIoFelNL9q0A0KTJy6C&sz=w800"
+    ]
+  },
+  {
+    "id": "2055",
+    "title": "2 Storey Terrace House",
+    "address": "No. 42, Jalan Irama Sendayan 2/1E, Taman Irama Sendayan 2, 71900 Labu, Negeri Sembilan",
+    "postcode": "71900",
+    "state": "Negeri Sembilan",
+    "area": "Labu",
+    "reservePrice": 585000,
+    "auctionDate": "13th Jan 2027 (Wed)",
+    "landArea": "2,337 sq.ft",
+    "builtUp": "—",
+    "tenure": "—",
+    "type": "Terrace",
+    "images": [
+      "https://drive.google.com/thumbnail?id=1EVoTilvWYkMuJB72XrKaqeuZ0ef0lZj3&sz=w800",
+      "https://drive.google.com/thumbnail?id=1lUxVjS25wEKl4j0CHgrYMDQoSG-MeNlB&sz=w800",
+      "https://drive.google.com/thumbnail?id=1igNO6UBpOIVw1ZoS69xeFsBwkVjUkSlz&sz=w800",
+      "https://drive.google.com/thumbnail?id=1RgFhNnJfIFM5wDcWcpqFKvK6-IWYAqpC&sz=w800",
+      "https://drive.google.com/thumbnail?id=1vQTymssqwriLFmG3OrqlcRh53lm1UI7h&sz=w800"
+    ]
+  },
+  {
+    "id": "2056",
+    "title": "Flat",
+    "address": "Unit No. A-2-13, Lorong Sri Amber 1/2, Taman Sri Amber, 70200 Seremban, Negeri Sembilan",
+    "postcode": "70200",
+    "state": "Negeri Sembilan",
+    "area": "Seremban",
+    "reservePrice": 56000,
+    "auctionDate": "14th Jan 2027 (Thu)",
+    "landArea": "—",
+    "builtUp": "700 sq.ft",
+    "tenure": "—",
+    "type": "Condo/Apartment",
+    "images": [
+      "https://drive.google.com/thumbnail?id=1LRz6ypGSuhNsa1pohvU-V5aSZX9qCJ4V&sz=w800"
+    ]
+  },
+  {
+    "id": "2057",
     "title": "Flat",
     "address": "Unit No. B4-3, Tingkat 4, Blok B, Rumah Pangsa Casurina, 70400 Seremban, Negeri Sembilan",
     "postcode": "70400",
@@ -35661,7 +35805,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2050",
+    "id": "2058",
     "title": "2 Storey Terrace House",
     "address": "No. 991, Jalan Hijayu 2/62, Resort Residence, Hijayu 2, 71950 Bandar Sri Sendayan, Negeri Sembilan",
     "postcode": "71950",
@@ -35680,7 +35824,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2051",
+    "id": "2059",
     "title": "2 Storey Terrace House",
     "address": "No. 482, Jalan Hijayu 1/17, Hijayu 1, Bandar Sri Sendayan, 71950 Seremban, Negeri Sembilan",
     "postcode": "71950",
@@ -35699,7 +35843,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2052",
+    "id": "2060",
     "title": "2 Storey Semi Detached House",
     "address": "No. 78, Jalan Laman Bakawali E/2, Laman Bakawali, Kota Seriemas, 71800 Nilai, Negeri Sembilan",
     "postcode": "71800",
@@ -35716,7 +35860,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2053",
+    "id": "2061",
     "title": "1 Storey Terrace House",
     "address": "No. 2201, Lorong Awana Indah 8, Taman Awana Indah, 72100 Bahau, Negeri Sembilan",
     "postcode": "72100",
@@ -35733,7 +35877,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2054",
+    "id": "2062",
     "title": "2 Storey Terrace House",
     "address": "No. 44, Jalan Seri Rahang 2, Taman Seri Rahang, 70100 Seremban, Negeri Sembilan",
     "postcode": "70100",
@@ -35750,7 +35894,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2055",
+    "id": "2063",
     "title": "1 Storey Terrace House",
     "address": "Jalan Bukit Sendayan 3, Taman Bukit Sendayan, 71950 Seremban, Negeri Sembilan",
     "postcode": "71950",
@@ -35767,7 +35911,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2056",
+    "id": "2064",
     "title": "1 Storey Terrace House",
     "address": "Jalan Bukit Citra 2/4, Taman Bukit Citra, 71700 Mantin, Negeri Sembilan",
     "postcode": "71700",
@@ -35784,7 +35928,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2057",
+    "id": "2065",
     "title": "Detached House Plot",
     "address": "Lot No. 12047, Jalan Utama Emville, Emville Golf Resort (Taman Emville), 71800 Nilai, Negeri Sembilan",
     "postcode": "12047",
@@ -35801,7 +35945,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2058",
+    "id": "2066",
     "title": "1 Storey Terrace House",
     "address": "No. 83, Jalan Bukit Citra 2/4, Taman Bukit Citra, 71700 Mantin, Negeri Sembilan",
     "postcode": "71700",
@@ -35818,7 +35962,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2059",
+    "id": "2067",
     "title": "1 Storey Semi Detached House",
     "address": "No. 34, Lorong Iringan Bayu 38/1, Precint 8, Taman Iringan Bayu, 70300 Seremban, Negeri Sembilan",
     "postcode": "70300",
@@ -35836,7 +35980,24 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2060",
+    "id": "2068",
+    "title": "2 Storey Terrace House",
+    "address": "No. B-1, Taman Satelite, 72100 Bahau, Negeri Sembilan",
+    "postcode": "72100",
+    "state": "Negeri Sembilan",
+    "area": "Bahau",
+    "reservePrice": 342630,
+    "auctionDate": "19th Jan 2027 (Tue)",
+    "landArea": "2,691 sq.ft",
+    "builtUp": "—",
+    "tenure": "—",
+    "type": "Terrace",
+    "images": [
+      "https://drive.google.com/thumbnail?id=1Xin8ycOyFe7uEBrUNfJk8BRf3M0l7KZF&sz=w800"
+    ]
+  },
+  {
+    "id": "2069",
     "title": "2 Storey Terrace House",
     "address": "No. 882, Jalan Tiara Sendayan 14/16, Taman Tiara Sendayan, 71900 Labu, Negeri Sembilan",
     "postcode": "71900",
@@ -35856,7 +36017,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2061",
+    "id": "2070",
     "title": "Terrace House",
     "address": "Jalan Bukit Belian 3, Taman Bukit Belian, 71700, Negeri Sembilan",
     "postcode": "71700",
@@ -35873,7 +36034,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2062",
+    "id": "2071",
     "title": "2 Storey Terrace House",
     "address": "Jalan Tasik Senangin 16/5, Bandar Tasik Senangin, 71750 Lenggeng, Negeri Sembilan",
     "postcode": "71750",
@@ -35891,7 +36052,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2063",
+    "id": "2072",
     "title": "Service Apartment",
     "address": "Unit No. F-L1-1, Block F, Corus Paradise Resort, Lot 290, KM 3.5, Jalan Pantai, 71000 Port Dickson, Negeri Sembilan",
     "postcode": "71000",
@@ -35908,7 +36069,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2064",
+    "id": "2073",
     "title": "1 Storey Terrace House",
     "address": "Lorong Zamrud 1/1, Taman Bukit Zamrud (Taman Temiang), 70200 Seremban, Negeri Sembilan",
     "postcode": "70200",
@@ -35925,7 +36086,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2065",
+    "id": "2074",
     "title": "Apartment",
     "address": "Blok D, Taman Semarak 2, 71800 Nilai, Negeri Sembilan",
     "postcode": "71800",
@@ -35944,7 +36105,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2066",
+    "id": "2075",
     "title": "1 Storey Terrace House",
     "address": "Jalan BIL 41, Taman Bayu Indera Lukut, 71010 Port Dickson, Negeri Sembilan",
     "postcode": "71010",
@@ -35963,7 +36124,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2067",
+    "id": "2076",
     "title": "1 Storey Terrace House",
     "address": "No. 268, Jalan Ekar 1/6, Taman Bandar Ekar, 71200 Rantau, Negeri Sembilan",
     "postcode": "71200",
@@ -35980,7 +36141,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2068",
+    "id": "2077",
     "title": "2 Storey Terrace House",
     "address": "No. 58, Jalan Tasik Senangin 16/7, Persiaran Tasik Senangin 1, 71750 Bandar Tasik Senangin, Negeri Sembilan",
     "postcode": "71750",
@@ -35998,7 +36159,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2069",
+    "id": "2078",
     "title": "1 Storey Terrace House",
     "address": "No. 1245, Jalan BIL 41, Taman Bayu Indera Lukut, 71010 Port Dickson, Negeri Sembilan",
     "postcode": "71010",
@@ -36017,7 +36178,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2070",
+    "id": "2079",
     "title": "1 Storey Terrace House",
     "address": "No. 719, Jalan Gunung Angsi 11, Taman Kelab Tuanku, 70300 Seremban, Negeri Sembilan",
     "postcode": "70300",
@@ -36034,7 +36195,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2071",
+    "id": "2080",
     "title": "2.5 Storey Shop Office",
     "address": "No. 277, Jalan Pusat Dagangan Sendayan 3/5, Pusat Dagangan Sendayan, 71950 Bandar Sri Sendayan, Negeri Sembilan",
     "postcode": "71950",
@@ -36051,7 +36212,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2072",
+    "id": "2081",
     "title": "1 Storey Terrace House",
     "address": "No. 561, Jalan Nusa Intan 5/3, Taman Nusa Intan, 70400 Seremban, Negeri Sembilan",
     "postcode": "70400",
@@ -36069,7 +36230,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2073",
+    "id": "2082",
     "title": "1 Storey Semi Detached House",
     "address": "No. 191, Jalan Kasturi 6, Taman Kasturi, 73200 Gemencheh, Negeri Sembilan",
     "postcode": "73200",
@@ -36086,7 +36247,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2074",
+    "id": "2083",
     "title": "2 Storey Terrace House",
     "address": "No. 876, Jalan Suriaman 2/37, Suriaman 2, 71950 Bandar Sri Sendayan, Negeri Sembilan",
     "postcode": "71950",
@@ -36105,7 +36266,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2075",
+    "id": "2084",
     "title": "1 Storey Terrace House",
     "address": "Premises No. 6, Jalan Bagan Kurnia 6, Taman Bagan Kurnia Chuah, 71960 Port Dickson, Negeri Sembilan",
     "postcode": "71960",
@@ -36122,7 +36283,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2076",
+    "id": "2085",
     "title": "2 Storey Terrace House",
     "address": "Premises No. 376, Lorong Iringan Bayu 41/2, Precint 8, Taman Iringan Bayu, 70300 Seremban, Negeri Sembilan",
     "postcode": "70300",
@@ -36140,7 +36301,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2077",
+    "id": "2086",
     "title": "1 Storey Terrace House",
     "address": "No. 1334, Jalan Politeknik 25, Taman Politeknik, 71050 Port Dickson, Negeri Sembilan",
     "postcode": "71050",
@@ -36157,7 +36318,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2078",
+    "id": "2087",
     "title": "2 Storey Terrace House",
     "address": "No. 409, Lorong Iringan Bayu 35/4, Precint 3, Taman Iringan Bayu, 70300 Seremban, Negeri Sembilan",
     "postcode": "70300",
@@ -36175,7 +36336,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2079",
+    "id": "2088",
     "title": "1 Storey Terrace House",
     "address": "No. 6, Jalan Cempaka 6, Taman Cempaka, Senawang, 70450 Seremban, Negeri Sembilan",
     "postcode": "70450",
@@ -36192,7 +36353,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2080",
+    "id": "2089",
     "title": "1 Storey Terrace House",
     "address": "No. 12, Lorong Zamrud 1/1, Taman Bukit Zamrud (Taman Temiang), 70200 Seremban, Negeri Sembilan",
     "postcode": "70200",
@@ -36209,7 +36370,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2081",
+    "id": "2090",
     "title": "Apartment",
     "address": "Unit No. D-1-13, Blok D, Taman Semarak 2, 71800 Nilai, Negeri Sembilan",
     "postcode": "71800",
@@ -36228,7 +36389,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2082",
+    "id": "2091",
     "title": "2 Storey Terrace House",
     "address": "No. 1355, Jalan Hijayu 2/72, Resort Residence 2, 71950 Bandar Sri Sendayan, Negeri Sembilan",
     "postcode": "71950",
@@ -36247,7 +36408,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2083",
+    "id": "2092",
     "title": "1 Storey Terrace House",
     "address": "No. 176, Jalan Zamrud 12, Taman Zamrud, 72200 Batu Kikir, Negeri Sembilan",
     "postcode": "72200",
@@ -36265,7 +36426,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2084",
+    "id": "2093",
     "title": "Residential Land",
     "address": "Lot No. 11573, Jalan Tasik Senangin 1/6A, Bandar Tasik Senangin, 71750 Lenggeng, Negeri Sembilan",
     "postcode": "11573",
@@ -36283,7 +36444,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2085",
+    "id": "2094",
     "title": "2 Storey Terrace House",
     "address": "No. 1145, Jalan Bukit Galena 20, Taman Bukit Galena, 70200 Seremban, Negeri Sembilan",
     "postcode": "70200",
@@ -36301,7 +36462,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2086",
+    "id": "2095",
     "title": "2 Storey Semi Detached House",
     "address": "No. 43, Jalan Bukit Kemayan 2, Taman Bukit Kemayan, 70300, Seremban, Negeri Sembilan",
     "postcode": "70300",
@@ -36320,7 +36481,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2087",
+    "id": "2096",
     "title": "2 Storey Terrace House",
     "address": "No. 58, Jalan Tasik Senangin 16/7, Persiaran Tasik Senangin 1, Bandar Tasik Senangin, 71750, Lenggeng, Negeri Sembilan",
     "postcode": "71750",
@@ -36338,7 +36499,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2088",
+    "id": "2097",
     "title": "Apartment",
     "address": "Unit No. G-1-20, Tiara Beach Resort, Batu 13, Jalan Pantai, Pasir Panjang, 71250 Port Dickson, Negeri Sembilan",
     "postcode": "71250",
@@ -36357,7 +36518,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2089",
+    "id": "2098",
     "title": "1 Storey Terrace House",
     "address": "No. PT 7618, Jalan BBN 4/1, Desa Jasmin, Putra Nilai, 71800 Nilai, Negeri Sembilan",
     "postcode": "71800",
@@ -36374,7 +36535,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2090",
+    "id": "2099",
     "title": "2 Storey Terrace House",
     "address": "No. 236, Jalan Springhill 9/8, Bandar Springhill, 71010 Port Dickson, Negeri Sembilan",
     "postcode": "71010",
@@ -36392,7 +36553,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2091",
+    "id": "2100",
     "title": "2 Storey Terrace House",
     "address": "Lot 14260, Jalan Shell Gate, Taman Megah Baru (Kampung Gelam), 71000 Port Dickson, Negeri Sembilan",
     "postcode": "14260",
@@ -36409,7 +36570,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2092",
+    "id": "2101",
     "title": "2 Storey Terrace House",
     "address": "No. 1951, Persiaran Bayu Sutera 4, Taman Bayu Sutera (Fasa 4A1), 71960 Port Dickson, Negeri Sembilan",
     "postcode": "71960",
@@ -36426,7 +36587,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2093",
+    "id": "2102",
     "title": "2 Storey Terrace House",
     "address": "Jalan Suriaman 2/14, Suriaman 2, 71950 Bandar Sri Sendayan, Negeri Sembilan",
     "postcode": "71950",
@@ -36445,7 +36606,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2094",
+    "id": "2103",
     "title": "2 Storey Terrace House",
     "address": "Jalan Ekar 4/7, Residensi Prima Bandar Ekar, Bandar Ekar, 71200 Rantau, Negeri Sembilan",
     "postcode": "71200",
@@ -36462,7 +36623,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2095",
+    "id": "2104",
     "title": "1 Storey Terrace House",
     "address": "Jalan BM 3, Taman Bukit Mahogani, 71600 Kuala Klawang, Negeri Sembilan",
     "postcode": "71600",
@@ -36479,7 +36640,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2096",
+    "id": "2105",
     "title": "1 Storey Terrace House",
     "address": "PT. 4510 (Lot 13272), Taman Sri Intan, 73200 Gemencheh, Negeri Sembilan",
     "postcode": "13272",
@@ -36496,7 +36657,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2097",
+    "id": "2106",
     "title": "2 Storey Terrace House",
     "address": "No. 585, Jalan Bayu Sutera 2/5, Taman Bayu Sutera, 71960 Port Dickson, Negeri Sembilan",
     "postcode": "71960",
@@ -36513,7 +36674,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2098",
+    "id": "2107",
     "title": "1 Storey Terrace House",
     "address": "No. 144, Jalan Kirby 8, Taman Kirby, Batu 9, Jalan Labu, 71900 Labu, Negeri Sembilan",
     "postcode": "71900",
@@ -36530,7 +36691,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2099",
+    "id": "2108",
     "title": "2 Storey Terrace House",
     "address": "No. PT 2832, Jalan Indah 4/4, Taman Indah Baru, 73000 Tampin, Negeri Sembilan",
     "postcode": "73000",
@@ -36547,7 +36708,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2100",
+    "id": "2109",
     "title": "1 Storey Terrace House",
     "address": "No. 261, Lorong Iringan Bayu 34/10, Precint 3, Taman Iringan Bayu, 70300 Seremban, Negeri Sembilan",
     "postcode": "70300",
@@ -36565,7 +36726,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2101",
+    "id": "2110",
     "title": "2 Storey Terrace House",
     "address": "Jalan Tasik Senangin 16/5, Bandar Tasik Senangin, 71750 Lenggeng, Negeri Sembilan",
     "postcode": "71750",
@@ -36583,7 +36744,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2102",
+    "id": "2111",
     "title": "2 Storey Terrace House",
     "address": "No. 487, Jalan Suriaman 2/14, Suriaman 2, 71950 Bandar Sri Sendayan, Negeri Sembilan",
     "postcode": "71950",
@@ -36602,7 +36763,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2103",
+    "id": "2112",
     "title": "2 Storey Terrace House",
     "address": "No. 66, Jalan Tasik Senangin 16/5, Bandar Tasik Senangin, 71750 Lenggeng, Negeri Sembilan",
     "postcode": "71750",
@@ -36620,7 +36781,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2104",
+    "id": "2113",
     "title": "2 Storey Terrace House",
     "address": "Jalan Indah 4/4, Taman Indah Baru, 73000 Tampin, Negeri Sembilan",
     "postcode": "73000",
@@ -36637,7 +36798,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2105",
+    "id": "2114",
     "title": "1 Storey Terrace House",
     "address": "No. 2141, Jalan Ekar 4/23, Bandar Ekar Rantau, 71200 Rantau, Negeri Sembilan",
     "postcode": "71200",
@@ -36654,7 +36815,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2106",
+    "id": "2115",
     "title": "1 Storey Terrace House",
     "address": "No. 112, Jalan Rasa Sayang 5, Taman Rasa Sayang, 72000 Kuala Pilah, Negeri Sembilan",
     "postcode": "72000",
@@ -36674,7 +36835,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2107",
+    "id": "2116",
     "title": "1 Storey Terrace House",
     "address": "No. 218, Jalan BM 3, Taman Bukit Mahogani, 71600 Kuala Klawang, Negeri Sembilan",
     "postcode": "71600",
@@ -36691,7 +36852,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2108",
+    "id": "2117",
     "title": "2 Storey Terrace House",
     "address": "No. 324, Jalan Ekar 4/7, Residensi Prima Bandar Ekar, Bandar Ekar, 71200 Rantau, Negeri Sembilan",
     "postcode": "71200",
@@ -36708,7 +36869,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2109",
+    "id": "2118",
     "title": "1 Storey Terrace House",
     "address": "No. 42, Jalan Bukit Citra 2/2, Taman Bukit Citra, 71700 Mantin, Negeri Sembilan",
     "postcode": "71700",
@@ -36725,7 +36886,24 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2110",
+    "id": "2119",
+    "title": "1 Storey Terrace House",
+    "address": "Jalan Bukit Citra 2/2, Taman Bukit Citra, 71700 Mantin, Negeri Sembilan",
+    "postcode": "71700",
+    "state": "Negeri Sembilan",
+    "area": "Mantin",
+    "reservePrice": 510000,
+    "auctionDate": "25th Jan 2027 (Mon)",
+    "landArea": "3,832 sq.ft",
+    "builtUp": "—",
+    "tenure": "Freehold",
+    "type": "Terrace",
+    "images": [
+      "https://drive.google.com/thumbnail?id=1uwizljoS-YXIUpqAQIHP029Ju_DtxZtb&sz=w800"
+    ]
+  },
+  {
+    "id": "2120",
     "title": "Apartment",
     "address": "Unit No. D-5-2/S9, PD Tiara Bay Apartment, 71250 Port Dickson, Negeri Sembilan",
     "postcode": "71250",
@@ -36744,7 +36922,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2111",
+    "id": "2121",
     "title": "2 Storey Terrace House",
     "address": "Jalan Suriaman 3/4, Suriaman 3, 71950 Bandar Sri Sendayan, Negeri Sembilan",
     "postcode": "71950",
@@ -36762,7 +36940,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2112",
+    "id": "2122",
     "title": "1 Storey Terrace House",
     "address": "No. 25, Jalan Ros Merah 5, Taman Kobena, Senawang, 70450 Seremban, Negeri Sembilan",
     "postcode": "70450",
@@ -36780,7 +36958,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2113",
+    "id": "2123",
     "title": "2 Storey Terrace House",
     "address": "Jalan Laman Sendayan 4/4, Laman Sendayan, 71950 Bandar Sri Sendayan, Negeri Sembilan",
     "postcode": "71950",
@@ -36801,7 +36979,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2114",
+    "id": "2124",
     "title": "2 Storey Terrace House",
     "address": "No. 936, Jalan Suriaman 3/4, Suriaman 3, 71950 Bandar Sri Sendayan, Negeri Sembilan",
     "postcode": "71950",
@@ -36819,7 +36997,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2115",
+    "id": "2125",
     "title": "1 Storey Terrace House",
     "address": "No. 1355, Jalan BIL 46, Taman Indera Bayu Lukut, 71010 Port Dickson, Negeri Sembilan",
     "postcode": "71010",
@@ -36838,7 +37016,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2116",
+    "id": "2126",
     "title": "2 Storey Terrace House",
     "address": "No. 404, Jalan Forest Heights 3/14, Precinct 3A, Forest Heights, 70450 Seremban, Negeri Sembilan",
     "postcode": "70450",
@@ -36856,7 +37034,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2117",
+    "id": "2127",
     "title": "2 Storey Terrace House",
     "address": "No. 474, Jalan Forest Heights 3/19, Precinct 3A, Forest Heights, 70450 Seremban, Negeri Sembilan",
     "postcode": "70450",
@@ -36874,7 +37052,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2118",
+    "id": "2128",
     "title": "1 Storey Detached House with a Lower Ground Floor",
     "address": "No. 854, Taman Nee Yan, 70200 Seremban, Negeri Sembilan",
     "postcode": "70200",
@@ -36892,7 +37070,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2119",
+    "id": "2129",
     "title": "1 Storey Terrace House",
     "address": "No. 278, Jalan BSS 2/1, Taman Bukit Sri Senawang, 71450 Sungai Gadut, Seremban, Negeri Sembilan",
     "postcode": "71450",
@@ -36909,7 +37087,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2120",
+    "id": "2130",
     "title": "1 Storey Terrace House",
     "address": "No. 262, Lorong Iringan Bayu 34/10, Precint 3, Taman Iringan Bayu, Mambau, 70300 Seremban, Negeri Sembilan",
     "postcode": "70300",
@@ -36927,7 +37105,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2121",
+    "id": "2131",
     "title": "1 Storey Terrace House",
     "address": "No. 44, Jalan Indah 22, Desa Indah, Putra Nilai, 71800 Nilai, Negeri Sembilan",
     "postcode": "71800",
@@ -36944,7 +37122,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2122",
+    "id": "2132",
     "title": "2 Storey Terrace House",
     "address": "No. 1142, Jalan Laman Sendayan 4/4, Laman Sendayan, 71950 Bandar Sri Sendayan, Negeri Sembilan",
     "postcode": "71950",
@@ -36965,7 +37143,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2123",
+    "id": "2133",
     "title": "1 Storey Terrace House",
     "address": "No. 626, Jalan Desa PD 14, Taman Desa PD, 71200 Port Dickson, Negeri Sembilan",
     "postcode": "71200",
@@ -36983,7 +37161,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2124",
+    "id": "2134",
     "title": "1 Storey Terrace House",
     "address": "No. 295, Jalan Desa PO 2/5, Taman Desa PO, 71200 Rantau, Negeri Sembilan",
     "postcode": "71200",
@@ -37001,7 +37179,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2125",
+    "id": "2135",
     "title": "2 Storey Terrace House",
     "address": "Jalan Forest Heights 3/14, Precinct 3A, Forest Heights, 70450 Seremban, Negeri Sembilan",
     "postcode": "70450",
@@ -37019,7 +37197,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2126",
+    "id": "2136",
     "title": "1 Storey Terrace House",
     "address": "No. 295, Jalan Desa PD 2/5, Taman Desa PD, 71200 Rantau, Negeri Sembilan",
     "postcode": "71200",
@@ -37037,7 +37215,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2127",
+    "id": "2137",
     "title": "2 Storey Terrace Shop Office",
     "address": "No. 1723, Jalan SJ 10/11, Taman Seremban Jaya, 70450 Seremban, Negeri Sembilan",
     "postcode": "70450",
@@ -37055,7 +37233,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2128",
+    "id": "2138",
     "title": "2 Storey Terrace House",
     "address": "No. 1793, Jalan TBK 8/9, Taman Bukit Kepayang, 70200 Seremban, Negeri Sembilan",
     "postcode": "70200",
@@ -37073,7 +37251,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2129",
+    "id": "2139",
     "title": "1 Storey Terrace House",
     "address": "No. 422, Jalan Nada Alam 3/6, Taman Nada Alam, 71700 Mantin, Negeri Sembilan",
     "postcode": "71700",
@@ -37090,7 +37268,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2130",
+    "id": "2140",
     "title": "1 Storey Terrace House",
     "address": "No. 39, Jalan Ara Bayu 2, Taman Ara Bayu, 71700 Mantin, Negeri Sembilan",
     "postcode": "71700",
@@ -37107,7 +37285,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2131",
+    "id": "2141",
     "title": "1 Storey Terrace House",
     "address": "Jalan Indah 22, Desa Indah, Putra Nilai, 71800 Nilai, Negeri Sembilan",
     "postcode": "71800",
@@ -37124,7 +37302,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2132",
+    "id": "2142",
     "title": "Terrace House",
     "address": "Jalan PCH 11/1, Perdana College Heights, 71700 Mantin, Negeri Sembilan",
     "postcode": "71700",
@@ -37143,7 +37321,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2133",
+    "id": "2143",
     "title": "2 Storey Terrace House",
     "address": "No. 1536, Jalan Tiara Sendayan 4/6, Taman Tiara Sendayan, 71900 Labu, Negeri Sembilan",
     "postcode": "71900",
@@ -37163,7 +37341,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2134",
+    "id": "2144",
     "title": "1 Storey Terrace House",
     "address": "No. 226, Jalan Mantau Indah 2/7, Taman Mantau Indah 2, 70300 Seremban, Negeri Sembilan",
     "postcode": "70300",
@@ -37181,7 +37359,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2135",
+    "id": "2145",
     "title": "2 Storey Terrace House",
     "address": "Lot 14258, Jalan Shell Gate, Taman Megah Baru, 71000 Port Dickson, Negeri Sembilan",
     "postcode": "14258",
@@ -37198,7 +37376,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2136",
+    "id": "2146",
     "title": "2 Storey Terrace House",
     "address": "No. 648, Jalan BSS 1/3P, Bandar Seremban Selatan, 71450 Seremban, Negeri Sembilan",
     "postcode": "71450",
@@ -37215,7 +37393,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2137",
+    "id": "2147",
     "title": "Apartment",
     "address": "Unit No. 3-3-3A, Block Cempaka C, Jalan S2 G5, Garden Avenue, Seremban 2, 70300 Seremban, Negeri Sembilan",
     "postcode": "70300",
@@ -37232,7 +37410,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2138",
+    "id": "2148",
     "title": "2 Storey Terrace House",
     "address": "No. 20, Jalan Taman Sri Bandar, Taman PD Sutera, 71000 Port Dickson, Negeri Sembilan",
     "postcode": "71000",
@@ -37249,7 +37427,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2139",
+    "id": "2149",
     "title": "2 Storey Semi Detached House",
     "address": "No. 22, Park Residences, Jalan Springhill 3/2, Bandar Springhill, 71000 Port Dickson, Negeri Sembilan",
     "postcode": "71000",
@@ -37266,7 +37444,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2140",
+    "id": "2150",
     "title": "1 Storey Terrace House",
     "address": "No. 268, Jalan Indah 5, Taman Serting Indah, 72120 Bandar Seri Jempol, Negeri Sembilan",
     "postcode": "72120",
@@ -37283,7 +37461,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2141",
+    "id": "2151",
     "title": "2 Storey Terrace House",
     "address": "No. 352, Jalan Laman Bakawali B/5, Kota Seriemas, Labu, 71800 Nilai, Negeri Sembilan",
     "postcode": "71800",
@@ -37300,7 +37478,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2142",
+    "id": "2152",
     "title": "Terrace House",
     "address": "No. 5212, Jalan Orkid 10, Taman Rasa Sayang, Tampin 73000, Negeri Sembilan",
     "postcode": "73000",
@@ -37320,7 +37498,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2143",
+    "id": "2153",
     "title": "2 Storey Terrace House",
     "address": "No. 26, Jalan Desa Saga 2, Taman Desa Saga, 71800 Nilai, Negeri Sembilan",
     "postcode": "71800",
@@ -37337,7 +37515,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2144",
+    "id": "2154",
     "title": "1 Storey Detached House",
     "address": "No. 22, Jalan Tasik Senangin 11/2, Seksyen 11, Bandar Tasik Senangin, 71750 Lenggeng, Negeri Sembilan",
     "postcode": "71750",
@@ -37355,7 +37533,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2145",
+    "id": "2155",
     "title": "2 Storey Terrace House",
     "address": "No. 358, Jalan PCH 11/1, Perdana College Heights, 71700 Mantin, Negeri Sembilan",
     "postcode": "71700",
@@ -37374,7 +37552,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2146",
+    "id": "2156",
     "title": "1 Storey Terrace House",
     "address": "No. 527, Jalan Taman Bahau (Previously Known as TB), Taman Bahau, 72100 Bahau, Negeri Sembilan",
     "postcode": "72100",
@@ -37391,7 +37569,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2147",
+    "id": "2157",
     "title": "1 Storey Terrace House",
     "address": "No. 83, Jalan Desa PD 2/2, Taman Desa PD 2, 71200 Port Dickson, Negeri Sembilan",
     "postcode": "71200",
@@ -37409,7 +37587,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2148",
+    "id": "2158",
     "title": "2 Storey Terrace House",
     "address": "Jalan Ara Sendayan 2/2, Ara Sendayan, 70300 Seremban, Negeri Sembilan",
     "postcode": "70300",
@@ -37427,7 +37605,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2149",
+    "id": "2159",
     "title": "2 Storey Terrace House",
     "address": "No. 351, Jalan Desa Mayang Sari 2/5, Taman Desa Mayang Sari, 71800 Nilai, Negeri Sembilan",
     "postcode": "71800",
@@ -37444,7 +37622,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2150",
+    "id": "2160",
     "title": "1 Storey Semi Detached House",
     "address": "No. 5, Jalan Bukit Pari 1, Taman Bukit Pari, Mambau, 70300, Seremban, Negeri Sembilan",
     "postcode": "70300",
@@ -37461,7 +37639,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2151",
+    "id": "2161",
     "title": "2 Storey Semi Detached House",
     "address": "No. 22, Jalan Springhill 3/2, Park Residences, Bandar Springhill, 71000 Port Dickson, Negeri Sembilan",
     "postcode": "71000",
@@ -37478,7 +37656,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2152",
+    "id": "2162",
     "title": "Terrace House",
     "address": "No. 928, Jalan Bil 26, Taman Bayu Indera Lukut (Bayu 2), 71010, Port Dickson, Negeri Sembilan",
     "postcode": "71010",
@@ -37497,7 +37675,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2153",
+    "id": "2163",
     "title": "1 Storey Terrace House",
     "address": "No. 5212, Jalan Orkid 10, Taman Rasa Sayang, 73000 Tampin, Negeri Sembilan",
     "postcode": "73000",
@@ -37517,7 +37695,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2154",
+    "id": "2164",
     "title": "2 Storey Semi Detached House",
     "address": "No. 191, Jalan Bukit Sarimban 2, Taman Bukit Sarimban, 70400 Seremban, Negeri Sembilan",
     "postcode": "70400",
@@ -37537,7 +37715,24 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2155",
+    "id": "2165",
+    "title": "1 Storey Detached House",
+    "address": "Lot 20119, Jalan Legong Jaya 7, Kampung Legong Jaya, 71350 Kota, Negeri Sembilan",
+    "postcode": "20119",
+    "state": "Negeri Sembilan",
+    "area": "Kota",
+    "reservePrice": 450000,
+    "auctionDate": "28th Jan 2027 (Thu)",
+    "landArea": "6,727 sq.ft",
+    "builtUp": "—",
+    "tenure": "—",
+    "type": "Semi-D/Bungalow",
+    "images": [
+      "https://drive.google.com/thumbnail?id=130jhRIuchoEf-aICtqo9VY2x76OHPJ4c&sz=w800"
+    ]
+  },
+  {
+    "id": "2166",
     "title": "2 Storey Terrace House",
     "address": "Jalan Sena 1/8, Taman Sena, Sungai Gadut, 71450 Seremban, Negeri Sembilan",
     "postcode": "71450",
@@ -37554,7 +37749,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2156",
+    "id": "2167",
     "title": "1 Storey Terrace House",
     "address": "No. 427, Jalan Timur 5/10, Timur @ Enstek, 71760 Bandar Enstek, Negeri Sembilan",
     "postcode": "71760",
@@ -37571,7 +37766,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2157",
+    "id": "2168",
     "title": "2 Storey Detached House",
     "address": "PT. 4926, Jalan NSV 3, Nilai Spring Villas, 71800 Nilai, Negeri Sembilan",
     "postcode": "71800",
@@ -37588,7 +37783,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2158",
+    "id": "2169",
     "title": "1 Storey Terrace House",
     "address": "No. 271, Jalan Indah 5, Taman Serting Indah, Bandar Seri Jempol, 72120, Negeri Sembilan",
     "postcode": "72120",
@@ -37605,7 +37800,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2159",
+    "id": "2170",
     "title": "2 Storey Terrace House",
     "address": "Jalan Orkid 2/2, Taman Orkid 2, 73200 Gemencheh, Negeri Sembilan",
     "postcode": "73200",
@@ -37622,7 +37817,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2160",
+    "id": "2171",
     "title": "2 Storey Terrace House",
     "address": "No. 606, Jalan Ara Sendayan 3/6, Ara Sendayan, 70300 Seremban, Negeri Sembilan",
     "postcode": "70300",
@@ -37640,7 +37835,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2161",
+    "id": "2172",
     "title": "2 Storey Terrace House",
     "address": "No. 25, Jalan Orkid 2/2, Taman Orkid 2, 73200 Gemencheh, Negeri Sembilan",
     "postcode": "73200",
@@ -37657,7 +37852,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2162",
+    "id": "2173",
     "title": "2 Storey Terrace House",
     "address": "No. 60, Jalan Sena 1/8, Taman Sena, Sungai Gadut, 71450 Seremban, Negeri Sembilan",
     "postcode": "71450",
@@ -37674,7 +37869,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2163",
+    "id": "2174",
     "title": "1 Storey Terrace House",
     "address": "No. 4905, Jalan Desa Puteri 32, Taman Desa Puteri, 72100 Bahau, Negeri Sembilan",
     "postcode": "72100",
@@ -37692,7 +37887,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2164",
+    "id": "2175",
     "title": "1 Storey Terrace House",
     "address": "No. 271, Jalan Indah 5, Taman Serting Indah, 72120 Bandar Seri Jempol, Negeri Sembilan",
     "postcode": "72120",
@@ -37709,7 +37904,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2165",
+    "id": "2176",
     "title": "2 Storey Bungalow",
     "address": "No. 11, Jalan Senawang Perdana 3, Taman Senawang Perdana, 71450 Seremban, Negeri Sembilan",
     "postcode": "71450",
@@ -37726,7 +37921,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2166",
+    "id": "2177",
     "title": "2 Storey Terrace Shop Office",
     "address": "Jalan BBN 6/3A, Desa Cempaka, Putra Nilai, 71800 Nilai, Negeri Sembilan",
     "postcode": "71800",
@@ -37743,7 +37938,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2167",
+    "id": "2178",
     "title": "1 Storey Terrace House",
     "address": "No. 3200, Jalan RJ 5/17, Taman Rasah Jaya, 70300 Seremban, Negeri Sembilan",
     "postcode": "70300",
@@ -37762,7 +37957,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2168",
+    "id": "2179",
     "title": "2 Storey Terrace House",
     "address": "No. 330, Jalan T.M 12, Taman Mulia, 71700 Mantin, Negeri Sembilan",
     "postcode": "71700",
@@ -37780,7 +37975,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2169",
+    "id": "2180",
     "title": "2 Storey Terrace House",
     "address": "No. 356, Jalan Lazuli 14, Taman Lazuli 2, Off Jalan Labu, 70200 Seremban, Negeri Sembilan",
     "postcode": "70200",
@@ -37797,7 +37992,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2170",
+    "id": "2181",
     "title": "2 Storey Terrace House",
     "address": "Jalan Tiara Sendayan 2/13, Taman Tiara Sendayan, 71900 Labu, Negeri Sembilan",
     "postcode": "71900",
@@ -37817,7 +38012,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2171",
+    "id": "2182",
     "title": "2 Storey Terrace House",
     "address": "No. 701, Jalan Tiara Sendayan 2/9, Taman Tiara Sendayan, 71900 Labu, Negeri Sembilan",
     "postcode": "71900",
@@ -37837,7 +38032,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2172",
+    "id": "2183",
     "title": "2 Storey Terrace House",
     "address": "Jalan Anggerik 3, Laman Anggerik, Nilai Impian, 71800 Nilai, Negeri Sembilan",
     "postcode": "71800",
@@ -37854,7 +38049,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2173",
+    "id": "2184",
     "title": "2 Storey Terrace House",
     "address": "Jalan Tiara Sendayan 6/3, Taman Tiara Sendayan, 71900 Labu, Negeri Sembilan",
     "postcode": "71900",
@@ -37874,7 +38069,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2174",
+    "id": "2185",
     "title": "2 Storey Terrace House",
     "address": "Jalan Ara Sendayan 5/11, Ara Sendayan, 70300 Seremban, Negeri Sembilan",
     "postcode": "70300",
@@ -37892,7 +38087,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2175",
+    "id": "2186",
     "title": "2 Storey Terrace House",
     "address": "Jalan Suriaman 3/2, Suriaman 3, 71950 Bandar Sri Sendayan, Negeri Sembilan",
     "postcode": "71950",
@@ -37910,7 +38105,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2176",
+    "id": "2187",
     "title": "2 Storey Terrace House",
     "address": "Jalan Ekar 4/6, Residensi Prima Bandar Ekar, Bandar Ekar, 71200 Rantau, Negeri Sembilan",
     "postcode": "71200",
@@ -37927,7 +38122,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2177",
+    "id": "2188",
     "title": "2 Storey Semi Detached House",
     "address": "No. 237, Jalan Hijayu 2/30, Resort Homes, Hijayu 2, Bandar Sri Sendayan, 71950, Negeri Sembilan",
     "postcode": "71950",
@@ -37946,7 +38141,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2178",
+    "id": "2189",
     "title": "Terrace House",
     "address": "Jalan Belian 1, Taman Belian, Batu 9, Jalan Pantai, 71050 Port Dickson, Negeri Sembilan",
     "postcode": "71050",
@@ -37963,7 +38158,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2179",
+    "id": "2190",
     "title": "2 Storey Terrace House",
     "address": "No. 2089, Jalan Tiara Sendayan 6/3, Taman Tiara Sendayan, 71900 Labu, Negeri Sembilan",
     "postcode": "71900",
@@ -37983,7 +38178,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2180",
+    "id": "2191",
     "title": "2 Storey Terrace House",
     "address": "No. 1251, Jalan Ara Sendayan 5/11, Ara Sendayan, 70300 Seremban, Negeri Sembilan",
     "postcode": "70300",
@@ -38001,7 +38196,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2181",
+    "id": "2192",
     "title": "1 Storey Semi Detached House",
     "address": "No. 18, Jalan Belian 1, Taman Belian, Batu 9, Jalan Pantai, 71050 Port Dickson, Negeri Sembilan",
     "postcode": "71050",
@@ -38018,7 +38213,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2182",
+    "id": "2193",
     "title": "2 Storey Semi Detached House",
     "address": "No. 237, Jalan Hijayu 2/30, Resort Homes, Hijayu 2, 71950 Bandar Sri Sendayan, Negeri Sembilan",
     "postcode": "71950",
@@ -38037,7 +38232,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2183",
+    "id": "2194",
     "title": "2 Storey Terrace House",
     "address": "No. 65, Jalan Anggerik 3, Laman Anggerik, Nilai Impian, 71800 Nilai, Negeri Sembilan",
     "postcode": "71800",
@@ -38054,7 +38249,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2184",
+    "id": "2195",
     "title": "2 Storey Terrace House",
     "address": "No. 914, Jalan Suriaman 3/2, Suriaman 3, 71950 Bandar Sri Sendayan, Negeri Sembilan",
     "postcode": "71950",
@@ -38072,7 +38267,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2185",
+    "id": "2196",
     "title": "2 Storey Terrace House",
     "address": "No. 296, Jalan Ekar 4/6, Residensi Prima Bandar Ekar, Bandar Ekar, 71200 Rantau, Negeri Sembilan",
     "postcode": "71200",
@@ -38089,7 +38284,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2186",
+    "id": "2197",
     "title": "2 Storey Terrace House",
     "address": "No. 687, Jalan Tiara Sendayan 2/13, Taman Tiara Sendayan, 71900 Labu, Negeri Sembilan",
     "postcode": "71900",
@@ -38109,7 +38304,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2187",
+    "id": "2198",
     "title": "2 Storey Terrace House",
     "address": "No. 99, Laman Azalea 2/1, Laman Azalea, 71800, Seremban, Negeri Sembilan",
     "postcode": "71800",
@@ -38126,7 +38321,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2188",
+    "id": "2199",
     "title": "Industrial Land",
     "address": "Lot 10, Batu 6, Jalan Seremban, Kawasan Industri Depo Lori, 71010, Lukut, Port Dickson, Negeri Sembilan",
     "postcode": "71010",
@@ -38143,7 +38338,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2189",
+    "id": "2200",
     "title": "1 Storey Terrace House",
     "address": "PT. 11016, Jalan BBN 6/1J, Desa Cempaka, Putra Nilai, 71800 Nilai, Negeri Sembilan",
     "postcode": "11016",
@@ -38160,7 +38355,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2190",
+    "id": "2201",
     "title": "1 Storey Terrace House",
     "address": "Taman Jaya Lukut, 71010 Port Dickson, Negeri Sembilan",
     "postcode": "71010",
@@ -38177,7 +38372,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2191",
+    "id": "2202",
     "title": "2 Storey Terrace House",
     "address": "Jalan Laman Sendayan 1A/4, Laman Sendayan, 71950 Bandar Sri Sendayan, Negeri Sembilan",
     "postcode": "71950",
@@ -38198,7 +38393,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2192",
+    "id": "2203",
     "title": "1 Storey Terrace House",
     "address": "Taman Tiong Seng Block, 71000 Port Dickson, Negeri Sembilan",
     "postcode": "71000",
@@ -38215,7 +38410,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2193",
+    "id": "2204",
     "title": "2 Storey Terrace House",
     "address": "No. 279, Jalan Duyung 11, Taman Duyung, 70200 Seremban, Negeri Sembilan",
     "postcode": "70200",
@@ -38232,7 +38427,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2194",
+    "id": "2205",
     "title": "2 Storey Terrace House",
     "address": "Jalan Cempaka 21, Taman Cempaka Heights, 70450 Seremban, Negeri Sembilan",
     "postcode": "70450",
@@ -38249,7 +38444,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2195",
+    "id": "2206",
     "title": "1 Storey Terrace House",
     "address": "No. 120, Jalan Musytari 9, Taman Musytari, 72200 Batu Kikir, Negeri Sembilan",
     "postcode": "72200",
@@ -38268,7 +38463,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2196",
+    "id": "2207",
     "title": "2 Storey Terrace House",
     "address": "No. 81, Jalan Laman Sendayan 1A/4, Laman Sendayan, 71950 Bandar Sri Sendayan, Negeri Sembilan",
     "postcode": "71950",
@@ -38289,7 +38484,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2197",
+    "id": "2208",
     "title": "1 Storey Terrace House",
     "address": "No. 23, Taman Tiong Seng Block, 71000 Port Dickson, Negeri Sembilan",
     "postcode": "71000",
@@ -38306,7 +38501,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2198",
+    "id": "2209",
     "title": "2 Storey Terrace House",
     "address": "No. 48, Jalan Cempaka 21, Taman Cempaka Heights, 70450 Seremban, Negeri Sembilan",
     "postcode": "70450",
@@ -38323,7 +38518,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2199",
+    "id": "2210",
     "title": "1 Storey Terrace House",
     "address": "No. 8579, Taman Jaya Lukut, 71010 Port Dickson, Negeri Sembilan",
     "postcode": "71010",
@@ -38340,7 +38535,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2200",
+    "id": "2211",
     "title": "2 Storey Terrace House",
     "address": "Jalan Desa Kiara 5, Taman Desa Kiara, Sikamat, 70400 Seremban, Negeri Sembilan",
     "postcode": "70400",
@@ -38357,7 +38552,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2201",
+    "id": "2212",
     "title": "2 Storey Terrace House",
     "address": "Jalan Bayu Sutera 2/10, Bayu Sutera, Bandar Sri Sendayan, 71960 Port Dickson, Negeri Sembilan",
     "postcode": "71960",
@@ -38374,7 +38569,43 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2202",
+    "id": "2213",
+    "title": "2 Storey Bungalow House",
+    "address": "Lot 9707 (also known as No. 53), Jalan Tasik Senangin 15/5, 71750, Bandar Tasik Senangin, Lenggeng, Negeri Sembilan",
+    "postcode": "71750",
+    "state": "Negeri Sembilan",
+    "area": "Lenggeng",
+    "reservePrice": 485000,
+    "auctionDate": "4th Feb 2027 (Thu)",
+    "landArea": "4,004 sq.ft",
+    "builtUp": "—",
+    "tenure": "—",
+    "type": "Semi-D/Bungalow",
+    "images": [
+      "https://drive.google.com/thumbnail?id=1OtMQNgbHvKsmcOcWxoEzErwWqOYE2da_&sz=w800",
+      "https://drive.google.com/thumbnail?id=1nhM7zphX0EDYJFO8UzKHHxWvVT-1ie63&sz=w800"
+    ]
+  },
+  {
+    "id": "2214",
+    "title": "2 Storey Bungalow",
+    "address": "Lot 10078, Jalan Tasik Senangin 9/8, 71750, Bandar Tasik Senangin, Lenggeng, Negeri Sembilan",
+    "postcode": "10078",
+    "state": "Negeri Sembilan",
+    "area": "Lenggeng",
+    "reservePrice": 485000,
+    "auctionDate": "4th Feb 2027 (Thu)",
+    "landArea": "4,004 sq.ft",
+    "builtUp": "—",
+    "tenure": "—",
+    "type": "Semi-D/Bungalow",
+    "images": [
+      "https://drive.google.com/thumbnail?id=1OtMQNgbHvKsmcOcWxoEzErwWqOYE2da_&sz=w800",
+      "https://drive.google.com/thumbnail?id=1nhM7zphX0EDYJFO8UzKHHxWvVT-1ie63&sz=w800"
+    ]
+  },
+  {
+    "id": "2215",
     "title": "1 Storey Terrace House",
     "address": "No. 250, Jalan BIL 1, Taman Bayu Indera Lukut, 71010 Port Dickson, Negeri Sembilan",
     "postcode": "71010",
@@ -38393,7 +38624,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2203",
+    "id": "2216",
     "title": "2 Storey Terrace House",
     "address": "Jalan Iringan Bayu 19, Precint 2, Taman Iringan Bayu, 70300 Seremban, Negeri Sembilan",
     "postcode": "70300",
@@ -38411,7 +38642,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2204",
+    "id": "2217",
     "title": "2 Storey Terrace House",
     "address": "Jalan Warisan Puteri A69, Precint 6, Taman Warisan Puteri, 70400 Seremban, Negeri Sembilan",
     "postcode": "70400",
@@ -38432,7 +38663,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2205",
+    "id": "2218",
     "title": "1 Storey Semi Detached House",
     "address": "Jalan Bukit Senawang Perdana 41, Taman Bukit Senawang Perdana, 71450 Seremban, Negeri Sembilan",
     "postcode": "71450",
@@ -38449,7 +38680,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2206",
+    "id": "2219",
     "title": "Apartment",
     "address": "Pangsapuri Kalista 1, Persiaran S2 G1, Seksyen G, Seremban 2, 70300 Seremban, Negeri Sembilan",
     "postcode": "70300",
@@ -38466,7 +38697,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2207",
+    "id": "2220",
     "title": "2 Storey Terrace House",
     "address": "No. 623, Jalan Nada Alam 4/4, Taman Nada Alam, 71700 Mantin, Negeri Sembilan",
     "postcode": "71700",
@@ -38483,7 +38714,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2208",
+    "id": "2221",
     "title": "1 Storey Terrace House",
     "address": "No. 305, Jalan Bil 1, Taman Bayu Indera Lukut (Bayu 1), 71010 Port Dickson, Negeri Sembilan",
     "postcode": "71010",
@@ -38502,7 +38733,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2209",
+    "id": "2222",
     "title": "2 Storey Terrace House",
     "address": "No. 142, Jalan Hijayu Aman 1/4, Hijayu Aman, 71950 Bandar Sri Sendayan, Negeri Sembilan",
     "postcode": "71950",
@@ -38519,7 +38750,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2210",
+    "id": "2223",
     "title": "Terrace House",
     "address": "No. 1009, Jalan Tiara Sendayan 3/1, Taman Tiara Sendayan, Labu 71900, Negeri Sembilan",
     "postcode": "71900",
@@ -38539,7 +38770,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2211",
+    "id": "2224",
     "title": "Terrace House",
     "address": "No. 520, Lorong Anggerik 23, Bandar Sunggala, Port Dickson 71050, Negeri Sembilan",
     "postcode": "71050",
@@ -38556,7 +38787,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2212",
+    "id": "2225",
     "title": "Vacant Land",
     "address": "Lot 23790, Jalan Palma Jaya 9, Taman Palma Jaya, 70400 Seremban, Negeri Sembilan",
     "postcode": "23790",
@@ -38573,7 +38804,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2213",
+    "id": "2226",
     "title": "1 Storey Semi Detached House",
     "address": "No. 248, Jalan Palma 8 (Jalan Palma Jaya 8), Taman PJ Perdana, 70400 Seremban, Negeri Sembilan",
     "postcode": "70400",
@@ -38590,7 +38821,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2214",
+    "id": "2227",
     "title": "2 Storey Terrace House",
     "address": "No. 23, Jalan GV 17, Taman Green View, 71250 Port Dickson, Negeri Sembilan",
     "postcode": "71250",
@@ -38607,7 +38838,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2215",
+    "id": "2228",
     "title": "2 Storey Terrace House",
     "address": "Jalan BSS 3/1B, Bandar Seremban Selatan, 71450 Seremban, Negeri Sembilan",
     "postcode": "71450",
@@ -38624,7 +38855,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2216",
+    "id": "2229",
     "title": "2 Storey Terrace House",
     "address": "No. 22, Jalan Iringan Bayu 19, Precint 2, Taman Iringan Bayu, 70300 Seremban, Negeri Sembilan",
     "postcode": "70300",
@@ -38642,7 +38873,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2217",
+    "id": "2230",
     "title": "1 Storey Semi Detached House",
     "address": "No. 232, Jalan Bukit Senawang Perdana 41, Taman Bukit Senawang Perdana, 71450 Seremban, Negeri Sembilan",
     "postcode": "71450",
@@ -38659,7 +38890,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2218",
+    "id": "2231",
     "title": "Apartment",
     "address": "Unit No. 1-13-06, Pangsapuri Kalista 1, Persiaran S2 G1, Seksyen G, Seremban 2, 70300 Seremban, Negeri Sembilan",
     "postcode": "70300",
@@ -38676,7 +38907,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2219",
+    "id": "2232",
     "title": "2 Storey Terrace House",
     "address": "No. 2661, Jalan BSS 3/1B, Bandar Seremban Selatan, 71450 Seremban, Negeri Sembilan",
     "postcode": "71450",
@@ -38693,7 +38924,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2220",
+    "id": "2233",
     "title": "Terrace House",
     "address": "Jalan Jasper Jaya 7, Taman Jasper Jaya, 70200 Seremban, Negeri Sembilan",
     "postcode": "70200",
@@ -38710,7 +38941,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2221",
+    "id": "2234",
     "title": "Terrace House",
     "address": "Lorong Molek 1, Taman Rashidah Indah, 70400 Seremban, Negeri Sembilan",
     "postcode": "70400",
@@ -38727,7 +38958,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2222",
+    "id": "2235",
     "title": "Terrace House",
     "address": "Jalan Rimbun Aman 2, Taman Rimbun Aman, Seremban 2 Heights, 70200 Seremban, Negeri Sembilan",
     "postcode": "70200",
@@ -38744,7 +38975,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2223",
+    "id": "2236",
     "title": "Terrace House",
     "address": "Jalan NSC 2/4, Taman Nusa Seri Cengal, 71700 Mantin, Negeri Sembilan",
     "postcode": "71700",
@@ -38761,7 +38992,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2224",
+    "id": "2237",
     "title": "2 Storey Terrace Shop Office",
     "address": "No. 39, Jalan Seruling Jaya 2, Taman Seruling Jaya, Off Jalan Labu, 70200 Seremban, Negeri Sembilan",
     "postcode": "70200",
@@ -38778,7 +39009,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2225",
+    "id": "2238",
     "title": "1 Storey Terrace House",
     "address": "No. 292, Jalan Permai Impian 8, Taman Permai Impian, 70300 Seremban, Negeri Sembilan",
     "postcode": "70300",
@@ -38795,7 +39026,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2226",
+    "id": "2239",
     "title": "1 Storey Terrace House",
     "address": "No. 112, Jalan Kemuning 3, Taman Kemuning, 70450 Seremban, Negeri Sembilan",
     "postcode": "70450",
@@ -38812,7 +39043,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2227",
+    "id": "2240",
     "title": "1 Storey Terrace House",
     "address": "Jalan BIL 24, Taman Bayu Indera, Lukut, 71010 Port Dickson, Negeri Sembilan",
     "postcode": "71010",
@@ -38831,7 +39062,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2228",
+    "id": "2241",
     "title": "1 Storey Terrace House",
     "address": "Premises No. 841, Jalan BIL 24, Taman Bayu Indera, Lukut, 71000 Port Dickson, Negeri Sembilan",
     "postcode": "71000",
@@ -38850,7 +39081,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2229",
+    "id": "2242",
     "title": "A single storey detached factory with a double storey office annexed",
     "address": "No. 247, Jalan Industri Galla 13, Galla Industrial Park, 70200 Seremban, Negeri Sembilan",
     "postcode": "70200",
@@ -38867,7 +39098,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2230",
+    "id": "2243",
     "title": "2 Storey Terrace House",
     "address": "No. 22, Jalan Iringan Bayu 19, Precint 2, Taman Iringan Bayu, 70300 Seremban, Negeri Sembilan",
     "postcode": "70300",
@@ -38885,7 +39116,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2231",
+    "id": "2244",
     "title": "2 Storey Terrace House",
     "address": "No. 648, Jalan BSS 1/3P, Bandar Seremban Selatan, 71450 Seremban, Negeri Sembilan",
     "postcode": "71450",
@@ -38902,7 +39133,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2232",
+    "id": "2245",
     "title": "Apartment",
     "address": "Unit No. LP3-12-21, Block LP3, Laman Komersil Areca, Putra Nilai, 71800 Nilai, Negeri Sembilan",
     "postcode": "71800",
@@ -38919,7 +39150,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2233",
+    "id": "2246",
     "title": "2 Storey Terrace House",
     "address": "No. 283, Jalan Azalea 4/4, Nilai Utama, 71800 Nilai, Negeri Sembilan",
     "postcode": "71800",
@@ -38936,7 +39167,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2234",
+    "id": "2247",
     "title": "2 Storey Semi Detached House",
     "address": "No. 491, Jalan Margosa 16/1, Taman Bukit Margosa, 70400 Seremban, Negeri Sembilan",
     "postcode": "70400",
@@ -38953,7 +39184,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2235",
+    "id": "2248",
     "title": "2 Storey Terrace House",
     "address": "No. 1130, Jalan Hijayu 3/43, Hijayu 3, 71950 Bandar Sri Sendayan, Negeri Sembilan",
     "postcode": "71950",
@@ -38974,7 +39205,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2236",
+    "id": "2249",
     "title": "2 Storey Terrace House",
     "address": "No. 399, Jalan Springhill 7/9, Residence 7, Bandar Springhill, 71010 Port Dickson, Negeri Sembilan",
     "postcode": "71010",
@@ -38991,7 +39222,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2237",
+    "id": "2250",
     "title": "Terrace House",
     "address": "Jalan Meranti Lestari Utama 5, Taman Meranti Lestari, Kota, 71350, Negeri Sembilan",
     "postcode": "71350",
@@ -39008,7 +39239,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2238",
+    "id": "2251",
     "title": "1 Storey Terrace House",
     "address": "Jalan Desa PD 7, Taman Desa PD, 71200 Port Dickson, Negeri Sembilan",
     "postcode": "71200",
@@ -39026,7 +39257,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2239",
+    "id": "2252",
     "title": "2 Storey Detached House",
     "address": "Lorong Laman Kemboja 1/2, Kota Seriemas, Labu, 71800 Nilai, Negeri Sembilan",
     "postcode": "71800",
@@ -39043,7 +39274,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2240",
+    "id": "2253",
     "title": "2 Storey Terrace House",
     "address": "Jalan Bukit Citra 8/2, Taman Bukit Citra, 71700 Mantin, Negeri Sembilan",
     "postcode": "71700",
@@ -39060,7 +39291,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2241",
+    "id": "2254",
     "title": "2 Storey Terrace House",
     "address": "Jalan Bukit Senawang Perdana 48, Taman Bukit Senawang Perdana, 71450 Seremban, Negeri Sembilan",
     "postcode": "71450",
@@ -39077,7 +39308,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2242",
+    "id": "2255",
     "title": "Condominium",
     "address": "Block N, PD Perdana Condo Resort, Batu 5 1/2, Jalan Pantai, 71000 Port Dickson, Negeri Sembilan",
     "postcode": "71000",
@@ -39094,7 +39325,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2243",
+    "id": "2256",
     "title": "2 Storey Detached House",
     "address": "Jalan RK 3/3, Rasah Kemayan, 70300 Seremban, Negeri Sembilan",
     "postcode": "70300",
@@ -39111,7 +39342,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2244",
+    "id": "2257",
     "title": "2 Storey Terrace House",
     "address": "Jalan SJ 2/3A, Taman Seremban Jaya, 70450 Seremban, Negeri Sembilan",
     "postcode": "70450",
@@ -39129,7 +39360,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2245",
+    "id": "2258",
     "title": "2 Storey Terrace House",
     "address": "No. 551, Jalan Hijayu 1/19, Hijayu 1, 71950 Bandar Sri Sendayan, Negeri Sembilan",
     "postcode": "71950",
@@ -39148,7 +39379,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2246",
+    "id": "2259",
     "title": "2 Storey Terrace House",
     "address": "No. 83, Jalan Bukit Senawang Perdana 48, Taman Bukit Senawang Perdana, 71450 Seremban, Negeri Sembilan",
     "postcode": "71450",
@@ -39165,7 +39396,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2247",
+    "id": "2260",
     "title": "2 Storey Terrace House",
     "address": "Jalan RJ 2/18, Taman Rasah Jaya, 70300 Seremban, Negeri Sembilan",
     "postcode": "70300",
@@ -39184,7 +39415,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2248",
+    "id": "2261",
     "title": "Apartment",
     "address": "Block D, PD Tiara Bay Apartment, Batu 13, Jalan Pantai, 71250 Port Dickson, Negeri Sembilan",
     "postcode": "71250",
@@ -39203,7 +39434,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2249",
+    "id": "2262",
     "title": "2 Storey Terrace House",
     "address": "Jalan Suriaman 2/35, Suriaman 2, 71950 Bandar Sri Sendayan, Negeri Sembilan",
     "postcode": "71950",
@@ -39222,24 +39453,24 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2250",
-    "title": "Terrace House",
+    "id": "2263",
+    "title": "1 Storey Terrace House",
     "address": "Jalan Miel 27/S1, Taman Pedas Perdana, 71400 Pedas, Negeri Sembilan",
     "postcode": "71400",
     "state": "Negeri Sembilan",
     "area": "Pedas",
     "reservePrice": 260000,
     "auctionDate": "15th Feb 2027 (Mon)",
-    "landArea": "—",
+    "landArea": "1,765 sq.ft",
     "builtUp": "—",
-    "tenure": "—",
+    "tenure": "Freehold",
     "type": "Terrace",
     "images": [
       "https://drive.google.com/thumbnail?id=1dK8edbJUhT4FDGRJymAA1JlQDi4zagot&sz=w800"
     ]
   },
   {
-    "id": "2251",
+    "id": "2264",
     "title": "1 Storey Terrace House",
     "address": "No. 246, Jalan Merak 8, Taman Thivy Jaya, 70100 Seremban, Negeri Sembilan",
     "postcode": "70100",
@@ -39256,7 +39487,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2252",
+    "id": "2265",
     "title": "2 Storey Terrace House",
     "address": "Jalan Nusari Aman 8/4, Nusari Aman 3, 71950 Bandar Sri Sendayan, Negeri Sembilan",
     "postcode": "71950",
@@ -39275,7 +39506,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2253",
+    "id": "2266",
     "title": "2 Storey Terrace House",
     "address": "No. 8, Jalan Bukit Citra 8/2, Taman Bukit Citra, 71700 Mantin, Negeri Sembilan",
     "postcode": "71700",
@@ -39292,7 +39523,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2254",
+    "id": "2267",
     "title": "1 Storey Terrace House",
     "address": "No. 505, Jalan Miel 27/S1, Taman Pedas Perdana, 71400 Pedas, Negeri Sembilan",
     "postcode": "71400",
@@ -39309,7 +39540,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2255",
+    "id": "2268",
     "title": "2 Storey Terrace House",
     "address": "No. 22, Jalan Springhill 10/1, Bandar Springhill, 71010 Port Dickson, Negeri Sembilan",
     "postcode": "71010",
@@ -39327,7 +39558,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2256",
+    "id": "2269",
     "title": "1 Storey Terrace House",
     "address": "No. 4751, Jalan Desa Puteri 30, Taman Desa Puteri, 72100 Bahau, Negeri Sembilan",
     "postcode": "72100",
@@ -39345,7 +39576,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2257",
+    "id": "2270",
     "title": "Commercial Land",
     "address": "Lot No. 12832, Taman Seremban Jaya, 70450 Seremban, Negeri Sembilan",
     "postcode": "12832",
@@ -39363,7 +39594,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2258",
+    "id": "2271",
     "title": "1 Storey Terrace House",
     "address": "No. 209, Lorong TSR 5/3, Taman Dato' Sedia Raja, 71300 Rembau, Negeri Sembilan",
     "postcode": "71300",
@@ -39380,7 +39611,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2259",
+    "id": "2272",
     "title": "Condominium",
     "address": "Unit No. N910, Block N, PD Perdana Condo Resort, Batu 5 1/2, Jalan Pantai, 71000 Port Dickson, Negeri Sembilan",
     "postcode": "71000",
@@ -39397,7 +39628,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2260",
+    "id": "2273",
     "title": "2 Storey Terrace House",
     "address": "No. 1457, Jalan RJ 2/18, Taman Rasah Jaya, 70300 Seremban, Negeri Sembilan",
     "postcode": "70300",
@@ -39416,7 +39647,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2261",
+    "id": "2274",
     "title": "Apartment",
     "address": "Unit No. D-5-31, Block D, PD Tiara Bay Apartment, Batu 13, Jalan Pantai, 71250 Port Dickson, Negeri Sembilan",
     "postcode": "71250",
@@ -39435,7 +39666,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2262",
+    "id": "2275",
     "title": "2 Storey Terrace House",
     "address": "No. 2393, Jalan SJ 2/3A, Taman Seremban Jaya, 70450 Seremban, Negeri Sembilan",
     "postcode": "70450",
@@ -39453,7 +39684,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2263",
+    "id": "2276",
     "title": "2 Storey Detached House",
     "address": "No. 141, Lorong Laman Kemboja 1/2, Kota Seriemas, Labu, 71800 Nilai, Negeri Sembilan",
     "postcode": "71800",
@@ -39470,7 +39701,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2264",
+    "id": "2277",
     "title": "2 Storey Terrace House",
     "address": "No. 101, Jalan Nusari Aman 8/4, Nusari Aman 3, 71950 Bandar Sri Sendayan, Negeri Sembilan",
     "postcode": "71950",
@@ -39489,7 +39720,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2265",
+    "id": "2278",
     "title": "1 Storey Terrace House",
     "address": "No. 50, Jalan Iringan Bayu 2, Taman Iringan Bayu Precint 1, 70300 Seremban, Negeri Sembilan",
     "postcode": "70300",
@@ -39507,7 +39738,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2266",
+    "id": "2279",
     "title": "1 Storey Terrace House",
     "address": "No. 672, Jalan Nusari Bayu 2/7, Nusari Bayu 1, 71950 Bandar Sri Sendayan, Negeri Sembilan",
     "postcode": "71950",
@@ -39524,7 +39755,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2267",
+    "id": "2280",
     "title": "1 Storey Semi Detached House",
     "address": "No. 233, Lorong Wawasan 11, Taman Wawasan, 71010 Port Dickson, Negeri Sembilan",
     "postcode": "71010",
@@ -39541,7 +39772,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2268",
+    "id": "2281",
     "title": "2 Storey Terrace House",
     "address": "No. 337, Lorong Iringan Bayu 35/2, Precint 3, Taman Iringan Bayu, Mambau, 70300 Seremban, Negeri Sembilan",
     "postcode": "70300",
@@ -39559,7 +39790,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2269",
+    "id": "2282",
     "title": "Apartment",
     "address": "Unit No. D-7-8, Glory Beach Resort, Batu 2, Jalan Pantai, 71000 Port Dickson, Negeri Sembilan",
     "postcode": "71000",
@@ -39576,7 +39807,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2270",
+    "id": "2283",
     "title": "2 Storey Terrace House",
     "address": "Jalan TAN 5/10, Taman Tuanku Ampuan Najihah, Sungai Gadut, 71450 Seremban, Negeri Sembilan",
     "postcode": "71450",
@@ -39593,7 +39824,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2271",
+    "id": "2284",
     "title": "2 Storey Terrace House",
     "address": "No. 1088, Resort Residence, Jalan Hijayu 2/65, Hijayu 2, 71950 Bandar Sri Sendayan, Negeri Sembilan",
     "postcode": "71950",
@@ -39612,7 +39843,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2272",
+    "id": "2285",
     "title": "2 Storey Terrace House",
     "address": "Taman Mok Sum, Jalan Rasah, 70300 Seremban, Negeri Sembilan",
     "postcode": "70300",
@@ -39629,7 +39860,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2273",
+    "id": "2286",
     "title": "2 Storey Terrace House",
     "address": "No.1414, Jalan Hijayu 2/75, Resort Residence 2, Hijayu 2, 71950 Bandar Sri Sendayan, Seremban, Negeri Sembilan",
     "postcode": "71950",
@@ -39648,7 +39879,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2274",
+    "id": "2287",
     "title": "1 Storey Terrace House",
     "address": "No. 218, Jalan Cengal 5, Taman Ampangan, Jalan Kuala Pilah, 70400 Seremban, Negeri Sembilan",
     "postcode": "70400",
@@ -39665,7 +39896,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2275",
+    "id": "2288",
     "title": "Terrace House",
     "address": "Jalan Nusa Intan 1/11, Taman Nusa Intan, 70400 Seremban, Negeri Sembilan",
     "postcode": "70400",
@@ -39683,7 +39914,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2276",
+    "id": "2289",
     "title": "2 Storey Terrace House",
     "address": "No. 662, Lorong Iringan Bayu 42/2, Precint 8, Taman Iringan Bayu, 70300 Seremban, Negeri Sembilan",
     "postcode": "70300",
@@ -39701,7 +39932,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2277",
+    "id": "2290",
     "title": "2 Storey Terrace House",
     "address": "No. 202, Jalan Melati 5, Taman Dusun Setia, 70100 Seremban, Negeri Sembilan",
     "postcode": "70100",
@@ -39718,7 +39949,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2278",
+    "id": "2291",
     "title": "2 Storey Terrace House",
     "address": "No. 57, Jalan Pulai Impian 2, Taman Pulai Impian, 70400 Seremban, Negeri Sembilan",
     "postcode": "70400",
@@ -39735,7 +39966,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2279",
+    "id": "2292",
     "title": "1 Storey Terrace House",
     "address": "No. 26, Jalan Dahlia Kampung Jelawai, Blok 3, Rumah Rakyat Gemencheh 2, 73200 Gemencheh, Negeri Sembilan",
     "postcode": "73200",
@@ -39752,7 +39983,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2280",
+    "id": "2293",
     "title": "2 Storey Cluster House",
     "address": "No. 35, Lorong Jujur Kanan 10, Taman Jujur, 70400 Seremban, Negeri Sembilan",
     "postcode": "70400",
@@ -39769,7 +40000,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2281",
+    "id": "2294",
     "title": "1 Storey Semi Detached House",
     "address": "No. 205, Jalan Bukit Jed 7/2, Taman Seri Bukit Jed, 70200 Seremban, Negeri Sembilan",
     "postcode": "70200",
@@ -39786,7 +40017,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2282",
+    "id": "2295",
     "title": "2 Storey Terrace House",
     "address": "No. 160, Jalan Residensi SIGC 6, Residensi SIGC, 70400 Seremban, Negeri Sembilan",
     "postcode": "70400",
@@ -39804,7 +40035,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2283",
+    "id": "2296",
     "title": "1 Storey Semi Detached House",
     "address": "Lorong Rahmat 2, Taman Temiang Jaya, 70400 Seremban, Negeri Sembilan",
     "postcode": "70400",
@@ -39821,7 +40052,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2284",
+    "id": "2297",
     "title": "2 Storey Terrace House",
     "address": "No. 2087, Jalan Tiara Sendayan 6/3, Taman Tiara Sendayan, 71900 Labu, Negeri Sembilan",
     "postcode": "71900",
@@ -39841,7 +40072,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2285",
+    "id": "2298",
     "title": "2 Storey Terrace House",
     "address": "Jalan Tiara Sendayan 8/10, Taman Tiara Sendayan, 71900 Labu, Negeri Sembilan",
     "postcode": "71900",
@@ -39861,7 +40092,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2286",
+    "id": "2299",
     "title": "1 Storey Terrace House",
     "address": "Jalan BIL 44, Taman Bayu Indera Lukut, 71010 Port Dickson, Negeri Sembilan",
     "postcode": "71010",
@@ -39880,7 +40111,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2287",
+    "id": "2300",
     "title": "Apartment",
     "address": "Arowana Apartment, Taman Arowana Impian, 70300 Seremban, Negeri Sembilan",
     "postcode": "70300",
@@ -39897,7 +40128,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2288",
+    "id": "2301",
     "title": "2 Storey Terrace House",
     "address": "No. 1043, Jalan Ara Sendayan 5/6, Ara Sendayan, 70300 Seremban, Negeri Sembilan",
     "postcode": "70300",
@@ -39915,7 +40146,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2289",
+    "id": "2302",
     "title": "2 Storey Terrace House",
     "address": "No. 312, Jalan Bayu Sutera 1/8, Taman Bayu Sutera, 71960 Port Dickson, Negeri Sembilan",
     "postcode": "71960",
@@ -39932,7 +40163,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2290",
+    "id": "2303",
     "title": "1 Storey Semi Detached House",
     "address": "No. 283, Lorong Rahmat 2, Taman Temiang Jaya, 70400 Seremban, Negeri Sembilan",
     "postcode": "70400",
@@ -39949,7 +40180,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2291",
+    "id": "2304",
     "title": "2 Storey Terrace House",
     "address": "Jalan Kayangan 6, Taman Kayangan, 71700 Mantin, Negeri Sembilan",
     "postcode": "71700",
@@ -39966,7 +40197,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2292",
+    "id": "2305",
     "title": "2 Storey Terrace House",
     "address": "No. 49, Jalan TAN 5/10, Taman Tuanku Ampuan Najihah, Sungai Gadut, 71450 Seremban, Negeri Sembilan",
     "postcode": "71450",
@@ -39983,7 +40214,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2293",
+    "id": "2306",
     "title": "2 Storey Terrace House",
     "address": "No. 2803, Jalan Tiara Sendayan 8/10, Taman Tiara Sendayan, 71900 Labu, Negeri Sembilan",
     "postcode": "71900",
@@ -40003,7 +40234,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2294",
+    "id": "2307",
     "title": "1 Storey Terrace House",
     "address": "No. 1308, Jalan BIL 44, Taman Bayu Indera Lukut, 71010 Port Dickson, Negeri Sembilan",
     "postcode": "71010",
@@ -40022,7 +40253,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2295",
+    "id": "2308",
     "title": "2 Storey Terrace House",
     "address": "No. 826, Taman Mok Sum, Jalan Rasah, 70300 Seremban, Negeri Sembilan",
     "postcode": "70300",
@@ -40039,7 +40270,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2296",
+    "id": "2309",
     "title": "2 Storey Terrace House",
     "address": "No. 310, Jalan Forest Heights 2/14, Precint 2, Forest Heights, 70450 Seremban, Negeri Sembilan",
     "postcode": "70450",
@@ -40057,7 +40288,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2297",
+    "id": "2310",
     "title": "Office Lot (First Floor)",
     "address": "Unit No. 85-1, Jalan Taman Komersial Senawang 4, Taman Komersial Senawang, 70450 Seremban, Negeri Sembilan",
     "postcode": "70450",
@@ -40074,7 +40305,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2298",
+    "id": "2311",
     "title": "1 Storey Terrace House",
     "address": "Jalan Ekar 4/25, Taman Bandar Ekar, 71200 Rantau, Negeri Sembilan",
     "postcode": "71200",
@@ -40091,7 +40322,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2299",
+    "id": "2312",
     "title": "2 Storey Terrace House",
     "address": "No. 141, Jalan Kayangan 6, Taman Kayangan, 71700 Mantin, Negeri Sembilan",
     "postcode": "71700",
@@ -40108,7 +40339,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2300",
+    "id": "2313",
     "title": "1 Storey Bungalow House",
     "address": "No. 328, Jalan Bukit Senawang Perdana 12, Taman Bukit Senawang Perdana, 71450 Seremban, Negeri Sembilan",
     "postcode": "71450",
@@ -40125,7 +40356,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2301",
+    "id": "2314",
     "title": "Apartment",
     "address": "Unit No. D-3-06, Arowana Apartment, Taman Arowana Impian, 70300 Seremban, Negeri Sembilan",
     "postcode": "70300",
@@ -40142,7 +40373,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2302",
+    "id": "2315",
     "title": "1 Storey Terrace House",
     "address": "Jalan Cengal 5, Taman Ampangan, Jalan Kuala Pilah, 70400 Seremban, Negeri Sembilan",
     "postcode": "70400",
@@ -40159,7 +40390,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2303",
+    "id": "2316",
     "title": "Apartment",
     "address": "Unit No. B-1-07, Pangsapuri Kalista 2, Jalan S2 G3, Seksyen G, Seremban 2, 70300 Seremban, Negeri Sembilan",
     "postcode": "70300",
@@ -40176,7 +40407,24 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2304",
+    "id": "2317",
+    "title": "1 Storey Semi Detached House",
+    "address": "Lot 7063, Taman Merak, 73200 Gemencheh, Negeri Sembilan",
+    "postcode": "73200",
+    "state": "Negeri Sembilan",
+    "area": "Gemencheh",
+    "reservePrice": 225990,
+    "auctionDate": "16th Feb 2027 (Tue)",
+    "landArea": "2,342 sq.ft",
+    "builtUp": "—",
+    "tenure": "—",
+    "type": "Semi-D/Bungalow",
+    "images": [
+      "https://drive.google.com/thumbnail?id=1QXM-HaO3RCIBGrRetddUFTAEe_OM7h-R&sz=w800"
+    ]
+  },
+  {
+    "id": "2318",
     "title": "Terrace House",
     "address": "No. 101, Jalan GV 8, Taman Greenview Pasir Panjang, 71250 Port Dickson, Negeri Sembilan",
     "postcode": "71250",
@@ -40193,7 +40441,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2305",
+    "id": "2319",
     "title": "2 Storey Terrace House",
     "address": "No. 2080, Jalan Tiara Sendayan 6/3, Taman Tiara Sendayan, 71900 Labu, Negeri Sembilan",
     "postcode": "71900",
@@ -40213,7 +40461,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2306",
+    "id": "2320",
     "title": "2 Storey Terrace House",
     "address": "Jalan Kayangan 6, Taman Kayangan, 71700 Mantin, Negeri Sembilan",
     "postcode": "71700",
@@ -40230,7 +40478,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2307",
+    "id": "2321",
     "title": "Apartment",
     "address": "Unit No. C-3-34, Block C, PD Tiara Bay Apartments (Tiara Beach Resort), Batu 13, Jalan Pantai, Pasir Panjang, 71250 Port Dickson, Negeri Sembilan",
     "postcode": "71250",
@@ -40249,7 +40497,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2308",
+    "id": "2322",
     "title": "2 Storey Terrace House",
     "address": "No. 537, Lorong Iringan Bayu 35/8, Mekary, Precint 3, Taman Iringan Bayu, 70300 Seremban, Negeri Sembilan",
     "postcode": "70300",
@@ -40267,7 +40515,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2309",
+    "id": "2323",
     "title": "2 Storey Terrace House",
     "address": "Jalan Nada Alam 6/2, Taman Nada Alam, 71700 Mantin, Negeri Sembilan",
     "postcode": "71700",
@@ -40284,7 +40532,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2310",
+    "id": "2324",
     "title": "2 Storey Semi Detached House",
     "address": "No. 208, Jalan Hijayu 2/29, Hijayu 2, 71950 Bandar Sri Sendayan, Negeri Sembilan",
     "postcode": "71950",
@@ -40303,7 +40551,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2311",
+    "id": "2325",
     "title": "Terrace House",
     "address": "Jalan Hijayu 2/49, Hijayu 2, Bandar Sri Sendayan, 71950, Negeri Sembilan",
     "postcode": "71950",
@@ -40322,7 +40570,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2312",
+    "id": "2326",
     "title": "2 Storey Terrace House",
     "address": "No. 146, Jalan Kayangan 6, Taman Kayangan, 71700 Mantin, Negeri Sembilan",
     "postcode": "71700",
@@ -40339,7 +40587,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2313",
+    "id": "2327",
     "title": "2 Storey Terrace House",
     "address": "No. 754, Jalan Nada Alam 6/2, Taman Nada Alam, 71700 Mantin, Negeri Sembilan",
     "postcode": "71700",
@@ -40356,7 +40604,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2314",
+    "id": "2328",
     "title": "1 Storey Terrace House",
     "address": "No. 47, Jalan Sri Inai 1, Taman Sri Inai, Sikamat, 70450 Seremban, Negeri Sembilan",
     "postcode": "70450",
@@ -40373,7 +40621,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2315",
+    "id": "2329",
     "title": "2 Storey Terrace House",
     "address": "Jalan Springhill 7/8, Residence 7, Bandar Springhill, 71010 Port Dickson, Negeri Sembilan",
     "postcode": "71010",
@@ -40390,7 +40638,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2316",
+    "id": "2330",
     "title": "1 Storey Semi Detached House",
     "address": "No. 342, Jalan D'Latania 8, D'Latania, Taman Bandar Senawang, 70450 Seremban, Negeri Sembilan",
     "postcode": "70450",
@@ -40407,7 +40655,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2317",
+    "id": "2331",
     "title": "1 Storey Terrace House",
     "address": "No. 215, Jalan Springhill 1/26, Bandar Springhill, 71010 Port Dickson, Negeri Sembilan",
     "postcode": "71010",
@@ -40425,7 +40673,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2318",
+    "id": "2332",
     "title": "2 Storey Terrace House",
     "address": "No. 231, Jalan Springhill 7/8, Residence 7, Bandar Springhill, 71010 Port Dickson, Negeri Sembilan",
     "postcode": "71010",
@@ -40442,7 +40690,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2319",
+    "id": "2333",
     "title": "2 Storey Terrace House",
     "address": "No. 1536, Jalan Hijayu 3/58, Hijayu 3, Bandar Sri Sendayan, 71950 Seremban, Negeri Sembilan",
     "postcode": "71950",
@@ -40463,7 +40711,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2320",
+    "id": "2334",
     "title": "2 Storey Terrace House",
     "address": "No. 801, Jalan Hijayu 2/56, Hijayu 2, 71950 Bandar Sri Sendayan, Negeri Sembilan",
     "postcode": "71950",
@@ -40482,7 +40730,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2321",
+    "id": "2335",
     "title": "2 Storey Terrace House",
     "address": "No. 408, Jalan Bayu Sutera 2/1, Taman Bayu Sutera, 71010 Port Dickson, Negeri Sembilan",
     "postcode": "71010",
@@ -40499,7 +40747,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2322",
+    "id": "2336",
     "title": "Agricultural Land",
     "address": "Lot 6937, Jalan Arawana 1, Taman Arawana, 71750 Lenggeng, Negeri Sembilan",
     "postcode": "71750",
@@ -40516,7 +40764,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2323",
+    "id": "2337",
     "title": "Agricultural Land",
     "address": "Lot 6939, Jalan Arawana 1, Taman Arawana, 71750 Lenggeng, Negeri Sembilan",
     "postcode": "71750",
@@ -40533,7 +40781,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2324",
+    "id": "2338",
     "title": "2 Storey Terrace House",
     "address": "Lorong BSS 2/2A, Bandar Seremban Selatan, 71450 Seremban, Negeri Sembilan",
     "postcode": "71450",
@@ -40550,7 +40798,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2325",
+    "id": "2339",
     "title": "Apartment",
     "address": "PD Tiara Bay Apartments (Formerly Tiara Beach Resort), 71250 Pasir Panjang, Port Dickson, Negeri Sembilan",
     "postcode": "71250",
@@ -40569,7 +40817,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2326",
+    "id": "2340",
     "title": "2 Storey Terrace House",
     "address": "No. 1815, Lorong BSS 2/2A, Bandar Seremban Selatan, 71450 Seremban, Negeri Sembilan",
     "postcode": "71450",
@@ -40586,7 +40834,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2327",
+    "id": "2341",
     "title": "2 Storey Terrace House",
     "address": "No. 621, Jalan Tiara Sendayan 2/15, Taman Tiara Sendayan, 71900 Labu, Negeri Sembilan",
     "postcode": "71900",
@@ -40606,7 +40854,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2328",
+    "id": "2342",
     "title": "Apartment",
     "address": "Unit No. B7-G-8, Block 7, Cemapakapuri Apartment, Jalan BBN 6/2, Putra Nilai, 71800 Nilai, Negeri Sembilan",
     "postcode": "71800",
@@ -40624,7 +40872,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2329",
+    "id": "2343",
     "title": "2 Storey Terrace House",
     "address": "No. 1189, Jalan Ara Sendayan 5/10, Ara Sendayan, 70300 Seremban, Negeri Sembilan",
     "postcode": "70300",
@@ -40642,7 +40890,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2330",
+    "id": "2344",
     "title": "2 Storey Terrace House",
     "address": "No. 346, Lorong Alamanda 2/4, Taman Alamanda, 70450, Seremban, Negeri Sembilan",
     "postcode": "70450",
@@ -40659,7 +40907,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2331",
+    "id": "2345",
     "title": "1 Storey Terrace House",
     "address": "No. 1060, Jalan Gadong Jaya 21, Taman Gadong Jaya, 71900 Labu, Negeri Sembilan",
     "postcode": "71900",
@@ -40677,7 +40925,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2332",
+    "id": "2346",
     "title": "2 Storey Terrace House",
     "address": "No. 16, Jalan Suriaman 1/1, Suriaman 1, 71950 Bandar Sri Sendayan, Negeri Sembilan",
     "postcode": "71950",
@@ -40695,7 +40943,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2333",
+    "id": "2347",
     "title": "2 Storey Terrace House",
     "address": "No. 403, Jalan Nilam 13, Taman Jayamas, 70200 Seremban, Negeri Sembilan",
     "postcode": "70200",
@@ -40712,7 +40960,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2334",
+    "id": "2348",
     "title": "1 Storey Terrace House",
     "address": "No. 61, Jalan Sengkang 4, Taman Sengkang, 71250 Port Dickson, Negeri Sembilan",
     "postcode": "71250",
@@ -40731,7 +40979,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2335",
+    "id": "2349",
     "title": "Terrace House",
     "address": "Persiaran Desa Temiang, Taman Desa Temiang, 70200 Seremban, Negeri Sembilan",
     "postcode": "70200",
@@ -40748,7 +40996,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2336",
+    "id": "2350",
     "title": "2 Storey Terrace House",
     "address": "Jalan Hijayu 3/57, Hijayu 3, 71950 Bandar Sri Sendayan, Negeri Sembilan",
     "postcode": "71950",
@@ -40769,7 +41017,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2337",
+    "id": "2351",
     "title": "1 Storey Terrace House",
     "address": "No. 1680, Off Jalan Rasah, 70300 Seremban, Negeri Sembilan",
     "postcode": "70300",
@@ -40786,7 +41034,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2338",
+    "id": "2352",
     "title": "2 Storey Terrace House",
     "address": "Jalan Springhill 9/1, Bandar Springhill, 71100 Port Dickson, Negeri Sembilan",
     "postcode": "71100",
@@ -40804,7 +41052,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2339",
+    "id": "2353",
     "title": "2 Storey Terrace House",
     "address": "Jalan PS 5/9, Taman Pinggiran Senawang, 71450 Seremban, Negeri Sembilan",
     "postcode": "71450",
@@ -40821,7 +41069,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2340",
+    "id": "2354",
     "title": "2 Storey Terrace House",
     "address": "Jalan Tiara Sendayan 7/3, Taman Tiara Sendayan, 71900 Labu, Negeri Sembilan",
     "postcode": "71900",
@@ -40841,7 +41089,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2341",
+    "id": "2355",
     "title": "2 Storey Terrace House",
     "address": "Jalan Hijayu 1/6, Hijayu 1, 71950 Bandar Sri Sendayan, Negeri Sembilan",
     "postcode": "71950",
@@ -40860,7 +41108,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2342",
+    "id": "2356",
     "title": "Terrace House",
     "address": "Jalan Lama Orkid 4/4, Nilai Impian, 71800 Nilai, Negeri Sembilan",
     "postcode": "71800",
@@ -40877,7 +41125,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2343",
+    "id": "2357",
     "title": "Terrace House",
     "address": "Jalan Nada Embun 24, Taman Nada Embun, 70300 Seremban, Negeri Sembilan",
     "postcode": "70300",
@@ -40894,7 +41142,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2344",
+    "id": "2358",
     "title": "Terrace House",
     "address": "Jalan Desa Rhu 10, Taman Desa Rhu, 70400 Seremban, Negeri Sembilan",
     "postcode": "70400",
@@ -40911,24 +41159,25 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2345",
-    "title": "Terrace House",
+    "id": "2359",
+    "title": "2 Storey Terrace House",
     "address": "Jalan Iringan Bayu 19, Precint 2, Taman Iringan Bayu, 70300 Seremban, Negeri Sembilan",
     "postcode": "70300",
     "state": "Negeri Sembilan",
     "area": "Seremban",
     "reservePrice": 450000,
     "auctionDate": "22nd Feb 2027 (Mon)",
-    "landArea": "—",
+    "landArea": "1,920 sq.ft",
     "builtUp": "—",
     "tenure": "—",
     "type": "Terrace",
     "images": [
-      "https://drive.google.com/thumbnail?id=1lRoULqyYarb3GJyy8RKPs_Z6L5kBgqj6&sz=w800"
+      "https://drive.google.com/thumbnail?id=1bNqnqXq_7mnG9qQeo1ZlyrXtz5hLCPFG&sz=w800",
+      "https://drive.google.com/thumbnail?id=1YRQpJ-xxWr3y_uPDdpt7RH90NqQws_fo&sz=w800"
     ]
   },
   {
-    "id": "2346",
+    "id": "2360",
     "title": "1 Storey Terrace House",
     "address": "No. 617, Jalan Nada Embun 24, Taman Nada Embun, 70300 Seremban, Negeri Sembilan",
     "postcode": "70300",
@@ -40945,7 +41194,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2347",
+    "id": "2361",
     "title": "1 Storey Terrace House",
     "address": "No. 31, Jalan Desa Rhu 10, Taman Desa Rhu, 70400 Seremban, Negeri Sembilan",
     "postcode": "70400",
@@ -40962,7 +41211,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2348",
+    "id": "2362",
     "title": "2 Storey Terrace House",
     "address": "No. 57, Jalan Iringan Bayu 19, Precint 2, Taman Iringan Bayu, 70300 Seremban, Negeri Sembilan",
     "postcode": "70300",
@@ -40980,7 +41229,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2349",
+    "id": "2363",
     "title": "Town House",
     "address": "No. 31B, Cempaka Seri 1, Town Villas, Jalan Laman Cempaka 2, Laman Cempaka, Kota Seriemas, 71800 Nilai, Negeri Sembilan",
     "postcode": "71800",
@@ -40997,7 +41246,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2350",
+    "id": "2364",
     "title": "2 Storey Terrace House",
     "address": "No. 1176, Jalan Hijayu 2/65 , Resort Residence Hijayu 2, 71950 Bandar Sri Sendayan, Negeri Sembilan",
     "postcode": "71950",
@@ -41016,7 +41265,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2351",
+    "id": "2365",
     "title": "2 Storey Terrace House",
     "address": "No. 620, Lorong Iringan Bayu 35/9, Precint 3, Taman Iringan Bayu, Mambau, 70300 Seremban, Negeri Sembilan",
     "postcode": "70300",
@@ -41034,7 +41283,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2352",
+    "id": "2366",
     "title": "2 Storey Terrace House",
     "address": "No. 204, Jalan Kayangan 8, Taman Kayangan, 71700 Mantin, Negeri Sembilan",
     "postcode": "71700",
@@ -41051,7 +41300,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2353",
+    "id": "2367",
     "title": "2 Storey Terrace House",
     "address": "No. 270, Jalan Hijayu 1/9, Hijayu 1, 71950 Bandar Sri Sendayan, Negeri Sembilan",
     "postcode": "71950",
@@ -41070,7 +41319,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2354",
+    "id": "2368",
     "title": "2 Storey Terrace House",
     "address": "No. 1505, Jalan Hijayu 3/57, Hijayu 3, 71950 Bandar Sri Sendayan, Negeri Sembilan",
     "postcode": "71950",
@@ -41091,7 +41340,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2355",
+    "id": "2369",
     "title": "2 Storey Terrace House",
     "address": "No. 2449, Jalan Tiara Sendayan 7/3, Taman Tiara Sendayan, 71900 Labu, Negeri Sembilan",
     "postcode": "71900",
@@ -41111,7 +41360,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2356",
+    "id": "2370",
     "title": "1 Storey Terrace House",
     "address": "No. 146 (PT 2670), Jalan Musytari 10, Taman Musytari, 72200 Batu Kikir, Negeri Sembilan",
     "postcode": "72200",
@@ -41130,7 +41379,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2357",
+    "id": "2371",
     "title": "Terrace House",
     "address": "No. 10/Z, Enclave Z, Perdana Murni Alam, Milenia @ Enstek, Bandar Baru Enstek 71760, Negeri Sembilan",
     "postcode": "71760",
@@ -41143,11 +41392,11 @@ export const PROPERTIES: Property[] = [
     "tenure": "—",
     "type": "Terrace",
     "images": [
-      "https://drive.google.com/thumbnail?id=1is9jHAnSnyXU39cnWSklPdj5Vn4zfNCJ&sz=w800"
+      "https://drive.google.com/thumbnail?id=1GeLD8nSzg53ouNaPkVkTrty950li7CCJ&sz=w800"
     ]
   },
   {
-    "id": "2358",
+    "id": "2372",
     "title": "2 Storey Terrace House",
     "address": "No. 43, Jalan Laman Bakawali C/3, Laman Bakawali, Kota Seriemas, 71800 Nilai, Negeri Sembilan",
     "postcode": "71800",
@@ -41164,7 +41413,79 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2359",
+    "id": "2373",
+    "title": "2 Storey Terrace House",
+    "address": "No. 1194, Jalan Suriaman 3/14, Suriaman 3, 71950 Bandar Sri Sendayan, Negeri Sembilan",
+    "postcode": "71950",
+    "state": "Negeri Sembilan",
+    "area": "Bandar Sri Sendayan",
+    "reservePrice": 365000,
+    "auctionDate": "22nd Feb 2027 (Mon)",
+    "landArea": "1,765 sq.ft",
+    "builtUp": "—",
+    "tenure": "Freehold",
+    "type": "Terrace",
+    "images": [
+      "https://drive.google.com/thumbnail?id=1tLpQnqQjR0AX-lgYHl8F-rhv_E7DyVFt&sz=w800",
+      "https://drive.google.com/thumbnail?id=1-a2q43KaD5drsWu587ZhonHMmPlqS2Rz&sz=w800"
+    ]
+  },
+  {
+    "id": "2374",
+    "title": "2 Storey Bungalow",
+    "address": "Lot 10928, Jalan Tasik Senangin 5/15, 71750, Bandar Tasik Senangin, Lenggeng, Negeri Sembilan",
+    "postcode": "10928",
+    "state": "Negeri Sembilan",
+    "area": "Lenggeng",
+    "reservePrice": 485000,
+    "auctionDate": "22nd Feb 2027 (Mon)",
+    "landArea": "4,004 sq.ft",
+    "builtUp": "—",
+    "tenure": "—",
+    "type": "Semi-D/Bungalow",
+    "images": [
+      "https://drive.google.com/thumbnail?id=1OtMQNgbHvKsmcOcWxoEzErwWqOYE2da_&sz=w800",
+      "https://drive.google.com/thumbnail?id=1nhM7zphX0EDYJFO8UzKHHxWvVT-1ie63&sz=w800"
+    ]
+  },
+  {
+    "id": "2375",
+    "title": "Apartment",
+    "address": "Unit No. E-5-16, PD Tiara Bay Apartments (Formerly Tiara Beach Resort), 71250 Pasir Panjang, Port Dickson, Negeri Sembilan",
+    "postcode": "71250",
+    "state": "Negeri Sembilan",
+    "area": "Port Dickson",
+    "reservePrice": 45000,
+    "auctionDate": "22nd Feb 2027 (Mon)",
+    "landArea": "—",
+    "builtUp": "355 sq.ft",
+    "tenure": "—",
+    "type": "Condo/Apartment",
+    "images": [
+      "https://drive.google.com/thumbnail?id=19ZebStGyOtSnnEZZMosy0sVEe3VJD4RX&sz=w800",
+      "https://drive.google.com/thumbnail?id=18Ia_r1ryFB19mCz5DKzn3JEug3LuX00-&sz=w800",
+      "https://drive.google.com/thumbnail?id=1ukGrTZoQIqpeSkMMRXdey2y1WC5IqCpo&sz=w800"
+    ]
+  },
+  {
+    "id": "2376",
+    "title": "2 Storey Terrace House",
+    "address": "No. 43, Jalan Laman Bakawali C/3, Kota Seriemas, 71800 Nilai, Negeri Sembilan",
+    "postcode": "71800",
+    "state": "Negeri Sembilan",
+    "area": "Nilai",
+    "reservePrice": 400000,
+    "auctionDate": "22nd Feb 2027 (Mon)",
+    "landArea": "1,431 sq.ft",
+    "builtUp": "—",
+    "tenure": "—",
+    "type": "Terrace",
+    "images": [
+      "https://drive.google.com/thumbnail?id=1ArWjVwEhxeLZmWj7TDUapJRQMNh3KrfX&sz=w800"
+    ]
+  },
+  {
+    "id": "2377",
     "title": "Apartment",
     "address": "Unit No. D-1-3, Tiara Beach Resort, Pasir Panjang, 71250 Port Dickson, Negeri Sembilan",
     "postcode": "71250",
@@ -41183,7 +41504,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2360",
+    "id": "2378",
     "title": "Terrace House",
     "address": "No. 414, Jalan Hijayu 2/47, Resort Homes @ Hijayu 2, Bandar Sri Sendayan, 71950, Negeri Sembilan",
     "postcode": "71950",
@@ -41202,7 +41523,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2361",
+    "id": "2379",
     "title": "2 Storey Terrace House",
     "address": "Jalan Seri Rahang 4, Taman Seri Rahang, 70100 Seremban, Negeri Sembilan",
     "postcode": "70100",
@@ -41219,7 +41540,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2362",
+    "id": "2380",
     "title": "2 Storey Terrace House",
     "address": "No. 1299, Jalan Nusa Intan 1/11, Taman Nusa Intan, 70400 Seremban, Negeri Sembilan",
     "postcode": "70400",
@@ -41237,7 +41558,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2363",
+    "id": "2381",
     "title": "Apartment",
     "address": "Unit No. D-1-3, Block D, PD Tiara Bay Apartments (Tiara Beach Resort), Batu 13, Jalan Pantai, Pasir Panjang, 71250 Port Dickson, Negeri Sembilan",
     "postcode": "71250",
@@ -41256,7 +41577,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2364",
+    "id": "2382",
     "title": "2 Storey Terrace House",
     "address": "No. 120, Jalan Laman Orkid 4/4, Nilai Impian, 71800 Nilai, Negeri Sembilan",
     "postcode": "71800",
@@ -41273,7 +41594,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2365",
+    "id": "2383",
     "title": "2 Storey Terrace House",
     "address": "No. 439, Jalan Hijayu 2/46, Resort Homes, Hijayu 2, 71950 Bandar Sri Sendayan, Negeri Sembilan",
     "postcode": "71950",
@@ -41292,7 +41613,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2366",
+    "id": "2384",
     "title": "2 Storey Bungalow",
     "address": "No. 57, Jalan Cempaka C/4, Laman Cempaka, Kota Seriemas, 71800 Nilai, Negeri Sembilan",
     "postcode": "71800",
@@ -41309,7 +41630,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2367",
+    "id": "2385",
     "title": "2 Storey Terrace House",
     "address": "Jalan Suriaman 3/14, Suriaman 3, 71950 Bandar Sri Sendayan, Negeri Sembilan",
     "postcode": "71950",
@@ -41327,7 +41648,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2368",
+    "id": "2386",
     "title": "2 Storey Terrace House",
     "address": "No. 1195, Jalan Suriaman 3/14, Suriaman 3, 71950 Bandar Sri Sendayan, Negeri Sembilan",
     "postcode": "71950",
@@ -41345,7 +41666,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2369",
+    "id": "2387",
     "title": "2 Storey Terrace House",
     "address": "Jalan Bayu Sutera 1/7, Taman Bayu Sutera, 71960 Port Dickson, Negeri Sembilan",
     "postcode": "71960",
@@ -41362,7 +41683,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2370",
+    "id": "2388",
     "title": "2 Storey Terrace House",
     "address": "No. 188, Jalan Springhill 6/3A, Residence 6, Bandar Springhill, 71010 Port Dickson, Negeri Sembilan",
     "postcode": "71010",
@@ -41380,7 +41701,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2371",
+    "id": "2389",
     "title": "2 Storey Terrace House",
     "address": "Jalan Hijayu Aman 2/3, Hijayu Aman P2, Amelia, 71950 Bandar Sri Sendayan, Negeri Sembilan",
     "postcode": "71950",
@@ -41397,7 +41718,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2372",
+    "id": "2390",
     "title": "2 Storey Terrace House",
     "address": "No. 2422, Jalan Tiara Sendayan 7/4, Taman Tiara Sendayan, 71900 Labu, Negeri Sembilan",
     "postcode": "71900",
@@ -41417,7 +41738,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2373",
+    "id": "2391",
     "title": "2 Storey Terrace House",
     "address": "No. 336, Jalan Hijayu Aman 2/3, Hijayu Aman P2, Amelia, 71950 Bandar Sri Sendayan, Negeri Sembilan",
     "postcode": "71950",
@@ -41434,7 +41755,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2374",
+    "id": "2392",
     "title": "Terrace House",
     "address": "Jalan Tiara Sendayan 2/3, Taman Tiara Sendayan, 71900 Labu, Negeri Sembilan",
     "postcode": "71900",
@@ -41454,7 +41775,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2375",
+    "id": "2393",
     "title": "Apartment",
     "address": "Unit No. 714, The Legend Water Chalet Resort, 71000 Port Dickson, Negeri Sembilan",
     "postcode": "71000",
@@ -41471,7 +41792,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2376",
+    "id": "2394",
     "title": "2 Storey Terrace House",
     "address": "No. 1246, Jalan Ara Sendayan 5/11, Ara Sendayan, 70300 Seremban, Negeri Sembilan",
     "postcode": "70300",
@@ -41489,7 +41810,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2377",
+    "id": "2395",
     "title": "2 Storey Terrace House",
     "address": "No. 192, Jalan Tiara Sendayan 2/3, Taman Tiara Sendayan, 71900 Labu, Negeri Sembilan",
     "postcode": "71900",
@@ -41509,7 +41830,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2378",
+    "id": "2396",
     "title": "1 Storey Terrace House",
     "address": "Lorong Nusari Bayu 1/1B, Nusari Bayu 1, 71950 Bandar Sri Sendayan, Negeri Sembilan",
     "postcode": "71950",
@@ -41526,7 +41847,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2379",
+    "id": "2397",
     "title": "Terrace House",
     "address": "Lorong Iringan Bayu 42/9, Precint 8, Taman Iringan Bayu, 70300 Seremban, Negeri Sembilan",
     "postcode": "70300",
@@ -41544,7 +41865,41 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2380",
+    "id": "2398",
+    "title": "2 Storey Terrace Shop Office",
+    "address": "PT. 47, Jalan PKRB 2, Pusat Komersil Repah, 73000 Tampin, Negeri Sembilan",
+    "postcode": "73000",
+    "state": "Negeri Sembilan",
+    "area": "Tampin",
+    "reservePrice": 200000,
+    "auctionDate": "18th Mar 2027 (Thu)",
+    "landArea": "1,399 sq.ft",
+    "builtUp": "—",
+    "tenure": "—",
+    "type": "Commercial",
+    "images": [
+      "https://drive.google.com/thumbnail?id=11R5qaD-w3wH1-Z9_5f_dzY6xhMN_ibUD&sz=w800"
+    ]
+  },
+  {
+    "id": "2399",
+    "title": "1 Storey Terrace House",
+    "address": "Taman Tampin, 73000 Tampin, Negeri Sembilan",
+    "postcode": "73000",
+    "state": "Negeri Sembilan",
+    "area": "Tampin",
+    "reservePrice": 194400,
+    "auctionDate": "18th Mar 2027 (Thu)",
+    "landArea": "1,604 sq.ft",
+    "builtUp": "—",
+    "tenure": "Freehold",
+    "type": "Terrace",
+    "images": [
+      "https://drive.google.com/thumbnail?id=1nJ_xhsgM0VTnbjyO5_ZRS0LgwCSYHnXR&sz=w800"
+    ]
+  },
+  {
+    "id": "2400",
     "title": "2 Storey Terrace House",
     "address": "No. 1953, Persiaran Bayu Sutera 4, Taman Bayu Sutera (Fasa 4A1), 71960 Port Dickson, Negeri Sembilan",
     "postcode": "71960",
@@ -41561,7 +41916,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2381",
+    "id": "2401",
     "title": "2 Storey Terrace House",
     "address": "Jalan Bayu Sutera 2/4, Taman Bayu Sutera, 71960 Port Dickson, Negeri Sembilan",
     "postcode": "71960",
@@ -41578,7 +41933,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2382",
+    "id": "2402",
     "title": "2 Storey Terrace House",
     "address": "Jalan Residensi SIGC 5, Residensi SIGC, 70400 Seremban, Negeri Sembilan",
     "postcode": "70400",
@@ -41596,7 +41951,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2383",
+    "id": "2403",
     "title": "2 Storey Terrace House",
     "address": "Jalan Tasik Senangin 1C/3, Bandar Tasik Senangin, 71750 Lenggeng, Negeri Sembilan",
     "postcode": "71750",
@@ -41614,7 +41969,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2384",
+    "id": "2404",
     "title": "Terrace House",
     "address": "Jalan Cempaka 22, Taman Cempaka Heights, 70450 Seremban, Negeri Sembilan",
     "postcode": "70450",
@@ -41631,7 +41986,28 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2385",
+    "id": "2405",
+    "title": "2 Storey Terrace House",
+    "address": "No. 1702, Jalan Hijayu 3/62, Hijayu 3, 71950 Bandar Sri Sendayan, Negeri Sembilan",
+    "postcode": "71950",
+    "state": "Negeri Sembilan",
+    "area": "Bandar Sri Sendayan",
+    "reservePrice": 384750,
+    "auctionDate": "29th Mar 2027 (Mon)",
+    "landArea": "1,765 sq.ft",
+    "builtUp": "—",
+    "tenure": "—",
+    "type": "Terrace",
+    "images": [
+      "https://drive.google.com/thumbnail?id=1_zvrt7sE25a11pxxY_uxzKX4eGCsoH5v&sz=w800",
+      "https://drive.google.com/thumbnail?id=1KIWlLy3LqkWDgTQNB23PyT1GQSo2rDaF&sz=w800",
+      "https://drive.google.com/thumbnail?id=1w3w8PJe7gzK0dFbDYy8XHBwB5jpFeK84&sz=w800",
+      "https://drive.google.com/thumbnail?id=1K8US_DAU4EBYwsH9tJUYs89QB4ymDpI0&sz=w800",
+      "https://drive.google.com/thumbnail?id=1d5jk0p9sWEn0HQB6O2TzEW2NiBFP4ado&sz=w800"
+    ]
+  },
+  {
+    "id": "2406",
     "title": "2 Storey Terrace House",
     "address": "No. 287, Jalan Forest Heights 2/13, Precint 2, Forest Heights (Arden Hill), 70450 Seremban, Negeri Sembilan",
     "postcode": "70450",
@@ -41644,11 +42020,12 @@ export const PROPERTIES: Property[] = [
     "tenure": "Freehold",
     "type": "Terrace",
     "images": [
-      "https://drive.google.com/thumbnail?id=1uwMz8R3TCLHeMmzPvheurLeolg3VDbyR&sz=w800"
+      "https://drive.google.com/thumbnail?id=1wEkJGISHjuGxEuDK8uvWrD0uXjQRURRy&sz=w800",
+      "https://drive.google.com/thumbnail?id=11zdgOHLTu5n9CZkjLDFX2f5-vqv8T4q7&sz=w800"
     ]
   },
   {
-    "id": "2386",
+    "id": "2407",
     "title": "2 Storey Terrace House",
     "address": "Jalan Bukit Citra 2/8, Taman Bukit Citra, 71700 Mantin, Negeri Sembilan",
     "postcode": "71700",
@@ -41665,7 +42042,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2387",
+    "id": "2408",
     "title": "2 Storey Terrace House",
     "address": "Jalan Hijayu 1/17, Hijayu 1, 71950 Bandar Sri Sendayan, Negeri Sembilan",
     "postcode": "71950",
@@ -41684,7 +42061,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2388",
+    "id": "2409",
     "title": "1 Storey Terrace House",
     "address": "Lorong Widuri Indah 6/4, Taman Widuri Indah, 70450 Seremban, Negeri Sembilan",
     "postcode": "70450",
@@ -41701,7 +42078,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2389",
+    "id": "2410",
     "title": "2 Storey Terrace House",
     "address": "No. 31, Jalan Sena 1/8, Taman Sena, Sungai Gadut, 71450 Seremban, Negeri Sembilan",
     "postcode": "71450",
@@ -41718,7 +42095,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2390",
+    "id": "2411",
     "title": "1 Storey Terrace House",
     "address": "No. 570, Jalan Bukit Mutiara 13, Taman Bukit Mutiara, 70200 Seremban, Negeri Sembilan",
     "postcode": "70200",
@@ -41735,7 +42112,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2391",
+    "id": "2412",
     "title": "2 Storey Terrace House",
     "address": "No. 276, Jalan Tiara Sendayan 2/4, Taman Tiara Sendayan, 71900 Labu, Negeri Sembilan",
     "postcode": "71900",
@@ -41755,7 +42132,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2392",
+    "id": "2413",
     "title": "1 Storey Terrace House",
     "address": "No. 198, Jalan Taman Sri Rompin, Taman Sri Rompin, 73500 Rompin, Negeri Sembilan",
     "postcode": "73500",
@@ -41772,7 +42149,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2393",
+    "id": "2414",
     "title": "2 Storey Terrace House",
     "address": "No. 506, Jalan Hijayu 2/48, Resort Homes, Hijayu 2, 71950 Bandar Sri Sendayan, Negeri Sembilan",
     "postcode": "71950",
@@ -41791,7 +42168,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2394",
+    "id": "2415",
     "title": "1 Storey Terrace House",
     "address": "PT 7854, Jalan BBN 5/2E, Taman Desa Jasmin, Bandar Baru Nilai, 71800 Nilai, Negeri Sembilan",
     "postcode": "71800",
@@ -41808,7 +42185,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2395",
+    "id": "2416",
     "title": "Terrace House",
     "address": "PT. 10603, Jalan BBN 7B/1, Taman Desa Cempaka, Putra Nilai, 71800 Nilai, Negeri Sembilan",
     "postcode": "10603",
@@ -41825,7 +42202,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2396",
+    "id": "2417",
     "title": "1 Storey Terrace House",
     "address": "No. 691, Jalan Iringan Bayu 31, Precint 2, Taman Iringan Bayu, 70300 Seremban, Negeri Sembilan",
     "postcode": "70300",
@@ -41843,7 +42220,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2397",
+    "id": "2418",
     "title": "2 Storey Terrace House",
     "address": "No. 47, Jalan Sri Aman 3, Taman Sri Aman, 71010 Port Dickson, Negeri Sembilan",
     "postcode": "71010",
@@ -41860,7 +42237,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2398",
+    "id": "2419",
     "title": "Detached House",
     "address": "Jalan NSH 1, Nilai Spring Heights, 71800 Nilai, Negeri Sembilan",
     "postcode": "71800",
@@ -41877,7 +42254,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2399",
+    "id": "2420",
     "title": "2 Storey Terrace House",
     "address": "Jalan PS 5/4, Taman Pinggiran Senawang, 71450 Seremban, Negeri Sembilan",
     "postcode": "71450",
@@ -41894,7 +42271,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2400",
+    "id": "2421",
     "title": "2 Storey Detached House",
     "address": "No. 8, Jalan Markisa 2 (Jalan Markisa 1), Taman Pinggiran Markisa, 71800 Labu, Negeri Sembilan",
     "postcode": "71800",
@@ -41911,7 +42288,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2401",
+    "id": "2422",
     "title": "2 Storey Terrace House",
     "address": "No. 1730, Jalan Tiara Sendayan 5/3, Tiara Sendayan, 71900 Labu, Negeri Sembilan",
     "postcode": "71900",
@@ -41931,7 +42308,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2402",
+    "id": "2423",
     "title": "2 Storey Terrace House",
     "address": "No. 28, Jalan Tasik Senangin 16/2, Albury 2, Bandar Tasik Senangin, 71750 Lenggeng, Negeri Sembilan",
     "postcode": "71750",
@@ -41949,7 +42326,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2403",
+    "id": "2424",
     "title": "Semi Detached House",
     "address": "No. 1/B, Jalan Enclave B, Persada Aman, Bandar Enstek, 71760 Bandar Enstek, Negeri Sembilan",
     "postcode": "71760",
@@ -41962,11 +42339,11 @@ export const PROPERTIES: Property[] = [
     "tenure": "—",
     "type": "Semi-D/Bungalow",
     "images": [
-      "https://drive.google.com/thumbnail?id=1NGpqu6A4HW_lQGYXcNtL0L30ifxCmOUg&sz=w800"
+      "https://drive.google.com/thumbnail?id=1SzLF3mcuznbycArKGWMHzt2i8oOR3neQ&sz=w800"
     ]
   },
   {
-    "id": "2404",
+    "id": "2425",
     "title": "Apartment",
     "address": "Unit No. E-01-04, Block E, Jalan Sikamat, Taman Seremban Putra, 70400 Seremban, Negeri Sembilan",
     "postcode": "70400",
@@ -41979,11 +42356,11 @@ export const PROPERTIES: Property[] = [
     "tenure": "—",
     "type": "Condo/Apartment",
     "images": [
-      "https://drive.google.com/thumbnail?id=1A2uWtU9uZkkyI2OJdIqZsNgDXWJqd_od&sz=w800"
+      "https://drive.google.com/thumbnail?id=1lzglh5_zaV6IeJ12IJKwmDozg4tgImgh&sz=w800"
     ]
   },
   {
-    "id": "2405",
+    "id": "2426",
     "title": "Terrace House",
     "address": "No. 426, Jalan Tiara Sendayan 2/6, Taman Tiara Sendayan, 71900 Labu, Negeri Sembilan",
     "postcode": "71900",
@@ -41996,11 +42373,14 @@ export const PROPERTIES: Property[] = [
     "tenure": "—",
     "type": "Terrace",
     "images": [
-      "https://drive.google.com/thumbnail?id=17ZGHWpOUejCW1EyMRe5lWeuR4Z544bKI&sz=w800"
+      "https://drive.google.com/thumbnail?id=1dWvAsqXzRvOX2zKHvWmLszrByHvTgHuP&sz=w800",
+      "https://drive.google.com/thumbnail?id=1lVEv20L3kzoeM4jMZURlWzs8cLIue4WV&sz=w800",
+      "https://drive.google.com/thumbnail?id=1d6GT_sfmTSyzP2XRqrJ5QQYpdF7CJK3Y&sz=w800",
+      "https://drive.google.com/thumbnail?id=119gdkLu5-aEz7kIoFelNL9q0A0KTJy6C&sz=w800"
     ]
   },
   {
-    "id": "2406",
+    "id": "2427",
     "title": "Terrace House",
     "address": "No. 541, Lorong Iringan Bayu 35/8, Taman Iringan Bayu, 70300 Seremban, Negeri Sembilan",
     "postcode": "70300",
@@ -42013,11 +42393,12 @@ export const PROPERTIES: Property[] = [
     "tenure": "—",
     "type": "Terrace",
     "images": [
-      "https://drive.google.com/thumbnail?id=1lRoULqyYarb3GJyy8RKPs_Z6L5kBgqj6&sz=w800"
+      "https://drive.google.com/thumbnail?id=1bNqnqXq_7mnG9qQeo1ZlyrXtz5hLCPFG&sz=w800",
+      "https://drive.google.com/thumbnail?id=1YRQpJ-xxWr3y_uPDdpt7RH90NqQws_fo&sz=w800"
     ]
   },
   {
-    "id": "2407",
+    "id": "2428",
     "title": "Terrace House",
     "address": "PT 8537 (No. 175), Jalan Kasturi 8, Taman Kasturi, 73200 Gemencheh, Negeri Sembilan",
     "postcode": "73200",
@@ -42034,7 +42415,95 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2408",
+    "id": "2429",
+    "title": "2 Storey Terrace House",
+    "address": "Jalan Suriaman 2/7, Suriaman 2, 71950 Bandar Sri Sendayan, Negeri Sembilan",
+    "postcode": "71950",
+    "state": "Negeri Sembilan",
+    "area": "Bandar Sri Sendayan",
+    "reservePrice": 329000,
+    "auctionDate": "31st Mar 2027 (Wed)",
+    "landArea": "2,416 sq.ft",
+    "builtUp": "—",
+    "tenure": "Freehold",
+    "type": "Terrace",
+    "images": [
+      "https://drive.google.com/thumbnail?id=1yk8-nBkuW2Yzmp2OmhJmbQVWQlYURH1w&sz=w800",
+      "https://drive.google.com/thumbnail?id=1sc6hXTW_VBGGiVfp7u4RiJpHdop3Sg7i&sz=w800",
+      "https://drive.google.com/thumbnail?id=1VamGpec3-jLfUtz9BaIPoo4IgSIaw606&sz=w800"
+    ]
+  },
+  {
+    "id": "2430",
+    "title": "2 Storey Terrace House",
+    "address": "Jalan Jati 1/1, Desa Jati, Putra Nilai, 71800 Nilai, Negeri Sembilan",
+    "postcode": "71800",
+    "state": "Negeri Sembilan",
+    "area": "Nilai",
+    "reservePrice": 271350,
+    "auctionDate": "31st Mar 2027 (Wed)",
+    "landArea": "1,173 sq.ft",
+    "builtUp": "—",
+    "tenure": "Freehold",
+    "type": "Terrace",
+    "images": [
+      "https://drive.google.com/thumbnail?id=1nBFA7hnPFrQKQxdTS4gUpoReID0jprz4&sz=w800"
+    ]
+  },
+  {
+    "id": "2431",
+    "title": "2 Storey Terrace House",
+    "address": "Jalan Ekar 4/4, Residensi Prima Bandar Ekar, Bandar Ekar, 71200 Rantau, Negeri Sembilan",
+    "postcode": "71200",
+    "state": "Negeri Sembilan",
+    "area": "Rantau",
+    "reservePrice": 288000,
+    "auctionDate": "31st Mar 2027 (Wed)",
+    "landArea": "1,824 sq.ft",
+    "builtUp": "—",
+    "tenure": "Freehold",
+    "type": "Terrace",
+    "images": [
+      "https://drive.google.com/thumbnail?id=1ZdVhvCUiOQ83VngigICZpwGsg30uuIwk&sz=w800"
+    ]
+  },
+  {
+    "id": "2432",
+    "title": "Terrace House",
+    "address": "Jalan Desajaya 2, Taman Desajaya, Taman Tasik Jaya, 70400, Negeri Sembilan",
+    "postcode": "70400",
+    "state": "Negeri Sembilan",
+    "area": "Negeri Sembilan",
+    "reservePrice": 395000,
+    "auctionDate": "31st Mar 2027 (Wed)",
+    "landArea": "1,522 sq.ft",
+    "builtUp": "—",
+    "tenure": "Freehold",
+    "type": "Terrace",
+    "images": [
+      "https://drive.google.com/thumbnail?id=1sSEJBogKFr9VP14RmMsgwNqjurRBJ1yj&sz=w800"
+    ]
+  },
+  {
+    "id": "2433",
+    "title": "3 Storey Terrace House",
+    "address": "No. 132, Jalan Forest Heights 3/7, Precinct 3, Seremban Forest Heights, 70450 Seremban, Negeri Sembilan",
+    "postcode": "70450",
+    "state": "Negeri Sembilan",
+    "area": "Seremban",
+    "reservePrice": 800000,
+    "auctionDate": "31st Mar 2027 (Wed)",
+    "landArea": "1,920 sq.ft",
+    "builtUp": "—",
+    "tenure": "Freehold",
+    "type": "Terrace",
+    "images": [
+      "https://drive.google.com/thumbnail?id=1wEkJGISHjuGxEuDK8uvWrD0uXjQRURRy&sz=w800",
+      "https://drive.google.com/thumbnail?id=11zdgOHLTu5n9CZkjLDFX2f5-vqv8T4q7&sz=w800"
+    ]
+  },
+  {
+    "id": "2434",
     "title": "1 Storey Terrace House",
     "address": "No. 15, Jalan Greenview 19 (on-site Jalan GV 19), Taman Green View, 71250 Pasir Panjang (Port Dickson), Negeri Sembilan",
     "postcode": "71250",
@@ -42051,7 +42520,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2409",
+    "id": "2435",
     "title": "1 Storey Terrace House",
     "address": "Jalan BIL 1, Taman Bayu Indera Lukut, 71010 Port Dickson, Negeri Sembilan",
     "postcode": "71010",
@@ -42070,7 +42539,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2410",
+    "id": "2436",
     "title": "2 Storey Terrace House",
     "address": "No. 2236, Jalan Tiara Sendayan 7/7, Tiara Sendayan, 71900 Labu, Negeri Sembilan",
     "postcode": "71900",
@@ -42090,7 +42559,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2411",
+    "id": "2437",
     "title": "2 Storey Detached House",
     "address": "Jalan Desa Melor Indah 1, Taman Desa Melor Indah, 70450 Seremban, Negeri Sembilan",
     "postcode": "70450",
@@ -42107,7 +42576,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2412",
+    "id": "2438",
     "title": "Terrace House",
     "address": "Jalan NSC 2/5, Taman Nusa Seri Cengal, 71700 Mantin, Negeri Sembilan",
     "postcode": "71700",
@@ -42124,7 +42593,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2413",
+    "id": "2439",
     "title": "Terrace House",
     "address": "Jalan Megah 12, Taman Megah, 72100 Bahau, Negeri Sembilan",
     "postcode": "72100",
@@ -42141,7 +42610,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2414",
+    "id": "2440",
     "title": "1 Storey Terrace House",
     "address": "No. 219, Jalan Nada Alam 3/1, Taman Nada Alam, 71700 Mantin, Negeri Sembilan",
     "postcode": "71700",
@@ -42158,7 +42627,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2415",
+    "id": "2441",
     "title": "2 Storey Terrace House",
     "address": "No. 50, Jalan Bukit Senawang 3, Taman Bukit Senawang, 70450 Seremban, Negeri Sembilan",
     "postcode": "70450",
@@ -42177,7 +42646,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2416",
+    "id": "2442",
     "title": "2 Storey Terrace House",
     "address": "No. 139, Jalan Hijayu 3/7, Hijayu 3, 71950 Bandar Sri Sendayan, Negeri Sembilan",
     "postcode": "71950",
@@ -42198,7 +42667,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2417",
+    "id": "2443",
     "title": "2 Storey Terrace House",
     "address": "PT 5229, Jalan BBN 9/1A, Desa Anggerik, Putra Nilai, 71800 Nilai, Negeri Sembilan",
     "postcode": "71800",
@@ -42215,7 +42684,43 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2418",
+    "id": "2444",
+    "title": "2 Storey Terrace House",
+    "address": "Jalan Bakti YNS 1/6, Taman Bakti YNS, 71900 Labu, Negeri Sembilan",
+    "postcode": "71900",
+    "state": "Negeri Sembilan",
+    "area": "Labu",
+    "reservePrice": 364500,
+    "auctionDate": "7th Apr 2027 (Wed)",
+    "landArea": "2,108 sq.ft",
+    "builtUp": "—",
+    "tenure": "Freehold",
+    "type": "Terrace",
+    "images": [
+      "https://drive.google.com/thumbnail?id=1vb4H0900Pg8xOoWRInzT7KNNVxRaTHOS&sz=w800"
+    ]
+  },
+  {
+    "id": "2445",
+    "title": "Terrace House",
+    "address": "Jalan Hijayu 2/49, Resort Homes, Hijayu 2, 71950 Bandar Sri Sendayan, Negeri Sembilan",
+    "postcode": "71950",
+    "state": "Negeri Sembilan",
+    "area": "Bandar Sri Sendayan",
+    "reservePrice": 610000,
+    "auctionDate": "7th Apr 2027 (Wed)",
+    "landArea": "1,870 sq.ft",
+    "builtUp": "—",
+    "tenure": "Freehold",
+    "type": "Terrace",
+    "images": [
+      "https://drive.google.com/thumbnail?id=1cHhxddEgKVbkOtmAOBBJ6XuxtBG5ktl4&sz=w800",
+      "https://drive.google.com/thumbnail?id=1dxAoaW9t-UGvzLPoMTTnxFeYgUuZsHme&sz=w800",
+      "https://drive.google.com/thumbnail?id=1AS-fvrbSl6eV2ov6BR9lFgo4X6WygOzD&sz=w800"
+    ]
+  },
+  {
+    "id": "2446",
     "title": "Vacant Land for Residential Use",
     "address": "Bandar Seremban, 70400 Seremban, Negeri Sembilan",
     "postcode": "70400",
@@ -42232,7 +42737,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2419",
+    "id": "2447",
     "title": "Apartment",
     "address": "Unit No. C-8-13, Blok C, Tunas Residensi, Taman Nada Bidara, 71900 Labu, Negeri Sembilan",
     "postcode": "71900",
@@ -42249,7 +42754,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2420",
+    "id": "2448",
     "title": "Apartment",
     "address": "Blok B, Tunas Residensi, Taman Nada Bidara, 71950 Seremban, Negeri Sembilan",
     "postcode": "71950",
@@ -42266,7 +42771,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2421",
+    "id": "2449",
     "title": "Apartment",
     "address": "Unit No. C-03A-03A, Jalan Puncak Rasah 1, Taman Puncak Rasah, 70300 Seremban, Negeri Sembilan",
     "postcode": "70300",
@@ -42283,7 +42788,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2422",
+    "id": "2450",
     "title": "Apartment",
     "address": "Unit No. B-1-4, Blok B, Tunas Residensi, Persiaran Nada Bidara 2, Taman Nada Bidara, 71950 Seremban, Negeri Sembilan",
     "postcode": "71950",
@@ -42300,7 +42805,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2423",
+    "id": "2451",
     "title": "2 Storey Terrace House",
     "address": "No. 72, Lorong Warisan Villa 1/3, Taman Warisan Villa, 71800 Nilai, Negeri Sembilan",
     "postcode": "71800",
@@ -42317,7 +42822,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2424",
+    "id": "2452",
     "title": "Town House",
     "address": "Unit No. 75-1, Block 75, Aras 1, Lorong Makmur 7B, Taman Kampar Makmur, Off Jalan Persiaran Agacia 1, Bandar Agacia, 31910 Kampar, Perak",
     "postcode": "31910",
@@ -42334,7 +42839,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2425",
+    "id": "2453",
     "title": "Service Suite",
     "address": "Unit No. BU-6-15 (BN-6-15), Storey No. 6, Uni Suites @ Kampar, 31900, Kampar, Perak",
     "postcode": "31900",
@@ -42351,7 +42856,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2426",
+    "id": "2454",
     "title": "1 Storey Terrace Shop House",
     "address": "No. 121, Jalan Putra D/1, Taman Klebang Putra, 31200 Chemor, Perak",
     "postcode": "31200",
@@ -42368,7 +42873,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2427",
+    "id": "2455",
     "title": "Service Apartment",
     "address": "Unit No. A-2-243 (also known as Room No. 7110), Block A, Suria Laketown, Bukit Merah Laketown, 34400 Simpang Ampat Semanggol, Perak",
     "postcode": "34400",
@@ -42385,7 +42890,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2428",
+    "id": "2456",
     "title": "Service Apartment",
     "address": "Parcel No. BS-8-18, Blok B, Uni Suites Kampar, Off Jalan Batu Karang, Bandar Baru Kampar, 31900 Kampar, Perak",
     "postcode": "31900",
@@ -42402,7 +42907,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2429",
+    "id": "2457",
     "title": "Flat",
     "address": "Unit No. 2-2-23, Lintang Sungai Batu, Taman Teluk Kumbar, 11920 Bayan Lepas, Penang",
     "postcode": "11920",
@@ -42419,7 +42924,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2430",
+    "id": "2458",
     "title": "Apartment",
     "address": "Unit No. 31-10, Pangsapuri Eco Bloom, Tingkat Eco Meadows 1, 14100 Simpang Ampat, Penang",
     "postcode": "14100",
@@ -42436,7 +42941,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2431",
+    "id": "2459",
     "title": "Flat",
     "address": "Unit No. 1B-13-12, Mutiara Idaman 1, Solok Tengku, 11600 Jelutong, Penang",
     "postcode": "11600",
@@ -42453,7 +42958,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2432",
+    "id": "2460",
     "title": "Condominium",
     "address": "Unit No. 120B-13A-20, Quay West Residence, Persiaran Bayan Indah, 11900 Bayan Lepas, Penang",
     "postcode": "11900",
@@ -42470,7 +42975,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2433",
+    "id": "2461",
     "title": "Condominium",
     "address": "Unit No. 1A1-21-01, The Zen, Persiaran Bayan Mutiara 1, 11900 Bayan Lepas, Penang",
     "postcode": "11900",
@@ -42487,7 +42992,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2434",
+    "id": "2462",
     "title": "Condominium",
     "address": "Unit No. 1B-19-07, Lucerne Residences, Jalan Sungai Tiram 6, 11900 Bayan Lepas, Penang",
     "postcode": "11900",
@@ -42504,7 +43009,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2435",
+    "id": "2463",
     "title": "Apartment",
     "address": "Prestij III, Halaman Prestij, 11000 Balik Pulau, Penang",
     "postcode": "11000",
@@ -42521,7 +43026,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2436",
+    "id": "2464",
     "title": "Flat",
     "address": "Unit No. 2A-33A-11, Jalan Merbah, Suria Merbah, 11900 Bayan Lepas, Penang",
     "postcode": "11900",
@@ -42538,7 +43043,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2437",
+    "id": "2465",
     "title": "Apartment",
     "address": "Unit No. 3-26-15, Halaman Sungai Ara, Ara Greens Apartment, 11900 Bayan Lepas, Penang",
     "postcode": "11900",
@@ -42555,7 +43060,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2438",
+    "id": "2466",
     "title": "Flat",
     "address": "Unit No. 330-11-12, Jalan Bukit Gambir, Mukim 13, 11700, Penang",
     "postcode": "11700",
@@ -42572,7 +43077,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2439",
+    "id": "2467",
     "title": "Condominium",
     "address": "Unit No. 1A-53-01, Halaman Sungai Tiram, Havana Residences, 11900 Bayan Lepas, Penang",
     "postcode": "11900",
@@ -42589,7 +43094,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2440",
+    "id": "2468",
     "title": "Shop Lot",
     "address": "No. B-G-1, Jalan Desiran Tanjung, Vantage, 10470, Penang",
     "postcode": "10470",
@@ -42606,7 +43111,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2441",
+    "id": "2469",
     "title": "Apartment",
     "address": "Unit No. A-16-11, Block A, Residensi Pauh Permai, Jalan Pauh Permai, 13500 Permatang Pauh, Penang",
     "postcode": "13500",
@@ -42623,7 +43128,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2442",
+    "id": "2470",
     "title": "Flat",
     "address": "Unit No. 1C-04-16, Jalan RU 1, 11500 Ayer Itam, Penang",
     "postcode": "11500",
@@ -42640,7 +43145,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2443",
+    "id": "2471",
     "title": "Apartment",
     "address": "Unit No. 6-7, Block C, Jalan Kampung Gajah, Taman Bagan Jermal, 12200 Butterworth, Penang",
     "postcode": "12200",
@@ -42657,7 +43162,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2444",
+    "id": "2472",
     "title": "Condominium",
     "address": "Unit No. B-23A-05, D'Starlingtton, No. 6, Cangkat Bukit Belah 4, 11900, Bayan Lepas, Penang",
     "postcode": "11900",
@@ -42674,7 +43179,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2445",
+    "id": "2473",
     "title": "Shop Lot",
     "address": "No. 79-2-4, Jalan Dato Keramat, Birch Regency, 10150, George Town, Penang",
     "postcode": "10150",
@@ -42691,7 +43196,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2446",
+    "id": "2474",
     "title": "Flat",
     "address": "Unit No. 10-2-29, Lintang Sungai Batu, Mukim 11, Teluk Kumbar, 11920, Penang",
     "postcode": "11920",
@@ -42708,7 +43213,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2447",
+    "id": "2475",
     "title": "Condominium",
     "address": "Unit No. 1A-3A-3A, Block 1A, The Light Point, Jalan Pantai Sinaran, 11700, Gelugor, Penang",
     "postcode": "11700",
@@ -42725,7 +43230,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2448",
+    "id": "2476",
     "title": "Flat",
     "address": "Unit No. 3-14-13A, Persiaran Halia 3, Taman Bukit Erskine, 10470, Penang",
     "postcode": "10470",
@@ -42742,7 +43247,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2449",
+    "id": "2477",
     "title": "Flat",
     "address": "Unit No. 10A-14-5, Lilitan Sungai Ara, Idaman Selasih, 11900 Bayan Lepas, Penang",
     "postcode": "11900",
@@ -42759,7 +43264,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2450",
+    "id": "2478",
     "title": "Town House",
     "address": "Unit No. 89-2, Block 89, Aras 2, Persiaran Residensi, Bandar Agacia, 31910 Kampar, Perak",
     "postcode": "31910",
@@ -42776,7 +43281,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2451",
+    "id": "2479",
     "title": "Apartment",
     "address": "Unit No. J-L6-29, Block Mustika, Apartment Bukit Permata, 32200 Lumut, Perak",
     "postcode": "32200",
@@ -42793,7 +43298,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2452",
+    "id": "2480",
     "title": "Apartment",
     "address": "Unit No. A-1-12, Ground Floor, Block A, Laluan PP 18, Taman Pusing Perdana, 31550 Pusing, Perak",
     "postcode": "31550",
@@ -42810,7 +43315,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2453",
+    "id": "2481",
     "title": "Service Apartment",
     "address": "Unit No. BU-6-15 (BN-6-15), Blok B, Uni Suites Kampar, Off Jalan Batu Karang, Bandar Baru Kampar, 31900 Kampar, Perak",
     "postcode": "31900",
@@ -42827,7 +43332,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2454",
+    "id": "2482",
     "title": "Apartment",
     "address": "Unit No. I-5-1, Apartment Casa Klebang 2, Jalan Casa Klebang, 31200 Chemor, Perak",
     "postcode": "31200",
@@ -42844,7 +43349,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2455",
+    "id": "2483",
     "title": "Menara Agacia @ Kampar Service Suites",
     "address": "Suite No. 22-02, Menara Agacia @ Kampar (Chams Elysees), Lingkaran Agacia, Bandar Agacia, 31910 Kampar, Perak",
     "postcode": "31910",
@@ -42861,7 +43366,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2456",
+    "id": "2484",
     "title": "Apartment",
     "address": "Unit No. 2-3-11, Block 2, Tropicana Apartment, Bukit Merah Laketown, 34400 Simpang Ampat, Semanggol, Perak",
     "postcode": "34400",
@@ -42878,7 +43383,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2457",
+    "id": "2485",
     "title": "SOHO",
     "address": "Unit No. 11-17, Residensi Lagenda Ipoh, (The Stallionz @ Ipoh White Times Square), 30250 Ipoh, Perak",
     "postcode": "30250",
@@ -42895,7 +43400,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2458",
+    "id": "2486",
     "title": "Apartment",
     "address": "Unit No. E-L4-12, Blok Delima, Apartment Bukit Permata, 32200 Lumut, Perak",
     "postcode": "32200",
@@ -42912,7 +43417,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2459",
+    "id": "2487",
     "title": "1 Storey Terrace House",
     "address": "No. 22, Jalan Putra 1A, Taman Klebang Putra, 31200 Chemor, Perak",
     "postcode": "31200",
@@ -42929,7 +43434,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2460",
+    "id": "2488",
     "title": "1 Storey Terrace House",
     "address": "No. 598, Jalan Residen 4/11, Residen 4, Bandar Baru Setia Awan Perdana, 32000 Sitiawan, Perak",
     "postcode": "32000",
@@ -42946,7 +43451,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2461",
+    "id": "2489",
     "title": "Retail Shop Lot",
     "address": "Unit No. G19, Ground Floor, Kompleks SP Plaza, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -42963,7 +43468,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2462",
+    "id": "2490",
     "title": "1 Storey Terrace House",
     "address": "No. 905, Lorong Permata 5/2, Bandar Permata Lunas, 09600 Lunas, Kedah",
     "postcode": "09600",
@@ -42980,7 +43485,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2463",
+    "id": "2491",
     "title": "Condominium",
     "address": "Unit No. A-3A-3A, Amansuri Residences, Lebuhraya Darulaman, 05100 Alor Setar, Kedah",
     "postcode": "05100",
@@ -42997,7 +43502,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2464",
+    "id": "2492",
     "title": "1 Storey Semi Detached House",
     "address": "Jalan Raya Murni 2, Taman Raya Murni, 09400 Padang Serai, Kedah",
     "postcode": "09400",
@@ -43014,7 +43519,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2465",
+    "id": "2493",
     "title": "Detached House",
     "address": "Lorong Kedidi 1/1, Taman Kedidi, 09000 Kulim, Kedah",
     "postcode": "09000",
@@ -43031,7 +43536,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2466",
+    "id": "2494",
     "title": "1 Storey Terrace House",
     "address": "No. 15, Jalan Sawi 1, Taman Sawi, 09600 Lunas, Kedah",
     "postcode": "09600",
@@ -43048,7 +43553,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2467",
+    "id": "2495",
     "title": "[Freehold] 2 Storey Semi Detached House",
     "address": "No. 34, Lorong Seroja 9A, Taman Dahlia, 09000 Kulim, Kedah",
     "postcode": "09000",
@@ -43065,7 +43570,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2468",
+    "id": "2496",
     "title": "2 Storey Semi Detached House",
     "address": "No. 18, Jalan Nilam Sari 1, Taman Nilam Sari, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -43082,7 +43587,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2469",
+    "id": "2497",
     "title": "1 Storey Terrace House",
     "address": "Jalan Sawi 1, Taman Sawi, 09600 Lunas, Kedah",
     "postcode": "09600",
@@ -43099,7 +43604,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2470",
+    "id": "2498",
     "title": "[Freehold] 2 Storey Semi Detached House",
     "address": "Lorong Seroja 9A, Taman Dahlia, 09000 Kulim, Kedah",
     "postcode": "09000",
@@ -43116,7 +43621,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2471",
+    "id": "2499",
     "title": "Terrace House",
     "address": "Lorong Sari 2/1, Taman Sari, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -43133,7 +43638,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2472",
+    "id": "2500",
     "title": "1 Storey Terrace House",
     "address": "No. 298, Lorong Lembah Permai 1/12, Taman Lembah Permai, Sungai Lalang, 08100 Kuala Muda, Kedah",
     "postcode": "08100",
@@ -43150,7 +43655,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2473",
+    "id": "2501",
     "title": "2 Storey Semi Detached House",
     "address": "No. 26, Jalan Mas Indah 6, Taman Mas Indah, 06550 Alor Setar, Kedah",
     "postcode": "06550",
@@ -43167,7 +43672,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2474",
+    "id": "2502",
     "title": "2 Storey Terrace House",
     "address": "No. 206, Taman Bersatu, Jalan Batas Paip, 06600 Alor Setar, Kedah",
     "postcode": "06600",
@@ -43184,7 +43689,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2475",
+    "id": "2503",
     "title": "1 Storey Semi Detached House",
     "address": "No. 42, Jalan Raya Murni 2, Taman Raya Murni, 09400 Padang Serai, Kedah",
     "postcode": "09400",
@@ -43201,7 +43706,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2476",
+    "id": "2504",
     "title": "Agricultural Land",
     "address": "PM 834 (Lot 7476), Mukim Teloi Kanan, Daerah Baling, Kedah",
     "postcode": "",
@@ -43218,7 +43723,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2477",
+    "id": "2505",
     "title": "2 Storey Terrace House",
     "address": "No. 3107, Lorong 3, Taman PKNK, Jalan Tun Razak, 05200, Alor Setar, Kedah",
     "postcode": "05200",
@@ -43235,7 +43740,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2478",
+    "id": "2506",
     "title": "1 Storey Terrace House",
     "address": "No. 305, Taman Seri Marina Fasa 1, Jalan Kuala Kedah, 06600 Kuala Kedah, Kedah",
     "postcode": "06600",
@@ -43252,7 +43757,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2479",
+    "id": "2507",
     "title": "Terrace House",
     "address": "No. 113, Jalan Pinang 2, Taman Sri Pinang, 08600 Tikam Batu, Kedah",
     "postcode": "08600",
@@ -43269,7 +43774,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2480",
+    "id": "2508",
     "title": "1 Storey Semi Detached House",
     "address": "No. 422, Lorong 17, Taman Bersatu, 09100 Baling, Kedah",
     "postcode": "09100",
@@ -43286,7 +43791,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2481",
+    "id": "2509",
     "title": "Semi Detached House",
     "address": "No. 354, Taman Perak, 09000 Kulim, Kedah",
     "postcode": "09000",
@@ -43303,7 +43808,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2482",
+    "id": "2510",
     "title": "1 Storey Terrace House",
     "address": "No. 106, Lorong Bunga Raya 10, Taman Bunga Raya, 09400 Padang Serai, Kedah",
     "postcode": "09400",
@@ -43320,7 +43825,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2483",
+    "id": "2511",
     "title": "2 Storey Terrace House",
     "address": "No. 586, Lorong Desa Makmur 8/4, Taman Desa Makmur 2, 09600 Lunas, Kedah",
     "postcode": "09600",
@@ -43337,7 +43842,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2484",
+    "id": "2512",
     "title": "Agricultural Land",
     "address": "PM 833 (Lot 7473), Muim Teloi Kanan, Daerah Baling, Kedah",
     "postcode": "",
@@ -43354,7 +43859,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2485",
+    "id": "2513",
     "title": "1 Storey Terrace House",
     "address": "No. 57, Lorong Lobak 6, Taman Lobak, 09600 Lunas, Kedah",
     "postcode": "09600",
@@ -43371,7 +43876,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2486",
+    "id": "2514",
     "title": "Detached House",
     "address": "No. 28, Jalan Desa Idaman 2/1, Taman Desa Idaman, 09000 Kulim, Kedah",
     "postcode": "09000",
@@ -43388,7 +43893,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2487",
+    "id": "2515",
     "title": "2 Storey Terrace House",
     "address": "No. 1, Tingkat Tasek Jaya 2, Taman Tasek Mutiara, 31430 Ipoh, Perak",
     "postcode": "31430",
@@ -43405,7 +43910,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2488",
+    "id": "2516",
     "title": "Apartment",
     "address": "Unit No. 330-15-03, Jalan Bukit Gambir, Taman Gambir, 11700 Gelugor, Penang",
     "postcode": "11700",
@@ -43422,7 +43927,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2489",
+    "id": "2517",
     "title": "2 Storey Terrace House",
     "address": "No. 53, Lorong Tasek Gelugor Utama 3/11, Taman Tasek Gelugor Utama, 13300 Tasek Gelugor, Penang",
     "postcode": "13300",
@@ -43439,7 +43944,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2490",
+    "id": "2518",
     "title": "1 Storey Terrace House",
     "address": "Persiaran Hulu Bercham 2, Bandar Baru Putra, 31400 Ipoh, Perak",
     "postcode": "31400",
@@ -43456,7 +43961,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2491",
+    "id": "2519",
     "title": "1 Storey Terrace House",
     "address": "Jalan Residen 1/19, Residen 1, Bandar Baru Setia Awan Perdana, 32000 Sitiawan, Perak",
     "postcode": "32000",
@@ -43473,7 +43978,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2492",
+    "id": "2520",
     "title": "1 Storey Terrace House",
     "address": "Lorong Biru 7, Taman Biru, 32400 Ayer Tawar, Perak",
     "postcode": "32400",
@@ -43490,7 +43995,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2493",
+    "id": "2521",
     "title": "2 Storey Terrace House",
     "address": "Jalan Burung Camar, Taman Sri Kampar, 31900 Kampar, Perak",
     "postcode": "31900",
@@ -43507,7 +44012,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2494",
+    "id": "2522",
     "title": "Terrace House",
     "address": "Jalan Klebang Aman 5, Taman Klebang Aman, 31200 Chemor, Perak",
     "postcode": "31200",
@@ -43524,7 +44029,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2495",
+    "id": "2523",
     "title": "2 Storey Terrace House",
     "address": "Lorong 3, Taman Bakar Arang, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -43541,7 +44046,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2496",
+    "id": "2524",
     "title": "1 Storey Terrace House",
     "address": "Jalan Bandar Puteri Jaya 1/23, Bandar Puteri Jaya, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -43558,7 +44063,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2497",
+    "id": "2525",
     "title": "Apartment",
     "address": "Unit No. 2-10, Blok B, Pangsa Ria, Lebuh Kampung Benggali, 12200 Butterworth, Penang",
     "postcode": "12200",
@@ -43575,7 +44080,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2498",
+    "id": "2526",
     "title": "1 Storey Terrace House",
     "address": "No. 64, Persiaran Hulu Bercham 2, Bandar Baru Putra, 31400 Ipoh, Perak",
     "postcode": "31400",
@@ -43592,7 +44097,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2499",
+    "id": "2527",
     "title": "2 Storey Terrace House",
     "address": "No. 258, Jalan Burung Camar, Taman Sri Kampar, 31900 Kampar, Perak",
     "postcode": "31900",
@@ -43609,7 +44114,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2500",
+    "id": "2528",
     "title": "1 Storey Terrace House",
     "address": "No. 2, Regat Kacang Tanah, Taman Menglembu, 31450 Menglembu, Perak",
     "postcode": "31450",
@@ -43626,7 +44131,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2501",
+    "id": "2529",
     "title": "1 Storey Terrace House",
     "address": "No. 1511, Persiaran Putri 3/16, Taman Chandan Putri Fasa 3, 33000 Kuala Kangsar, Perak",
     "postcode": "33000",
@@ -43643,7 +44148,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2502",
+    "id": "2530",
     "title": "2 Storey Terrace House",
     "address": "No. 50, Persiaran Rapat Baru 18, Taman Lapangan Permai, 31350 Ipoh, Perak",
     "postcode": "31350",
@@ -43660,7 +44165,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2503",
+    "id": "2531",
     "title": "2 Storey Terrace House",
     "address": "No. 48, Hala Pulai Timur 3, Taman Chandan Desa, 31300 Simpang Pulai, Perak",
     "postcode": "31300",
@@ -43677,7 +44182,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2504",
+    "id": "2532",
     "title": "1 Storey Terrace House",
     "address": "No. 189, Jalan Mulia 7, Taman Mulia, 32000 Sitiawan, Perak",
     "postcode": "32000",
@@ -43694,7 +44199,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2505",
+    "id": "2533",
     "title": "1 Storey Terrace House",
     "address": "No. 86, Jalan Putra Emas, Kampar Putra, 31900 Kampar, Perak",
     "postcode": "31900",
@@ -43711,7 +44216,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2506",
+    "id": "2534",
     "title": "Terrace House",
     "address": "No. 95, Jalan Tiong 4, Taman Tiong, 09000 Kulim, Kedah",
     "postcode": "09000",
@@ -43728,7 +44233,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2507",
+    "id": "2535",
     "title": "1 Storey Terrace House",
     "address": "No. 99, Jalan Seri Wangsa 2/6, Taman Seri Wangsa II, 32040, Seri Manjung, Perak",
     "postcode": "32040",
@@ -43745,7 +44250,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2508",
+    "id": "2536",
     "title": "2 Storey Bungalow House",
     "address": "No. H11, Jalan Bukit Bayu A6, Taman Bukit Bayu, Sungai Lalang, 08100 Bedong, Kedah",
     "postcode": "08100",
@@ -43762,7 +44267,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2509",
+    "id": "2537",
     "title": "Flat",
     "address": "Unit No. 111A-3-6, Jalan Bukit Penara, Taman Balik Pulau, 11000 Balik Pulau, Penang",
     "postcode": "11000",
@@ -43779,7 +44284,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2510",
+    "id": "2538",
     "title": "1 Storey Terrace House",
     "address": "No. 36, Persiaran Putra 9, Taman Tasek Putra, 31750 Tronoh, Perak",
     "postcode": "31750",
@@ -43796,7 +44301,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2511",
+    "id": "2539",
     "title": "1 Storey Terrace House",
     "address": "No. 45, Jalan Hock Aun, Taman Hock Aun, 30010 Ipoh, Perak",
     "postcode": "30010",
@@ -43813,7 +44318,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2512",
+    "id": "2540",
     "title": "1 Storey Terrace House",
     "address": "No. 107, Taman Bersatu, 32400 Ayer Tawar, Perak",
     "postcode": "32400",
@@ -43830,7 +44335,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2513",
+    "id": "2541",
     "title": "Flat",
     "address": "Unit No. 10-19-30, Block 10, Pangsapuri Pinang Emas, Jalan Sungai Satu, Taman Pinang Emas, 11100 Batu Ferringgi, Penang",
     "postcode": "11100",
@@ -43847,7 +44352,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2514",
+    "id": "2542",
     "title": "2 Storey Semi Detached House",
     "address": "No. 8, Lorong Sintar Indah 2, Taman Sintar Indah, 14300, Nibong Tebal, Penang",
     "postcode": "14300",
@@ -43864,7 +44369,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2515",
+    "id": "2543",
     "title": "1 Storey Terrace House",
     "address": "No. 39, Jalan Seri Wangsa 5, Taman Seri Wangsa, 31000 Batu Gajah, Perak",
     "postcode": "31000",
@@ -43881,7 +44386,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2516",
+    "id": "2544",
     "title": "1 Storey Terrace House",
     "address": "No. 5, Blok A, RPA II (RPA 2), Off Jalan Siputeh, 31000 Batu Gajah, Perak",
     "postcode": "31000",
@@ -43898,7 +44403,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2517",
+    "id": "2545",
     "title": "1 Storey Terrace House",
     "address": "No. 2165, Jalan Residen 1/17, Residen 1, Bandar Baru Setia Awan Perdana, 32000 Sitiawan, Perak",
     "postcode": "32000",
@@ -43915,7 +44420,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2518",
+    "id": "2546",
     "title": "1 Storey Terrace House",
     "address": "No. 3, Jalan Klebang Aman 5, Taman Klebang Aman, 31200 Chemor, Perak",
     "postcode": "31200",
@@ -43932,7 +44437,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2519",
+    "id": "2547",
     "title": "1 Storey Cluster Semi Detached House",
     "address": "No. 20, Jalan Lapangan Saujana 8, Panorama Lapangan Saujana @ Green Park, 31650 Ipoh, Perak",
     "postcode": "31650",
@@ -43949,7 +44454,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2520",
+    "id": "2548",
     "title": "Apartment",
     "address": "Unit No. A-23-23A, Residensi PR1MA Falim, Jalan Pusat Perniagaan Falim, 30200 Ipoh, Perak",
     "postcode": "30200",
@@ -43966,7 +44471,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2521",
+    "id": "2549",
     "title": "1 Storey Terrace House",
     "address": "No. 201, Jalan Perakku Serdang 8, Taman Perakku Serdang, 32000 Sitiawan, Perak",
     "postcode": "32000",
@@ -43983,7 +44488,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2522",
+    "id": "2550",
     "title": "1 Storey Terrace House",
     "address": "No. 10, Persiaran Putra 10, Taman Tasek Putra, 31750 Tronoh, Perak",
     "postcode": "31750",
@@ -44000,7 +44505,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2523",
+    "id": "2551",
     "title": "1 Storey Terrace House",
     "address": "No. 63, Jalan Gelung Permai 2, Taman Gelung Permai, 32600 Bota, Perak",
     "postcode": "32600",
@@ -44017,7 +44522,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2524",
+    "id": "2552",
     "title": "Town House",
     "address": "No. 382B, Persiaran Kledang 6, Taman Kledang, 31100 Sungai Siput (U), Perak",
     "postcode": "31100",
@@ -44034,7 +44539,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2525",
+    "id": "2553",
     "title": "1 Storey Semi Detached Cluster House",
     "address": "No. 952, Jalan Residen 6/30 Residen 6, Bandar Baru Setia Awan Perdana, 32000 Sitiawan, Perak",
     "postcode": "32000",
@@ -44051,7 +44556,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2526",
+    "id": "2554",
     "title": "1 Storey Terrace House",
     "address": "No. 2A, Jalan Mahkota Kampar 5, Taman Mahkota Kampar, 31900 Kampar, Perak",
     "postcode": "31900",
@@ -44068,7 +44573,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2527",
+    "id": "2555",
     "title": "2 Storey Terrace House",
     "address": "No. 165, Lorong 3, Taman Bakar Arang, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -44085,7 +44590,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2528",
+    "id": "2556",
     "title": "1 Storey Terrace House",
     "address": "No. 2683A, Jalan Bandar Puteri Jaya 1/23, Bandar Puteri Jaya, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -44102,7 +44607,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2529",
+    "id": "2557",
     "title": "1 Storey Terrace House",
     "address": "No. 1303, Jalan Cempaka Indah 20, Taman Cempaka Indah, 08010 Bukit Selambau, Kedah",
     "postcode": "08010",
@@ -44119,7 +44624,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2530",
+    "id": "2558",
     "title": "1 Storey Terrace House",
     "address": "No. 473 A, Jalan Kemboja 28, Bandar Amanjaya, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -44136,7 +44641,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2531",
+    "id": "2559",
     "title": "Terrace House",
     "address": "No. 11A, Lorong Jati 37-B, Taman Bandar Baru, 08100 Sungai Lalang, Kedah",
     "postcode": "08100",
@@ -44153,7 +44658,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2532",
+    "id": "2560",
     "title": "1 Storey Terrace House",
     "address": "No. 389, Lorong Residensi B14, Taman Residensi Mesra, 08300 Gurun, Kedah",
     "postcode": "08300",
@@ -44170,7 +44675,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2533",
+    "id": "2561",
     "title": "2 Storey Terrace House",
     "address": "No. 178, Jalan Presint 1/23, Darulaman Perdana, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -44187,7 +44692,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2534",
+    "id": "2562",
     "title": "2 Storey Terrace House",
     "address": "No. 152-B, Lorong Astana 7/10, Bandar Seri Astana, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -44204,7 +44709,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2535",
+    "id": "2563",
     "title": "Semi Detached House",
     "address": "No. 214, Persiaran SP Heights, SP Heights, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -44221,7 +44726,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2536",
+    "id": "2564",
     "title": "1 Storey Terrace House",
     "address": "No. 2389, Jalan Mahsuri 1/G, Taman Mahsuri, 09400 Padang Serai, Kedah",
     "postcode": "09400",
@@ -44238,7 +44743,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2537",
+    "id": "2565",
     "title": "1 Storey Terrace House",
     "address": "No 90-B, Jalan Lembah Merbok 2/2, Taman Lembah Merbok, 08400, Merbok, Kedah",
     "postcode": "08400",
@@ -44255,7 +44760,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2538",
+    "id": "2566",
     "title": "1 Storey Terrace House",
     "address": "No. 107A, Fasa 1A, 32040 Seri Manjung, Perak",
     "postcode": "32040",
@@ -44272,7 +44777,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2539",
+    "id": "2567",
     "title": "2 Storey Terrace House",
     "address": "No. 18, Lorong Saujana 3, Taman Saujana Bakti, 36000 Teluk Intan, Perak",
     "postcode": "36000",
@@ -44289,7 +44794,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2540",
+    "id": "2568",
     "title": "1 Storey Terrace House",
     "address": "Jalan Tropika 1, Residensi Lagenda Tropika, 35350 Temoh, Perak",
     "postcode": "35350",
@@ -44306,7 +44811,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2541",
+    "id": "2569",
     "title": "1 Storey Terrace House",
     "address": "Persiaran Pegoh Aman 2, Taman Desa Aman, 31500 Lahat, Perak",
     "postcode": "31500",
@@ -44323,7 +44828,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2542",
+    "id": "2570",
     "title": "Terrace House",
     "address": "Bercham Suria 4, Taman Bercham Suria, 31400 Ipoh, Perak",
     "postcode": "31400",
@@ -44340,7 +44845,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2543",
+    "id": "2571",
     "title": "2 Storey Terrace House",
     "address": "No. 74, Jalan Melati 2/2, Taman Melati, 32200 Lumut, Perak",
     "postcode": "32200",
@@ -44357,7 +44862,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2544",
+    "id": "2572",
     "title": "2 Storey Terrace House",
     "address": "No. 22, Taman Cempaka, Kampung Koh, 32000 Sitiawan, Perak",
     "postcode": "32000",
@@ -44374,7 +44879,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2545",
+    "id": "2573",
     "title": "2 Storey Shop House",
     "address": "Lorong BLM 1/7, Bandar Laguna Merbok, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -44391,7 +44896,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2546",
+    "id": "2574",
     "title": "1 Storey Terrace House",
     "address": "Jalan Anggerik 4/12, Bandar Amanjaya, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -44408,7 +44913,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2547",
+    "id": "2575",
     "title": "Semi Detached House",
     "address": "Jalan Restu 15, Taman Restu, Jalan Batas Paip, 06600 Kuala Kedah, Kedah",
     "postcode": "06600",
@@ -44425,7 +44930,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2548",
+    "id": "2576",
     "title": "Flat",
     "address": "Unit No. A-4-24, Block A, Jalan Gertak Sanggul, Taman Gertak Sanggul, 11920 Teluk Kumbar, Penang",
     "postcode": "11920",
@@ -44442,7 +44947,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2549",
+    "id": "2577",
     "title": "1 Storey Terrace House",
     "address": "No. 14, Lorong Seri Kijang 26, Taman Seri Kijang, 14000 Bukit Mertajam, Penang",
     "postcode": "14000",
@@ -44459,7 +44964,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2550",
+    "id": "2578",
     "title": "Flat",
     "address": "Jalan Permatang Damar Laut MK 12, Pangsapuri Sri Bayan Mas, 11960 Bayan Lepas, Penang",
     "postcode": "11960",
@@ -44476,7 +44981,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2551",
+    "id": "2579",
     "title": "1 Storey Terrace House",
     "address": "No. 378, Persiaran Yakin Mesra 17, Taman Yakin Mesra, 31100 Sungai Siput (U), Perak",
     "postcode": "31100",
@@ -44493,7 +44998,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2552",
+    "id": "2580",
     "title": "1.5 Storey Semi Detached Factory",
     "address": "PT. 115341 (also known as No. 32), Laluan Perusahaan Kledang 3, Kawasan Perindustrian Chandan Raya, 31450 Menglembu, Perak",
     "postcode": "31450",
@@ -44510,7 +45015,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2553",
+    "id": "2581",
     "title": "1 Storey Semi Detached House",
     "address": "No. 1 (Lot 1035), Kampung Kemunting Baru, Jalan Changloon, 06000 Kubang Pasu, Kedah",
     "postcode": "06000",
@@ -44527,7 +45032,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2554",
+    "id": "2582",
     "title": "1 Storey Terrace House",
     "address": "Persiaran Perdana 16, Taman Pinji Perdana, 31500 Lahat, Perak",
     "postcode": "31500",
@@ -44544,7 +45049,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2555",
+    "id": "2583",
     "title": "Apartment",
     "address": "Unit No. 1115-4-17, Jalan Permatang Damar Laut MK 12, Pangsapuri Sri Bayan Mas, 11960 Bayan Lepas, Penang",
     "postcode": "11960",
@@ -44561,7 +45066,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2556",
+    "id": "2584",
     "title": "1 Storey Terrace House",
     "address": "No. 128, Persiaran Pegoh Aman 2, Taman Desa Aman, 31500 Lahat, Perak",
     "postcode": "31500",
@@ -44578,7 +45083,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2557",
+    "id": "2585",
     "title": "2 Storey Terrace House",
     "address": "No. 4, Bercham Suria 4, Taman Bercham Suria, 31400 Ipoh, Perak",
     "postcode": "31400",
@@ -44595,7 +45100,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2558",
+    "id": "2586",
     "title": "Terrace House",
     "address": "No. 295, Jalan Lagenda 21, Residensi Lagenda Tropika, 35350 Temoh, Perak",
     "postcode": "35350",
@@ -44612,7 +45117,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2559",
+    "id": "2587",
     "title": "1 Storey Terrace House",
     "address": "No. 336, Persiaran Permai Jaya 9, Taman Permai Jaya, 35600 Sungkai, Perak",
     "postcode": "35600",
@@ -44629,7 +45134,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2560",
+    "id": "2588",
     "title": "Industrial Land",
     "address": "Lot 369474, Off Jalan Bemban, 31000 Batu Gajah, Perak",
     "postcode": "31000",
@@ -44646,7 +45151,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2561",
+    "id": "2589",
     "title": "Industrial Land",
     "address": "Lot 369472, Off Jalan Bemban, 31000 Batu Gajah, Perak",
     "postcode": "31000",
@@ -44663,7 +45168,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2562",
+    "id": "2590",
     "title": "Industrial Land",
     "address": "Lot 369473, Off Jalan Bemban, 31000 Batu Gajah, Perak",
     "postcode": "31000",
@@ -44680,7 +45185,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2563",
+    "id": "2591",
     "title": "2 Storey Terrace House",
     "address": "No. 68, Pesara Lahat Baru 8, Bandar Lahat Baru, 31500 Lahat, Perak",
     "postcode": "31500",
@@ -44697,7 +45202,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2564",
+    "id": "2592",
     "title": "2 Storey Shop House",
     "address": "No. 2, Lorong BLM 1/7, Bandar Laguna Merbok, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -44714,7 +45219,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2565",
+    "id": "2593",
     "title": "1 Storey Terrace House",
     "address": "No. 316, Jalan Anggerik 4/12, Bandar Amanjaya, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -44731,7 +45236,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2566",
+    "id": "2594",
     "title": "2 Storey Semi Detached House",
     "address": "No. D56, Jalan Restu 15, Taman Restu, Jalan Batas Paip, 06600 Kuala Kedah, Kedah",
     "postcode": "06600",
@@ -44748,7 +45253,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2567",
+    "id": "2595",
     "title": "2 Storey Terrace House",
     "address": "No. 77, Jalan Presint 1/15, Darulaman Perdana, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -44765,7 +45270,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2568",
+    "id": "2596",
     "title": "2 Storey Detached House",
     "address": "No. 103, Kampong Tradisi Lembah Keriang, 06010 Changlun, Kedah",
     "postcode": "06010",
@@ -44782,7 +45287,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2569",
+    "id": "2597",
     "title": "1 Storey Terrace House",
     "address": "No. 111, Jalan Tropika 1, Residensi Lagenda Tropika, 35350 Temoh, Perak",
     "postcode": "35350",
@@ -44799,7 +45304,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2570",
+    "id": "2598",
     "title": "2 Storey Terrace House",
     "address": "No. 60, Lebuh Kledang Utara 28, Taman Arkid, 31450 Menglembu, Perak",
     "postcode": "31450",
@@ -44816,7 +45321,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2571",
+    "id": "2599",
     "title": "3 Storey Shop House",
     "address": "No. 78, Disney Avenue, Bandar Agacia, 31910 Kampar, Perak",
     "postcode": "31910",
@@ -44833,7 +45338,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2572",
+    "id": "2600",
     "title": "1 Storey Terrace House",
     "address": "No. 897, Jalan Residen 4/14, Residen 4, Bandar Baru Setia Awan Perdana, 32000 Sitiawan, Perak",
     "postcode": "32000",
@@ -44850,7 +45355,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2573",
+    "id": "2601",
     "title": "2 Storey Terrace House",
     "address": "No. 30, Jalan Lang Indah 5, Taman Desa Lang Indah, 30010 Ipoh, Perak",
     "postcode": "30010",
@@ -44867,7 +45372,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2574",
+    "id": "2602",
     "title": "2 Storey Terrace House",
     "address": "No. 1, Jalan Putra Berlian 3A, Kampar Putra, 31900 Kampar, Perak",
     "postcode": "31900",
@@ -44884,7 +45389,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2575",
+    "id": "2603",
     "title": "1 Storey Terrace House",
     "address": "No. 5, Jalan Chepor Perdana 7, Bandar Baru Chepor, 31200 Chemor, Perak",
     "postcode": "31200",
@@ -44901,7 +45406,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2576",
+    "id": "2604",
     "title": "2.5 Storey Terrace House",
     "address": "No. 1, Lebuh Pengkalan Barat 8, Taman Putri Lindungan Bintang, 31650 Ipoh, Perak",
     "postcode": "31650",
@@ -44918,7 +45423,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2577",
+    "id": "2605",
     "title": "Service Apartment",
     "address": "Unit No. 3B-15-7, The Tamarind, Jalan Seri Tanjung Pinang 1, Bandar Seri Tanjung Pinang, 10470 Tanjong Tokong, Penang",
     "postcode": "10470",
@@ -44935,7 +45440,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2578",
+    "id": "2606",
     "title": "1 Storey Terrace House",
     "address": "No. 12, Jalan Baru 9, Taman Tronoh Baru, 31750 Tronoh, Perak",
     "postcode": "31750",
@@ -44952,7 +45457,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2579",
+    "id": "2607",
     "title": "Serviced Suites Apartment",
     "address": "Unit No. 12A-11, Menara Agacia @ Kampar (Champs Elysees), Lingkaran Agacia, Bandar Agacia, 31910 Kampar, Perak",
     "postcode": "31910",
@@ -44969,7 +45474,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2580",
+    "id": "2608",
     "title": "Condominium",
     "address": "Unit No. 1A-20-02, Tower 1A, Tree Sparina @ Ideal Vision Park, Jalan Sungai Tiram 11, 11900 Bayan Lepas, Penang",
     "postcode": "11900",
@@ -44986,7 +45491,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2581",
+    "id": "2609",
     "title": "Condominium",
     "address": "Unit No. 8A-10-2, Orchard Ville, Lengkok Kelicap, 11900 Bayan Lepas, Penang",
     "postcode": "11900",
@@ -45003,7 +45508,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2582",
+    "id": "2610",
     "title": "Flat",
     "address": "Unit No. 314-08-03, Taman Jade View, Jalan Bukit Gambir, 11700, Gelugor, Penang",
     "postcode": "11700",
@@ -45020,7 +45525,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2583",
+    "id": "2611",
     "title": "Retail Lot",
     "address": "Unit No. F12, First Floor, Kompleks SP Plaza, Jalan Ibrahim, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -45037,7 +45542,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2584",
+    "id": "2612",
     "title": "Flat",
     "address": "Unit No. 2-3-4, Tingkat Teluk Kumbar, MK. 9, 11920 Bayan Lepas, Penang",
     "postcode": "11920",
@@ -45054,7 +45559,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2585",
+    "id": "2613",
     "title": "2 Storey Terrace House",
     "address": "Jalan Klebang Rima 2, Taman Klebang Rima, 31200 Chemor, Perak",
     "postcode": "31200",
@@ -45071,7 +45576,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2586",
+    "id": "2614",
     "title": "2 Storey Terrace House",
     "address": "Jalan B.M. 2/14, Bandar Mutiara, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -45088,7 +45593,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2587",
+    "id": "2615",
     "title": "Terrace House",
     "address": "Lorong Bangau 4, Taman Tunku Putra, 09000 Kulim, Kedah",
     "postcode": "09000",
@@ -45105,7 +45610,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2588",
+    "id": "2616",
     "title": "1 Storey Semi Detached House",
     "address": "Jalan Kelisa Ria 5/3, Taman Kelisa Ria, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -45122,7 +45627,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2589",
+    "id": "2617",
     "title": "Terrace House",
     "address": "Jalan Ridge Elit 2, Bukit Banyan, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -45139,7 +45644,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2590",
+    "id": "2618",
     "title": "Flat",
     "address": "Unit No. 20-11-1, Bukit Saujana, Lorong Bukit Kukus, 11060 Paya Terubong, Penang",
     "postcode": "11060",
@@ -45156,7 +45661,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2591",
+    "id": "2619",
     "title": "2 Storey Semi Detached House",
     "address": "No. 30, Lorong Bertam Indah 1/8, Taman Bertam Indah, 13200 Kepala Batas, Penang",
     "postcode": "13200",
@@ -45173,7 +45678,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2592",
+    "id": "2620",
     "title": "Condominium",
     "address": "Unit No. 2A-3A-1, Lintang Sungai Ara 14, Imperial Residences, 11900 Bayan Lepas, Penang",
     "postcode": "11900",
@@ -45190,7 +45695,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2593",
+    "id": "2621",
     "title": "Flat",
     "address": "Unit No. 5-13-6, Lorong Kelicap, Mukim 12, 11900 Bayan Lepas, Penang",
     "postcode": "11900",
@@ -45207,7 +45712,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2594",
+    "id": "2622",
     "title": "Apartment",
     "address": "Unit No. 1-4-9 (N-2-09), Desa Medura, Lebuh Relau 6, Taman Desa Relau 2, 11900 Bayan Lepas, Penang",
     "postcode": "11900",
@@ -45224,7 +45729,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2595",
+    "id": "2623",
     "title": "Service Apartment",
     "address": "Unit No. 16-12, Pangsapuri Luminari, Jalan Harbour Place 1, 12100 Butterworth, Penang",
     "postcode": "12100",
@@ -45241,7 +45746,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2596",
+    "id": "2624",
     "title": "2 Storey Cluster House",
     "address": "No. 38, Lorong Sembilang 3, Bandar Seberang Jaya, 13700, Perai, Penang",
     "postcode": "13700",
@@ -45258,7 +45763,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2597",
+    "id": "2625",
     "title": "1 Storey Terrace House",
     "address": "No. 2, Persiaran Putra 2, Taman Tasek Putra, 31750 Tronoh, Perak",
     "postcode": "31750",
@@ -45275,7 +45780,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2598",
+    "id": "2626",
     "title": "2 Storey Terrace House",
     "address": "Laluan Chepor Permai 3, Taman Chepor Permai, 31200 Chemor, Perak",
     "postcode": "31200",
@@ -45292,7 +45797,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2599",
+    "id": "2627",
     "title": "1 Storey Terrace House",
     "address": "No. 636, Lorong Tun Sambanthan 12, Taman Tun Sambanthan, 31100 Sungai Siput, Perak",
     "postcode": "31100",
@@ -45309,7 +45814,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2600",
+    "id": "2628",
     "title": "1 Storey Terrace House",
     "address": "No. 212, Laluan Kledang 1/5, Taman Kledang, 31100 Sungai Siput, Perak",
     "postcode": "31100",
@@ -45326,7 +45831,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2601",
+    "id": "2629",
     "title": "1 Storey Linked House",
     "address": "No. 758, Persiaran Tun Sambanthan 6, Taman Tun Sambanthan, 31100 Sungai Siput (U), Perak",
     "postcode": "31100",
@@ -45343,7 +45848,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2602",
+    "id": "2630",
     "title": "1 Storey Semi Detached House",
     "address": "Jalan Kenanga 6/6, Bandar Amanjaya, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -45360,7 +45865,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2603",
+    "id": "2631",
     "title": "2 Storey Semi Detached House",
     "address": "No. 16, Jalan Ridge Elit 2, Bukit Banyan, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -45377,7 +45882,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2604",
+    "id": "2632",
     "title": "1 Storey Terrace House",
     "address": "Jalan Kelisa Ria 6/30, Taman Kelisa Ria, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -45394,7 +45899,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2605",
+    "id": "2633",
     "title": "2 Storey Terrace House",
     "address": "No. 27, Jalan Puteri 3, Taman Desa Puteri, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -45411,7 +45916,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2606",
+    "id": "2634",
     "title": "1 Storey Semi Detached House",
     "address": "No. 205, Lorong Penaga 6, Taman Sri Penaga, Penaga Indah, 09000 Kulim, Kedah",
     "postcode": "09000",
@@ -45428,7 +45933,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2607",
+    "id": "2635",
     "title": "Flat",
     "address": "Unit No. 4-12, Block A3, Lorong Pauh Indah 3, Taman Pauh Indah, 13500 Permatang Pauh, Penang",
     "postcode": "13500",
@@ -45445,7 +45950,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2608",
+    "id": "2636",
     "title": "1 Storey Semi Detached House",
     "address": "No. A-405, Jalan Sinar Mentari A19, Taman Sinar Mentari, 08100 Bedong, Kedah",
     "postcode": "08100",
@@ -45462,7 +45967,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2609",
+    "id": "2637",
     "title": "1 Storey Terrace House",
     "address": "No. 87B, Jalan Bujang Utama 6, Taman Lembah Bujang Utama, 08100 Bedong, Kedah",
     "postcode": "08100",
@@ -45479,7 +45984,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2610",
+    "id": "2638",
     "title": "2 Storey Terrace House",
     "address": "No. 5, Jalan Klebang Rima 2, Taman Klebang Rima, 31200 Chemor, Perak",
     "postcode": "31200",
@@ -45496,7 +46001,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2611",
+    "id": "2639",
     "title": "Flat",
     "address": "Lorong Kelicap, Mukim 12, 11900 Bayan Lepas, Penang",
     "postcode": "11900",
@@ -45513,7 +46018,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2612",
+    "id": "2640",
     "title": "1 Storey Terrace House",
     "address": "No. 3945, Jalan Serai Wangi 4/12, Taman Serai Wangi, 09400 Padang Serai, Kedah",
     "postcode": "09400",
@@ -45530,7 +46035,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2613",
+    "id": "2641",
     "title": "1 Storey Terrace House",
     "address": "Jalan Yarra 8/3, Bandar Puteri Jaya, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -45547,7 +46052,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2614",
+    "id": "2642",
     "title": "1 Storey Terrace House",
     "address": "No. 395, Jalan Sidam Kiri 3/2, Taman Sidam Kiri, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -45564,7 +46069,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2615",
+    "id": "2643",
     "title": "1 Storey Terrace House",
     "address": "No. 23, Persiaran Gading 11, Taman Gading, 31000 Batu Gajah, Perak",
     "postcode": "31000",
@@ -45581,7 +46086,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2616",
+    "id": "2644",
     "title": "1 Storey Terrace House",
     "address": "No. 21, Jalan Chenderong 2, Taman Chenderong Jaya, 31000 Batu Gajah, Perak",
     "postcode": "31000",
@@ -45598,7 +46103,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2617",
+    "id": "2645",
     "title": "1 Storey Terrace House",
     "address": "No. 16, Chemor Impian 7, Desa Chemor Impian, 31200 Chemor, Perak",
     "postcode": "31200",
@@ -45615,7 +46120,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2618",
+    "id": "2646",
     "title": "1 Storey Terrace House",
     "address": "No. 240, Jalan Aman 11, Taman Aman Fasa 2, 31950 Mambang Di Awan, Perak",
     "postcode": "31950",
@@ -45632,7 +46137,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2619",
+    "id": "2647",
     "title": "1 Storey Terrace House",
     "address": "No. 14, Laluan Wawasan 8, Taman Tronoh Wawasan, 31750 Tronoh, Perak",
     "postcode": "31750",
@@ -45649,7 +46154,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2620",
+    "id": "2648",
     "title": "1 Storey Terrace House",
     "address": "No. 6, Lorong Bakti 6, Taman Bakti, Jalan Tapah Road, 35400 Tapah Road, Perak",
     "postcode": "35400",
@@ -45666,7 +46171,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2621",
+    "id": "2649",
     "title": "2 Storey Terrace House",
     "address": "No. 10, Jalan B.M. 2/14, Bandar Mutiara, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -45683,7 +46188,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2622",
+    "id": "2650",
     "title": "1 Storey Terrace House",
     "address": "No. 271, Jalan Yarra 8/3, Bandar Puteri Jaya, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -45700,7 +46205,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2623",
+    "id": "2651",
     "title": "Apartment",
     "address": "Unit No. 1-7-3, Lintang Lembah Permai 4, Permai Jaya, 11200, Tanjong Bungah, Penang",
     "postcode": "11200",
@@ -45717,7 +46222,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2624",
+    "id": "2652",
     "title": "Flat",
     "address": "Desa Medura, Lebuh Relau 6, Taman Desa Relau 2, 11900 Bayan Lepas, Penang",
     "postcode": "11900",
@@ -45734,7 +46239,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2625",
+    "id": "2653",
     "title": "2 Storey Cluster House",
     "address": "No. 38, Lorong Sembilang 3, Bandar Seberang Jaya, 13700 Perai, Penang",
     "postcode": "13700",
@@ -45751,7 +46256,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2626",
+    "id": "2654",
     "title": "Town House",
     "address": "No. 3-48, Tingkat Atas, Jalan Bunga Tongkeng, 10470 Tanjong Bungah, Penang",
     "postcode": "10470",
@@ -45768,7 +46273,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2627",
+    "id": "2655",
     "title": "Apartment",
     "address": "Unit No. M-7-5, Jalan Helang, Desa Permai Indah, 11700 Gelugor, Penang",
     "postcode": "11700",
@@ -45785,7 +46290,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2628",
+    "id": "2656",
     "title": "2 Storey Terrace House",
     "address": "No. 15, Laluan Chepor Permai 3, Taman Chepor Permai, 31200 Chemor, Perak",
     "postcode": "31200",
@@ -45802,7 +46307,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2629",
+    "id": "2657",
     "title": "1 Storey Terrace House",
     "address": "No. 23, Persiaran Gading 11, Taman Gading, 31000 Batu Gajah, Perak",
     "postcode": "31000",
@@ -45819,7 +46324,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2630",
+    "id": "2658",
     "title": "1 Storey Terrace House",
     "address": "No. 551, Laluan Kledang 5/5, Taman Kledang, 31100 Sungai Siput (U), Perak",
     "postcode": "31100",
@@ -45836,7 +46341,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2631",
+    "id": "2659",
     "title": "1 Storey Terrace House",
     "address": "No. 58, Persiaran Hulu Bercham 8, Bandar Baru Putra, 31400 Ipoh, Perak",
     "postcode": "31400",
@@ -45853,7 +46358,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2632",
+    "id": "2660",
     "title": "2 Storey Terrace House",
     "address": "No. 28, Laluan Anggerik 3, Taman Puncak Anggerik, 31000 Batu Gajah, Perak",
     "postcode": "31000",
@@ -45870,7 +46375,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2633",
+    "id": "2661",
     "title": "2 Storey Terrace House",
     "address": "No. 23, Laluan Klebang Jaya 45, Taman Klebang Jaya, 31200 Chemor, Perak",
     "postcode": "31200",
@@ -45887,7 +46392,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2634",
+    "id": "2662",
     "title": "1 Storey Terrace House",
     "address": "No. 36, Jalan Baru 13, Taman Tronoh Baru, 31750 Tronoh, Perak",
     "postcode": "31750",
@@ -45904,7 +46409,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2635",
+    "id": "2663",
     "title": "1 Storey Cluster Semi Detached House",
     "address": "No. 27, Lorong Lagenda 16, Bandar Lagenda Teluk Intan, 36000 Teluk Intan, Perak",
     "postcode": "36000",
@@ -45921,7 +46426,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2636",
+    "id": "2664",
     "title": "1 Storey Terrace House",
     "address": "No. 84, Blok J, RPA 1, Jalan Siputeh, 31550 Pusing, Perak",
     "postcode": "31550",
@@ -45938,7 +46443,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2637",
+    "id": "2665",
     "title": "1 Storey Semi Detached House",
     "address": "No. 87, Jalan Kenanga 6/6, Bandar Amanjaya, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -45955,7 +46460,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2638",
+    "id": "2666",
     "title": "1 Storey Terrace House",
     "address": "No. 12-C, Lorong Bangau 4, Taman Tunku Putra, 09000 Kulim, Kedah",
     "postcode": "09000",
@@ -45972,7 +46477,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2639",
+    "id": "2667",
     "title": "1 Storey Semi Detached House",
     "address": "No. 140, Jalan Kelisa Ria 5/3, Taman Kelisa Ria, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -45989,7 +46494,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2640",
+    "id": "2668",
     "title": "1 Storey Terrace House",
     "address": "No. 1361, Jalan Kelisa Ria 6/30, Taman Kelisa Ria, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -46006,7 +46511,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2641",
+    "id": "2669",
     "title": "1 Storey Semi Detached House",
     "address": "No. 205, Lorong Penaga 6, Taman Sri Penaga, 09000 Kulim, Kedah",
     "postcode": "09000",
@@ -46023,7 +46528,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2642",
+    "id": "2670",
     "title": "2 Storey Terrace House",
     "address": "No. 1121, Lorong Permai Utama 33, Taman Permai Utama, 08300 Gurun, Kedah",
     "postcode": "08300",
@@ -46040,7 +46545,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2643",
+    "id": "2671",
     "title": "1 Storey Terrace House",
     "address": "No. 172, Jalan Puteri Lagenda 2, Taman Puteri Lagenda, 08300 Gurun, Kedah",
     "postcode": "08300",
@@ -46057,7 +46562,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2644",
+    "id": "2672",
     "title": "2 Storey Cluster House",
     "address": "No. 41, Lorong Berkat 3, Taman Berkat, 09400 Padang Serai, Kedah",
     "postcode": "09400",
@@ -46074,7 +46579,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2645",
+    "id": "2673",
     "title": "1 Storey Semi Detached House",
     "address": "No. 272, Lorong 6, Taman Emas, 08100 Bedong, Kedah",
     "postcode": "08100",
@@ -46091,7 +46596,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2646",
+    "id": "2674",
     "title": "1 Storey Terrace House",
     "address": "No. 33A, Taman Desa Aman Fasa II, 08100 Sungai Lalang, Kedah",
     "postcode": "08100",
@@ -46108,7 +46613,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2647",
+    "id": "2675",
     "title": "1 Storey Terrace House",
     "address": "No. 1585, Lorong 63, Taman Ria Mesra II, 08300 Gurun, Kedah",
     "postcode": "08300",
@@ -46125,7 +46630,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2648",
+    "id": "2676",
     "title": "Apartment",
     "address": "Unit No. D-1-06, Pangsapuri Ria (Citrine Tower), Lebuh Kampung Benggali, 12200 Butterworth, Penang",
     "postcode": "12200",
@@ -46142,7 +46647,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2649",
+    "id": "2677",
     "title": "Service Suite",
     "address": "Unit No. 9-16, Menara Agacia @ Kampar (Champ Elysees), Lingkaran Agacia, Bandar Agacia, 31910 Kampar, Perak",
     "postcode": "31910",
@@ -46159,7 +46664,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2650",
+    "id": "2678",
     "title": "1 Storey Terrace House",
     "address": "Persiaran Makmur 2, Taman Makmur, 31100 Sungai Siput (U), Perak",
     "postcode": "31100",
@@ -46176,7 +46681,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2651",
+    "id": "2679",
     "title": "2 Storey Terrace House",
     "address": "Jalan Laguna 5, Polo Laguna Tambun, 31400 Ipoh, Perak",
     "postcode": "31400",
@@ -46193,7 +46698,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2652",
+    "id": "2680",
     "title": "2 Storey Terrace House",
     "address": "Lorong Matahari 6, Taman Bunga Matahari, 32400 Ayer Tawar, Perak",
     "postcode": "32400",
@@ -46210,7 +46715,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2653",
+    "id": "2681",
     "title": "Terrace House",
     "address": "Hala Klebang Ria 9, Taman Klebang Rima, 31200 Chemor, Perak",
     "postcode": "31200",
@@ -46227,7 +46732,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2654",
+    "id": "2682",
     "title": "2 Storey Terrace House",
     "address": "Jalan Damai 3/4, Taman Damai, 09400 Padang Serai, Kedah",
     "postcode": "09400",
@@ -46244,7 +46749,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2655",
+    "id": "2683",
     "title": "1 Storey Semi Detached House",
     "address": "Jalan Songket 2, Taman Songket, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -46261,7 +46766,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2656",
+    "id": "2684",
     "title": "Apartment",
     "address": "Unit No. 17-12A-3A, Hilir Sungai Pinang, Serina Bay, 11600 Jelutong, Penang",
     "postcode": "11600",
@@ -46278,7 +46783,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2657",
+    "id": "2685",
     "title": "2 Storey Terrace Cluster House",
     "address": "No. 32A, Persiaran Seksyen 6/14, Bandar Putra Bertam, 13200 Kepala Batas, Penang",
     "postcode": "13200",
@@ -46295,7 +46800,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2658",
+    "id": "2686",
     "title": "2 Storey Terrace House",
     "address": "No. 16, Lorong Cendana 19, Taman Cendana, 14100 Simpang Ampat, Penang",
     "postcode": "14100",
@@ -46312,7 +46817,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2659",
+    "id": "2687",
     "title": "Flat",
     "address": "Unit No. B-4-16, Jalan Gertak Sanggul, MK 12, Taman Gertak Sanggul, 11920 Bayan Lepas, Penang",
     "postcode": "11920",
@@ -46329,7 +46834,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2660",
+    "id": "2688",
     "title": "Apartment",
     "address": "Unit No. 10-14-5, Lintang Kampung Rawa 1, Halaman Damai, 10150 Georgetown, Penang",
     "postcode": "10150",
@@ -46346,7 +46851,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2661",
+    "id": "2689",
     "title": "Apartment",
     "address": "Unit No. 3D-12-07, Jalan Batu Uban, Mukim 13, 11700 Gelugor, Penang",
     "postcode": "11700",
@@ -46363,7 +46868,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2662",
+    "id": "2690",
     "title": "1 Storey Terrace House",
     "address": "No. 110, Jajaran Anggerik Permai 4, Taman Anggerik Permai, 32700 Bruas, Perak",
     "postcode": "32700",
@@ -46380,7 +46885,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2663",
+    "id": "2691",
     "title": "1 Storey Terrace House",
     "address": "No. 217, Laluan Kledang 1/6, Taman Kledang, 31100 Sungai Siput, Perak",
     "postcode": "31100",
@@ -46397,7 +46902,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2664",
+    "id": "2692",
     "title": "1 Storey Terrace House",
     "address": "No. 56, Laluan Pengkalan Sentosa 11, Halaman Pengkalan Sentosa, 31650 Ipoh, Perak",
     "postcode": "31650",
@@ -46414,7 +46919,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2665",
+    "id": "2693",
     "title": "1 Storey Semi Detached House",
     "address": "No. 1987, Jalan Permata 3/7, Bandar Permata Lunas, 09600 Lunas, Kedah",
     "postcode": "09600",
@@ -46431,7 +46936,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2666",
+    "id": "2694",
     "title": "2 Storey Semi Detached House",
     "address": "No. 7, Jalan Yarra 1/2, Bandar Puteri Jaya, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -46448,7 +46953,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2667",
+    "id": "2695",
     "title": "1 Storey Terrace House",
     "address": "No. 856, Jalan DL 2/13, Taman Darulaman Lagenda, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -46465,7 +46970,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2668",
+    "id": "2696",
     "title": "1 Storey Semi Detached House",
     "address": "No. 70, Jalan Songket 2, Taman Songket, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -46482,7 +46987,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2669",
+    "id": "2697",
     "title": "Apartment",
     "address": "Unit No. 1115-4-15, Jalan Permatang Damar Laut, Pangsapuri Sri Bayan, 11960 Bayan Lepas, Penang",
     "postcode": "11960",
@@ -46499,7 +47004,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2670",
+    "id": "2698",
     "title": "2 Storey Terrace House",
     "address": "No. 881, Jalan Damai 3/4, Taman Damai, 09400 Padang Serai, Kedah",
     "postcode": "09400",
@@ -46516,7 +47021,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2671",
+    "id": "2699",
     "title": "2 Storey Terrace House",
     "address": "No. 33, Jalan Laguna 5, Polo Laguna Tambun, 31400 Ipoh, Perak",
     "postcode": "31400",
@@ -46533,7 +47038,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2672",
+    "id": "2700",
     "title": "1 Storey Terrace House",
     "address": "Lorong Lagenda 60, Seksyen 3, Bandar Lagenda, 36000 Teluk Intan, Perak",
     "postcode": "36000",
@@ -46550,7 +47055,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2673",
+    "id": "2701",
     "title": "2 Storey Terrace House",
     "address": "No. 28, Hala Klebang Ria 9, Taman Klebang Rima, 31200 Chemor, Perak",
     "postcode": "31200",
@@ -46567,7 +47072,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2674",
+    "id": "2702",
     "title": "Apartment",
     "address": "Unit No. 3C-27-04, Jalan Batu Uban, Mukim 13, 11700 Glugor, Penang",
     "postcode": "11700",
@@ -46584,7 +47089,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2675",
+    "id": "2703",
     "title": "Industrial Land with Factory",
     "address": "Lot 150, Batu 9 1/2, Mukim Jabi, Off Jalan Pokok Sena, 06400 Pokok Sena, Kedah",
     "postcode": "06400",
@@ -46601,7 +47106,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2676",
+    "id": "2704",
     "title": "2 Storey Terrace Cluster House",
     "address": "Persiaran Seksyen 6/14, Bandar Putra Bertam, 13200 Kepala Batas, Penang",
     "postcode": "13200",
@@ -46618,7 +47123,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2677",
+    "id": "2705",
     "title": "2 Storey Terrace House",
     "address": "Lorong Mekar Sari 9, Taman Mekar Sari, 13200 Kepala Batas, Penang",
     "postcode": "13200",
@@ -46635,7 +47140,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2678",
+    "id": "2706",
     "title": "1 Storey Terrace House",
     "address": "No. 64, Lorong 21/SS1, Bandar Tasek Mutiara, 14120, Simpang Ampat, Penang",
     "postcode": "14120",
@@ -46652,7 +47157,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2679",
+    "id": "2707",
     "title": "1 Storey Terrace House",
     "address": "No. 29, Taman Hijau, Kampung Koh, 32000 Sitiawan, Perak",
     "postcode": "32000",
@@ -46669,7 +47174,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2680",
+    "id": "2708",
     "title": "1 Storey Terrace Shop",
     "address": "No. 22, Jalan Panglima, Taman Indera Barat, Titi Gantong, 32600 Bota, Perak",
     "postcode": "32600",
@@ -46686,7 +47191,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2681",
+    "id": "2709",
     "title": "1 Storey Semi Detached House",
     "address": "No. B-42, Taman Armada Fasa 2, Jalan Kuala Kedah, 06600 Alor Setar, Kedah",
     "postcode": "06600",
@@ -46703,7 +47208,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2682",
+    "id": "2710",
     "title": "Semi Detached House",
     "address": "No. 245, Jalan Sri Changlun 2/3, Taman Sri Changlon 2, 06010 Changlun, Kedah",
     "postcode": "06010",
@@ -46720,7 +47225,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2683",
+    "id": "2711",
     "title": "2 Storey Terrace House",
     "address": "No. 1340, Lorong Perwira, Taman Sri Ilham, 05200 Alor Setar, Kedah",
     "postcode": "05200",
@@ -46737,7 +47242,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2684",
+    "id": "2712",
     "title": "Semi Detached House",
     "address": "No. 184, Fasa 2, Taman Juragan, Jalan Kuala Kedah, 06600 Kuala Kedah, Kedah",
     "postcode": "06600",
@@ -46754,7 +47259,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2685",
+    "id": "2713",
     "title": "2 Storey Terrace House",
     "address": "No. 1127, Lorong Permai Utama 33, Taman Permai Utama, 08300 Gurun, Kedah",
     "postcode": "08300",
@@ -46771,7 +47276,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2686",
+    "id": "2714",
     "title": "Retail Lot",
     "address": "Unit No. CII-2-22, KOMTAR, Jalan Penang, 10000 Georgetown, Penang",
     "postcode": "10000",
@@ -46788,7 +47293,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2687",
+    "id": "2715",
     "title": "Flat",
     "address": "Unit No.1062-20-31, Block 1062, Green Garden, Jalan Paya Terubong, 11060, Penang",
     "postcode": "11060",
@@ -46805,7 +47310,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2688",
+    "id": "2716",
     "title": "2 Storey Terrace House",
     "address": "Lorong Cendana 19, Taman Cendana, 14100 Simpang Ampat, Penang",
     "postcode": "14100",
@@ -46822,7 +47327,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2689",
+    "id": "2717",
     "title": "Condominium",
     "address": "Unit No. 33-7-7, Persiaran Sungai Emas, Ferringhi Delima Condominium, 11100 Batu Ferringhi, Penang",
     "postcode": "11100",
@@ -46839,7 +47344,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2690",
+    "id": "2718",
     "title": "Flat",
     "address": "Unit No. 4-16, Block A3, Medan Kikik 3, Taman Inderawasih, 13600, Perai, Penang",
     "postcode": "13600",
@@ -46856,7 +47361,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2691",
+    "id": "2719",
     "title": "1 Storey Terrace House",
     "address": "No. 39, Lorong Bentara 4, Bertam Perdana 3, 13200 Kepala Batas, Penang",
     "postcode": "13200",
@@ -46873,7 +47378,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2692",
+    "id": "2720",
     "title": "Flat",
     "address": "Unit No. 5-02, Block A, Pangsa Ria, Lebuh Kampung Benggali, 12000, Butterworth, Penang",
     "postcode": "12000",
@@ -46890,7 +47395,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2693",
+    "id": "2721",
     "title": "2 Storey Semi Detached House",
     "address": "No. 4-T, Green Lane, TS 5, 11600 Georgetown, Penang",
     "postcode": "11600",
@@ -46907,7 +47412,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2694",
+    "id": "2722",
     "title": "1 Storey Terrace House",
     "address": "No. 28, Lorong Lagenda 60, Seksyen 3, Bandar Lagenda, 36000 Teluk Intan, Perak",
     "postcode": "36000",
@@ -46924,7 +47429,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2695",
+    "id": "2723",
     "title": "2 Storey Terrace House",
     "address": "No. 267, Lorong Matahari 6, Taman Bunga Matahari, 32400 Ayer Tawar, Perak",
     "postcode": "32400",
@@ -46941,7 +47446,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2696",
+    "id": "2724",
     "title": "1 Storey Terrace House",
     "address": "No. 125, Dataran Pengkalan Barat 2, Taman Temara, 31650 Ipoh, Perak",
     "postcode": "31650",
@@ -46958,7 +47463,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2697",
+    "id": "2725",
     "title": "1 Storey Terrace House",
     "address": "No. 205, Persiaran Makmur 2, Taman Makmur, 31100 Sungai Siput (U), Perak",
     "postcode": "31100",
@@ -46975,7 +47480,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2698",
+    "id": "2726",
     "title": "1 Storey Terrace House",
     "address": "Laluan Pengkalan Sentosa 11, Halaman Pengkalan Sentosa, 31650 Ipoh, Perak",
     "postcode": "31650",
@@ -46992,7 +47497,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2699",
+    "id": "2727",
     "title": "1 Storey Terrace House",
     "address": "No. 1001, Laluan Kledang 4/3, Taman Kledang, 31100 Sungai Siput (U), Perak",
     "postcode": "31100",
@@ -47009,7 +47514,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2700",
+    "id": "2728",
     "title": "2 Storey Terrace House",
     "address": "No. 50, Dataran Lahat Baru 4, Bandar Lahat Baru, 31500 Lahat, Perak",
     "postcode": "31500",
@@ -47026,7 +47531,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2701",
+    "id": "2729",
     "title": "1 Storey Terrace House",
     "address": "No. 431, Laluan Kledang 5/2, Taman Kledang, 31100 Sungai Siput (U), Perak",
     "postcode": "31100",
@@ -47043,7 +47548,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2702",
+    "id": "2730",
     "title": "1 Storey Terrace House",
     "address": "No. 54, Jalan Seri Kenangan, Taman Seri Kenangan, 32600 Bota, Perak",
     "postcode": "32600",
@@ -47060,7 +47565,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2703",
+    "id": "2731",
     "title": "1 Storey Terrace House",
     "address": "No. 108, Jalan Residen 8/4, Residen 8, Bandar Baru Setia Awan Perdana, 32000 Sitiawan, Perak",
     "postcode": "32000",
@@ -47077,7 +47582,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2704",
+    "id": "2732",
     "title": "1 Storey Terrace House",
     "address": "No. 49, Lorong Kayangan 6, Taman Kayangan, 36400, Hutan Melintang, Perak",
     "postcode": "36400",
@@ -47094,7 +47599,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2705",
+    "id": "2733",
     "title": "1 Storey Terrace House",
     "address": "No. 22A, Dataran Setia 3, Taman Bemban Setia, 31000 Batu Gajah, Perak",
     "postcode": "31000",
@@ -47111,7 +47616,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2706",
+    "id": "2734",
     "title": "1 Storey Terrace House",
     "address": "No. 57, Laluan Permai 6, Taman Bemban Permai, 31000 Batu Gajah, Perak",
     "postcode": "31000",
@@ -47128,7 +47633,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2707",
+    "id": "2735",
     "title": "1 Storey Terrace House",
     "address": "No. 179, Jalan Residen 8/6, Residen 8, Bandar Baru Setia Awan Perdana, 32000 Sitiawan, Perak",
     "postcode": "32000",
@@ -47145,7 +47650,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2708",
+    "id": "2736",
     "title": "1 Storey Terrace House",
     "address": "No. 399, Jalan Di Awan 17, Taman Di Awan, 31950 Mambang Di Awan, Perak",
     "postcode": "31950",
@@ -47162,7 +47667,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2709",
+    "id": "2737",
     "title": "2 Storey Terrace House",
     "address": "No. 117, Persiaran Bukit Hijau, Taman Kuning Emas, 35000 Tapah, Perak",
     "postcode": "35000",
@@ -47179,7 +47684,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2710",
+    "id": "2738",
     "title": "1 Storey Terrace House",
     "address": "No. 44, Jalan Seri Kenangan, Taman Seri Kenangan, 32600 Bota, Perak",
     "postcode": "32600",
@@ -47196,7 +47701,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2711",
+    "id": "2739",
     "title": "1 Storey Terrace House",
     "address": "No. 2, Lorong Bakti 2, Taman Bakti, Jalan Tapah Road, 35400 Tapah Road, Perak",
     "postcode": "35400",
@@ -47213,7 +47718,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2712",
+    "id": "2740",
     "title": "Flat",
     "address": "Unit No. 1-08, Block E, Apartment Permata, Jalan Perda Utama, Bandar Perda, 14000 Bukit Mertajam, Penang",
     "postcode": "14000",
@@ -47230,7 +47735,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2713",
+    "id": "2741",
     "title": "Service Apartment",
     "address": "Unit No. 79-23A-1, Jalan Dato Keramat, Birch Regency, 10150 Georgetown, Penang",
     "postcode": "10150",
@@ -47247,7 +47752,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2714",
+    "id": "2742",
     "title": "1 Storey Terrace House",
     "address": "No. 151, Persiaran Pegoh Aman 2, Taman Desa Aman, 31500 Lahat, Perak",
     "postcode": "31500",
@@ -47264,7 +47769,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2715",
+    "id": "2743",
     "title": "Apartment",
     "address": "Lintang Kampung Rawa 1, Halaman Damai, 10150 Georgetown, Penang",
     "postcode": "10150",
@@ -47281,7 +47786,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2716",
+    "id": "2744",
     "title": "1 Storey Semi Detached House",
     "address": "Jalan Permata 3/7, Bandar Permata Lunas, 09600 Lunas, Kedah",
     "postcode": "09600",
@@ -47298,7 +47803,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2717",
+    "id": "2745",
     "title": "Flat",
     "address": "Unit No. 3-23-3, Tingkat Paya Terubong 5, Mukim 13, 11060 Paya Terubong, Penang",
     "postcode": "11060",
@@ -47315,7 +47820,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2718",
+    "id": "2746",
     "title": "2 Storey Terrace House",
     "address": "No. 78, Lorong Impian Indah 1, Taman Impian Indah, 14000 Bukit Mertajam, Penang",
     "postcode": "14000",
@@ -47332,7 +47837,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2719",
+    "id": "2747",
     "title": "2 Storey Terrace House",
     "address": "Hala Bercham Timur 1, Taman Pakatan, 31400 Ipoh, Perak",
     "postcode": "31400",
@@ -47349,7 +47854,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2720",
+    "id": "2748",
     "title": "2 Storey Semi Detached House",
     "address": "Taman Melur, Bandar Darulaman, 06000, Jitra, Kedah",
     "postcode": "06000",
@@ -47366,7 +47871,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2721",
+    "id": "2749",
     "title": "2 Storey Terrace House",
     "address": "Persiaran Halia 1, 10470 Tanjung Tokong, Penang",
     "postcode": "10470",
@@ -47383,7 +47888,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2722",
+    "id": "2750",
     "title": "Apartment",
     "address": "Unit No. 1-A-4-8, Taman Kilangin, Jalan Sungai, 10150 Georgetown, Penang",
     "postcode": "10150",
@@ -47400,7 +47905,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2723",
+    "id": "2751",
     "title": "Apartment",
     "address": "Unit No. 1-15, Blok C, Jalan Kampung Gajah, Taman Bagan Jermal, 12200 Butterworth, Penang",
     "postcode": "12200",
@@ -47417,7 +47922,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2724",
+    "id": "2752",
     "title": "Big & Spacious 2 Storey Detached House with Gym Room",
     "address": "Lorong Desa Bayu 3/B, Kampung Tersusun Pundut II, 32040 Seri Manjung, Perak",
     "postcode": "32040",
@@ -47434,7 +47939,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2725",
+    "id": "2753",
     "title": "1 Storey Terrace House",
     "address": "Jalan Residen 4/15, Residen 4, Bandar Baru Setia Awan Perdana, 32000 Sitiawan, Perak",
     "postcode": "32000",
@@ -47451,7 +47956,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2726",
+    "id": "2754",
     "title": "Town House",
     "address": "Block 39, Aras 2, Persiaran Residensi, Bandar Agacia, 31910 Kampar, Perak",
     "postcode": "31910",
@@ -47468,7 +47973,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2727",
+    "id": "2755",
     "title": "2 Storey Bungalow",
     "address": "Jalan Sri Klebang 2, Bandar Baru Sri Klebang, 31200 Chemor, Perak",
     "postcode": "31200",
@@ -47485,7 +47990,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2728",
+    "id": "2756",
     "title": "1 Storey Terrace House",
     "address": "No. 6, Laluan Desa Tasek 2, Desa Tasek Bakti, 31400 Ipoh, Perak",
     "postcode": "31400",
@@ -47502,7 +48007,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2729",
+    "id": "2757",
     "title": "2 Storey Semi Detached House",
     "address": "No. 82, Off Jalan Wang Tepus, Taman Melur, Bandar Darulaman, 06000, Jitra, Kedah",
     "postcode": "06000",
@@ -47519,7 +48024,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2730",
+    "id": "2758",
     "title": "Big & Spacious 2 Storey Detached House with Gym Room",
     "address": "PT 898, Lorong Desa Bayu 3/B, Kampung Tersusun Pundut II, 32040 Seri Manjung, Perak",
     "postcode": "32040",
@@ -47536,7 +48041,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2731",
+    "id": "2759",
     "title": "1 Storey Terrace House",
     "address": "No. 1021, Jalan Residen 4/15, Residen 4, Bandar Baru Setia Awan Perdana, 32000 Sitiawan, Perak",
     "postcode": "32000",
@@ -47553,7 +48058,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2732",
+    "id": "2760",
     "title": "2 Storey Bungalow",
     "address": "No. 61A, Jalan Sri Klebang 2, Bandar Baru Sri Klebang, 31200 Chemor, Perak",
     "postcode": "31200",
@@ -47570,7 +48075,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2733",
+    "id": "2761",
     "title": "Flat",
     "address": "Unit No. 1-2-12, Lorong Teluk Bahang 2, 11050, Penang",
     "postcode": "11050",
@@ -47587,7 +48092,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2734",
+    "id": "2762",
     "title": "Terrace House",
     "address": "Taman Saujana, 06300 Kuala Nerang, Kedah",
     "postcode": "06300",
@@ -47604,7 +48109,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2735",
+    "id": "2763",
     "title": "3 Storey Terrace House",
     "address": "No. 5, Jalan Desiran Tanjung 8, Taman Desiran Tanjung, 10470 Tanjung Tokong, Penang",
     "postcode": "10470",
@@ -47621,7 +48126,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2736",
+    "id": "2764",
     "title": "1 Storey Terrace House",
     "address": "No. 222, Jalan Residen 1/5, Residen 1, Bandar Baru Setia Awan Perdana, 32000 Sitiawan, Perak",
     "postcode": "32000",
@@ -47638,7 +48143,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2737",
+    "id": "2765",
     "title": "2 Storey Terrace House",
     "address": "No. 4, Jalan Pengkalan Bersatu 8, Desa Pengkalan Bersatu, 31500 Lahat, Perak",
     "postcode": "31500",
@@ -47655,7 +48160,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2738",
+    "id": "2766",
     "title": "1 Storey Terrace House",
     "address": "No. 179, Persiaran Harmoni 4, Taman Harmoni Fasa 2, 33000 Kuala Kangsar, Perak",
     "postcode": "33000",
@@ -47672,7 +48177,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2739",
+    "id": "2767",
     "title": "1 Storey Terrace House",
     "address": "No. 385, Jalan SM 2C/14, Bandar Baru Seri Manjung, Fasa 3C, 32040 Seri Manjung, Perak",
     "postcode": "32040",
@@ -47689,7 +48194,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2740",
+    "id": "2768",
     "title": "1 Storey Terrace House",
     "address": "No. 26, Jalan Mengkudu, Taman Bersatu, 31000 Batu Gajah, Perak",
     "postcode": "31000",
@@ -47706,7 +48211,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2741",
+    "id": "2769",
     "title": "1 Storey Terrace House",
     "address": "No. 31, Jalan Suria Indah 5, Taman Gelung Permai, Gelung Pepuyu, 32600 Bota, Perak",
     "postcode": "32600",
@@ -47723,7 +48228,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2742",
+    "id": "2770",
     "title": "2 Storey Terrace House",
     "address": "No. 42, Persiaran Halia 1, 10470 Tanjung Tokong, Penang",
     "postcode": "10470",
@@ -47740,7 +48245,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2743",
+    "id": "2771",
     "title": "1 Storey Terrace House",
     "address": "Persiaran Iskandar Perdana 35, Seksyen 6, Taman Iskandar Perdana, 32610 Seri Iskandar, Perak",
     "postcode": "32610",
@@ -47757,7 +48262,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2744",
+    "id": "2772",
     "title": "2 Storey Terrace House",
     "address": "No. 27, Lahat Permai 2, Taman Lahat Permai, 31500 Lahat, Perak",
     "postcode": "31500",
@@ -47774,7 +48279,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2745",
+    "id": "2773",
     "title": "1 Storey Terrace House",
     "address": "No. 38, Jalan Lekir Baiduri 2, Taman Lekir Baiduri, 32000 Sitiawan, Perak",
     "postcode": "32000",
@@ -47791,7 +48296,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2746",
+    "id": "2774",
     "title": "1 Storey Semi Detached House",
     "address": "No. 82, Lorong Cempaka, Taman Seri Cempaka, 36000 Teluk Intan, Perak",
     "postcode": "36000",
@@ -47808,7 +48313,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2747",
+    "id": "2775",
     "title": "1 Storey Terrace House",
     "address": "No. 8, Jalan Gopeng Perdana 6, Taman Gopeng Perdana, 31600 Gopeng, Perak",
     "postcode": "31600",
@@ -47825,7 +48330,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2748",
+    "id": "2776",
     "title": "2 Storey Terrace House",
     "address": "No. 223, Jalan Desa Aman 2, Taman Desa Aman, 36000 Teluk Intan, Perak",
     "postcode": "36000",
@@ -47842,7 +48347,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2749",
+    "id": "2777",
     "title": "1 Storey Terrace House",
     "address": "No. 1488, Jalan Residen 4/21, Residen 4, Bandar Baru Setia Awan Perdana, 32000 Sitiawan, Perak",
     "postcode": "32000",
@@ -47859,7 +48364,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2750",
+    "id": "2778",
     "title": "1 Storey Terrace House",
     "address": "No. 39, Persiaran Pinji Perdana 18 (Persiaran Pinji Selatan 17), Taman Pinji Perdana (Taman Desa Pelancungan), 31500 Lahat, Perak",
     "postcode": "31500",
@@ -47876,7 +48381,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2751",
+    "id": "2779",
     "title": "1 Storey Semi Detached Cluster House",
     "address": "No. 166, Persiaran Presint 1/3, Presint 1, Bandar Baru Segari, 32200 Lumut, Perak",
     "postcode": "32200",
@@ -47893,7 +48398,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2752",
+    "id": "2780",
     "title": "1 Storey Terrace House",
     "address": "No. 2266, Jalan Residen 8/52, Residen 8, Bandar Baru Setia Awan Perdana, 32000 Sitiawan, Perak",
     "postcode": "32000",
@@ -47910,7 +48415,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2753",
+    "id": "2781",
     "title": "1 Storey Detached House",
     "address": "No. 12-A, Jalan Langgar, Taman Puspa Kencana, 05460 Alor Setar, Kedah",
     "postcode": "05460",
@@ -47927,7 +48432,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2754",
+    "id": "2782",
     "title": "1 Storey Terrace House",
     "address": "No. 232, Jalan Bersatu 11/3, Taman Bersatu, 06650 Alor Setar, Kedah",
     "postcode": "06650",
@@ -47944,7 +48449,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2755",
+    "id": "2783",
     "title": "1 Storey Semi Detached House",
     "address": "No. 5, Taman Kepelu Indah, 06100 Kodiang, Kedah",
     "postcode": "06100",
@@ -47961,7 +48466,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2756",
+    "id": "2784",
     "title": "1 Storey Semi Detached House",
     "address": "No. B119, Lorong Enggang 1, Taman Desa Enggang, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -47978,7 +48483,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2757",
+    "id": "2785",
     "title": "2 Storey Terrace House",
     "address": "Jalan Nilam Sari 6, Taman Nilam Sari, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -47995,7 +48500,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2758",
+    "id": "2786",
     "title": "2 Storey Semi Detached House",
     "address": "Sri Klebang A/11, Bandar Baru Sri Klebang, 31200 Chemor, Perak",
     "postcode": "31200",
@@ -48012,7 +48517,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2759",
+    "id": "2787",
     "title": "Apartment",
     "address": "Cinta Sayang Sky Residences, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -48029,7 +48534,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2760",
+    "id": "2788",
     "title": "Flat",
     "address": "Unit No. 1-6-27, Persiaran Bayan Indah 3, Desa Putra, 11900 Bayan Lepas, Penang",
     "postcode": "11900",
@@ -48046,7 +48551,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2761",
+    "id": "2789",
     "title": "[7 min to Amanjaya Mall] Freehold 1 Storey Terrace House",
     "address": "No. 2419, Lorong 68, Taman Ria, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -48063,7 +48568,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2762",
+    "id": "2790",
     "title": "Apartment",
     "address": "Unit No. 2-17, Lorong Dedap 6, Rumah Pangsa Taman Dedap, 13400 Butterworth, Penang",
     "postcode": "13400",
@@ -48080,7 +48585,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2763",
+    "id": "2791",
     "title": "1 Storey Terrace House",
     "address": "Jalan Residen 3/21, Residen 3, Bandar Baru Setia Awan Perdana, 32000 Sitiawan, Perak",
     "postcode": "32000",
@@ -48097,7 +48602,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2764",
+    "id": "2792",
     "title": "1 Storey Terrace House",
     "address": "No. 51, Persiaran Putera 5, Bandar Baru Putra, 31400 Ipoh, Perak",
     "postcode": "31400",
@@ -48114,7 +48619,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2765",
+    "id": "2793",
     "title": "1 Storey Terrace House",
     "address": "Laluan Pengkalan Timah 5, Desa Pengkalan Timah, 31500 Lahat, Perak",
     "postcode": "31500",
@@ -48131,7 +48636,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2766",
+    "id": "2794",
     "title": "Terrace House",
     "address": "Jalan RB 2, Residensi Bidoria, 35500 Bidor, Perak",
     "postcode": "35500",
@@ -48148,7 +48653,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2767",
+    "id": "2795",
     "title": "Industrial Premises",
     "address": "Lot 10507, Jalan Perusahaan 7, Kawasan Perindustrian Kamunting, 34600 Kamunting, Perak",
     "postcode": "10507",
@@ -48165,7 +48670,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2768",
+    "id": "2796",
     "title": "2 Storey Terrace House",
     "address": "Lorong Residensi A8, Taman Residensi Mesra, 08300 Gurun, Kedah",
     "postcode": "08300",
@@ -48182,7 +48687,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2769",
+    "id": "2797",
     "title": "2 Storey Cluster House",
     "address": "No. 8, Laman Cindai 3A, Taman Cindai Jaya, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -48199,7 +48704,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2770",
+    "id": "2798",
     "title": "2 Storey Semi Detached House",
     "address": "No. 2, Persiaran BLM 2, Bandar Laguna Merbok, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -48216,7 +48721,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2771",
+    "id": "2799",
     "title": "1 Storey Terrace House",
     "address": "No. 899, Jalan Residen 3/21, Residen 3, Bandar Baru Setia Awan Perdana, 32000 Sitiawan, Perak",
     "postcode": "32000",
@@ -48233,7 +48738,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2772",
+    "id": "2800",
     "title": "2 Storey Semi Detached House",
     "address": "No. 33, Sri Klebang A/11, Bandar Baru Sri Klebang, 31200 Chemor, Perak",
     "postcode": "31200",
@@ -48250,7 +48755,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2773",
+    "id": "2801",
     "title": "1 Storey Terrace House",
     "address": "No. 118 (PT 3120), Lorong 8, Perumahan Awam III, 36400 Hutan Melintang, Perak",
     "postcode": "36400",
@@ -48267,7 +48772,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2774",
+    "id": "2802",
     "title": "3 Storey Terrace House",
     "address": "No. 23, Tingkat Titi Teras 7, Taman Titi Height, 11000 Balik Pulau, Penang",
     "postcode": "11000",
@@ -48284,7 +48789,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2775",
+    "id": "2803",
     "title": "2 Storey Terrace House",
     "address": "No. 44, Lorong Perda Timur 9, Bandar Perda, 14000 Bukit Mertajam, Penang",
     "postcode": "14000",
@@ -48301,7 +48806,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2776",
+    "id": "2804",
     "title": "1 Storey Terrace House",
     "address": "No. 24, Lorong Seri Desa 11, Taman Seri Desa, 13300 Tasek Gelugor, Penang",
     "postcode": "13300",
@@ -48318,7 +48823,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2777",
+    "id": "2805",
     "title": "1 Storey Semi Detached House",
     "address": "No. 2317, Jalan Permata 13/7, Bandar Permata Lunas, 09600 Lunas, Kedah",
     "postcode": "09600",
@@ -48335,7 +48840,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2778",
+    "id": "2806",
     "title": "1 Storey Terrace House",
     "address": "No. 72, Lorong Teja 6/2, Bandar Perdana, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -48352,7 +48857,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2779",
+    "id": "2807",
     "title": "Terrace House",
     "address": "No. 633A, Jalan Kemboja 17, Bandar Amanjaya, 08000, Sungai Petani, Kedah",
     "postcode": "08000",
@@ -48369,7 +48874,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2780",
+    "id": "2808",
     "title": "3 Storey Terrace House",
     "address": "Tingkat Titi Teras 7, Taman Titi Height, 11000 Balik Pulau, Penang",
     "postcode": "11000",
@@ -48386,7 +48891,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2781",
+    "id": "2809",
     "title": "Terrace House",
     "address": "Jalan Tasek Indah 2, Taman Tasek Indah, 14120 Simpang Ampat, Penang",
     "postcode": "14120",
@@ -48403,7 +48908,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2782",
+    "id": "2810",
     "title": "1 Storey Terrace House",
     "address": "No. 7, Laluan Pengkalan Timah 5, Desa Pengkalan Timah, 31500 Lahat, Perak",
     "postcode": "31500",
@@ -48420,7 +48925,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2783",
+    "id": "2811",
     "title": "1 Storey Terrace House",
     "address": "No. 1011, Laluan Kledang 4/4, Taman Kledang, 31100 Sungai Siput (U), Perak",
     "postcode": "31100",
@@ -48437,7 +48942,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2784",
+    "id": "2812",
     "title": "1 Storey Terrace House",
     "address": "No. 19, Jalan Chenderong 2, Taman Chenderong Jaya, 31000 Batu Gajah, Perak",
     "postcode": "31000",
@@ -48454,7 +48959,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2785",
+    "id": "2813",
     "title": "Apartment",
     "address": "Unit No. 8C-09-18, Lorong Semarak Api 3, Mukim 13, 11500 Ayer Itam, Penang",
     "postcode": "11500",
@@ -48471,7 +48976,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2786",
+    "id": "2814",
     "title": "1 Storey Terrace House",
     "address": "Lorong Seri Desa 11, Taman Seri Desa, 13300 Tasek Gelugor, Penang",
     "postcode": "13300",
@@ -48488,7 +48993,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2787",
+    "id": "2815",
     "title": "1 Storey Terrace House",
     "address": "No. 12A, Lorong Sepadu Jaya 2/7, Taman Sepadu Jaya, 13300, Tasek Gelugor, Penang",
     "postcode": "13300",
@@ -48505,7 +49010,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2788",
+    "id": "2816",
     "title": "1 Storey Terrace House",
     "address": "No. 21, Lorong 5/SS2, Bandar Tasek Muatiara, 14120 Simpang Ampat, Penang",
     "postcode": "14120",
@@ -48522,7 +49027,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2789",
+    "id": "2817",
     "title": "1 Storey Terrace House",
     "address": "Lorong 8, Perumahan Awam III, 36400 Hutan Melintang, Perak",
     "postcode": "36400",
@@ -48539,7 +49044,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2790",
+    "id": "2818",
     "title": "1 Storey Cluster House",
     "address": "No. 20, Lorong Lagenda 5, Bandar Lagenda Teluk Intan, 36000 Teluk Intan, Perak",
     "postcode": "36000",
@@ -48556,7 +49061,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2791",
+    "id": "2819",
     "title": "1 Storey Terrace House",
     "address": "No. 7, Jalan Mahkota Kampar 5, Taman Mahkota Kampar, 31900 Kampar, Perak",
     "postcode": "31900",
@@ -48573,7 +49078,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2792",
+    "id": "2820",
     "title": "2 Storey Terrace House",
     "address": "No. 246, Lorong Residensi A8, Taman Residensi Mesra, 08300 Gurun, Kedah",
     "postcode": "08300",
@@ -48590,7 +49095,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2793",
+    "id": "2821",
     "title": "1 Storey Semi Detached House",
     "address": "No. 220, Persiaran Desa Aman S2/6, Sek 2 Desa Aman, 09410 Padang Serai, Kedah",
     "postcode": "09410",
@@ -48607,7 +49112,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2794",
+    "id": "2822",
     "title": "1 Storey Terrace House",
     "address": "No. 419, Lorong 12, Taman Desa Cinta Sayang, 09410 Padang Serai, Kedah",
     "postcode": "09410",
@@ -48624,7 +49129,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2795",
+    "id": "2823",
     "title": "Apartment",
     "address": "Unit No. 8C-09-18, Block 8C, Asia Heights, Lorong Semarak Api 3, Mukim 13, 11500 Ayer Itam, Penang",
     "postcode": "11500",
@@ -48641,7 +49146,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2796",
+    "id": "2824",
     "title": "1 Storey Terrace House",
     "address": "No. 21, Lorong 5/SS2, Bandar Tasek Mutiara, 14120 Simpang Ampat, Penang",
     "postcode": "14120",
@@ -48658,7 +49163,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2797",
+    "id": "2825",
     "title": "Terrace House",
     "address": "No. 68, Jalan RB 2, Residensi Bidoria, 35500 Bidor, Perak",
     "postcode": "35500",
@@ -48675,7 +49180,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2798",
+    "id": "2826",
     "title": "1 Storey Terrace House",
     "address": "No. 6569, Jalan Baru 9, Taman Aman Baru, 31950 Mambang Diawan, Perak",
     "postcode": "31950",
@@ -48692,7 +49197,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2799",
+    "id": "2827",
     "title": "2 Storey Terrace House",
     "address": "No. 218, Jalan Sejati Suria 9, Taman Sejati Suria, 32000 Sitiawan, Perak",
     "postcode": "32000",
@@ -48709,7 +49214,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2800",
+    "id": "2828",
     "title": "1 Storey Terrace House",
     "address": "No. 8, Jalan Kinding Perdana 4, Taman Kinding Perdana, 31250 Tanjong Rambutan, Perak",
     "postcode": "31250",
@@ -48726,7 +49231,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2801",
+    "id": "2829",
     "title": "1 Storey Terrace House",
     "address": "No. 2229, Lorong Gelama 8, Taman Samudera, 32040 Seri Manjung, Perak",
     "postcode": "32040",
@@ -48743,7 +49248,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2802",
+    "id": "2830",
     "title": "1 Storey Terrace House",
     "address": "No. 519, Laluan Kledang 5/4, Taman Kledang, 31100 Sungai Siput, Perak",
     "postcode": "31100",
@@ -48760,7 +49265,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2803",
+    "id": "2831",
     "title": "1 Storey Terrace House",
     "address": "No. 243-B, Jalan Desa Aman 3, Taman Desa Aman, Sungai Lalang, 08100 Bedong, Kedah",
     "postcode": "08100",
@@ -48777,7 +49282,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2804",
+    "id": "2832",
     "title": "2 Storey Terrace House",
     "address": "No. 112, Jalan Nilam Sari 6, Taman Nilam Sari, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -48794,7 +49299,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2805",
+    "id": "2833",
     "title": "[7 min to Amanjaya Mall] Freehold 1 Storey Terrace House",
     "address": "Lorong 68, Taman Ria, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -48811,7 +49316,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2806",
+    "id": "2834",
     "title": "Service Apartment",
     "address": "Unit No. F-1-107 (6134), Block F, Laketown Service Apartment, Bukit Merah Laketown, 34400 Simpang Ampat Semanggol, Perak",
     "postcode": "34400",
@@ -48828,7 +49333,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2807",
+    "id": "2835",
     "title": "Service Apartment",
     "address": "Unit No. D-2-206 (5584), Palm View Service Apartment, Block D, Bukit Merah Laketown, 34400 Simpang Ampat, Semanggol, Perak",
     "postcode": "34400",
@@ -48845,7 +49350,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2808",
+    "id": "2836",
     "title": "1 Storey Terrace House",
     "address": "Jalan Residen 3/4, Residen 3, Bandar Baru Setia Awan Perdana, 32000 Sitiawan, Perak",
     "postcode": "32000",
@@ -48862,7 +49367,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2809",
+    "id": "2837",
     "title": "1 Storey Semi Detached House",
     "address": "No. 12, Persiaran Tebing Tinggi 1, Kampung Temiang, 31650 Ipoh, Perak",
     "postcode": "31650",
@@ -48879,7 +49384,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2810",
+    "id": "2838",
     "title": "1 Storey Linked House",
     "address": "No. 6, Jalan Seri Wangsa 8, Taman Seri Wangsa, 31000 Batu Gajah, Perak",
     "postcode": "31000",
@@ -48896,7 +49401,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2811",
+    "id": "2839",
     "title": "Terrace House",
     "address": "Lorong Lagenda 62, Seksyen 3, Bandar Lagenda Teluk Intan, 36000 Teluk Intan, Perak",
     "postcode": "36000",
@@ -48913,7 +49418,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2812",
+    "id": "2840",
     "title": "1 Storey Terrace House",
     "address": "No. 11, Laluan Wawasan 6, Taman Tronoh Wawasan , 31750 Tronoh, Perak",
     "postcode": "31750",
@@ -48930,7 +49435,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2813",
+    "id": "2841",
     "title": "2 Storey Terrace House",
     "address": "Laluan Chepor Permai 7, Taman Chepor Permai, 31200 Chemor, Perak",
     "postcode": "31200",
@@ -48947,7 +49452,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2814",
+    "id": "2842",
     "title": "1 Storey Terrace House",
     "address": "Lorong Angsana 44, Taman Keladi, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -48964,7 +49469,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2815",
+    "id": "2843",
     "title": "1 Storey Terrace House",
     "address": "Lorong Ria Mesra 64, Taman Ria Mesra II, 08300 Gurun, Kedah",
     "postcode": "08300",
@@ -48981,7 +49486,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2816",
+    "id": "2844",
     "title": "Apartment",
     "address": "Tingkat Paya Terubong 5, Mukim 13, 11060, Penang",
     "postcode": "11060",
@@ -48998,7 +49503,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2817",
+    "id": "2845",
     "title": "2 Storey Terrace House",
     "address": "Jalan Putra D/7A, Taman Klebang Putra, 31200 Chemor, Perak",
     "postcode": "31200",
@@ -49015,7 +49520,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2818",
+    "id": "2846",
     "title": "2 Storey Terrace House",
     "address": "Persiaran Cempaka Sari 28, Taman Cempaka, 31400 Ipoh, Perak",
     "postcode": "31400",
@@ -49032,7 +49537,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2819",
+    "id": "2847",
     "title": "Condominium",
     "address": "Jalan Meru Idaman 1, Taman Meru Idaman, 30020 Ipoh, Perak",
     "postcode": "30020",
@@ -49049,7 +49554,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2820",
+    "id": "2848",
     "title": "Condominium",
     "address": "Unit No. 3-11-10, Kondominium Timur Perdana, Jalan Kolej, Taman Bandar Baru, 31900 Kampar, Perak",
     "postcode": "31900",
@@ -49066,7 +49571,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2821",
+    "id": "2849",
     "title": "1 Storey Terrace House",
     "address": "No. 45, Taman Rasa Sayang, 32000 Sitiawan, Perak",
     "postcode": "32000",
@@ -49083,7 +49588,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2822",
+    "id": "2850",
     "title": "2 Storey Cluster House",
     "address": "Jalan Lapangan Bayu 3, Taman Lapangan Bayu, 31350 Ipoh, Perak",
     "postcode": "31350",
@@ -49100,7 +49605,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2823",
+    "id": "2851",
     "title": "2 Storey Terrace House",
     "address": "No. 380, Persiaran Makmur 19, Taman Makmur, 31100 Sungai Siput Utara, Perak",
     "postcode": "31100",
@@ -49117,7 +49622,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2824",
+    "id": "2852",
     "title": "1 Storey Terrace House",
     "address": "No. 15, Jalan Taman Saujana Indah 3, Taman Saujana Indah, 35400 Tapah Road, Perak",
     "postcode": "35400",
@@ -49134,7 +49639,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2825",
+    "id": "2853",
     "title": "Vacant Detached Industrial Land",
     "address": "Lot 401389, Jalan Degong, 31900 Kampar, Perak",
     "postcode": "31900",
@@ -49151,7 +49656,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2826",
+    "id": "2854",
     "title": "1 Storey Terrace House",
     "address": "No. 817, Jalan Residen 3/20, Residen 3, Bandar Baru Setia Awan Perdana, 32000 Sitiawan, Perak",
     "postcode": "32000",
@@ -49168,7 +49673,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2827",
+    "id": "2855",
     "title": "Terrace House",
     "address": "Lorong Lagenda 3, Bandar Lagenda Teluk Intan, 36000 Teluk Intan, Perak",
     "postcode": "36000",
@@ -49185,7 +49690,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2828",
+    "id": "2856",
     "title": "2.5 Storey Semi Detached House",
     "address": "No. 1, Laluan Kledang 3, Bukit Kledang Indah, 31450 Menglembu, Perak",
     "postcode": "31450",
@@ -49202,7 +49707,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2829",
+    "id": "2857",
     "title": "2 Storey Terrace House",
     "address": "No. 45, Lorong Saujana 1, Taman Saujana Bakti, 36000 Teluk Intan, Perak",
     "postcode": "36000",
@@ -49219,7 +49724,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2830",
+    "id": "2858",
     "title": "Industrial Land",
     "address": "Lot 2286, Lorong Jalan Raja Sulong, 34000, Taiping, Perak",
     "postcode": "34000",
@@ -49236,7 +49741,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2831",
+    "id": "2859",
     "title": "2 Storey Terrace House",
     "address": "No. 201, Taman Seri Ampang, Jalan Kilang Tebu, 05050 Alor Setar, Kedah",
     "postcode": "05050",
@@ -49253,7 +49758,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2832",
+    "id": "2860",
     "title": "1 Storey Terrace House",
     "address": "No. 1570, Lorong Angsana 44, Taman Keladi, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -49270,7 +49775,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2833",
+    "id": "2861",
     "title": "1 Storey Terrace House",
     "address": "No. 1617, Lorong Ria Mesra 64, Taman Ria Mesra II, 08300 Gurun, Kedah",
     "postcode": "08300",
@@ -49287,7 +49792,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2834",
+    "id": "2862",
     "title": "2 Storey Terrace House",
     "address": "No. 815, Jalan PR1MA 27, PR1MA Residensi Puteri Jaya, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -49304,7 +49809,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2835",
+    "id": "2863",
     "title": "1 Storey Detached House",
     "address": "No. 73, Jalan Yarra 3/7, 08000 Bandar Puteri Jaya, Kedah",
     "postcode": "08000",
@@ -49321,7 +49826,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2836",
+    "id": "2864",
     "title": "1 Storey Terrace House",
     "address": "No. 60, Jalan Natura 1/4, Bandar Seri Astana, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -49338,7 +49843,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2837",
+    "id": "2865",
     "title": "1 Storey Semi Detached House",
     "address": "No. 728, Jalan BPJ 3/10, Section 3, Bandar Puteri Jaya, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -49355,7 +49860,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2838",
+    "id": "2866",
     "title": "1 Storey Semi Detached House",
     "address": "No. 73, Taman Jalai Jaya, 06200 Kepala Batas, Kedah",
     "postcode": "06200",
@@ -49372,7 +49877,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2839",
+    "id": "2867",
     "title": "1 Storey Terrace House",
     "address": "No. 64, Lorong Desa Seni 2/1, Taman Desa Seni, 09600 Lunas, Kedah",
     "postcode": "09600",
@@ -49389,7 +49894,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2840",
+    "id": "2868",
     "title": "1 Storey Terrace House",
     "address": "No. 8, Laluan Pinggiran Saujana 5, Taman Pinggiran Saujana, 31000 Batu Gajah, Perak",
     "postcode": "31000",
@@ -49406,7 +49911,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2841",
+    "id": "2869",
     "title": "2 Storey Terrace House",
     "address": "No. 38, Laluan Chepor Permai 7, Taman Chepor Permai, 31200 Chemor, Perak",
     "postcode": "31200",
@@ -49423,7 +49928,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2842",
+    "id": "2870",
     "title": "1 Storey Semi Detached House",
     "address": "No. 101, Taman Setia, 06700 Pendang, Kedah",
     "postcode": "06700",
@@ -49440,7 +49945,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2843",
+    "id": "2871",
     "title": "2 Storey Terrace House",
     "address": "Jalan Bintang Maya 2/3, Bintang Maya, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -49457,7 +49962,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2844",
+    "id": "2872",
     "title": "2 Storey Terrace House",
     "address": "No. 52, Jalan Presint 1/13, Darulaman Perdana, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -49474,7 +49979,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2845",
+    "id": "2873",
     "title": "1 Storey Terrace House",
     "address": "Jalan Anggerik 8/10, Bandar Amanjaya, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -49491,7 +49996,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2846",
+    "id": "2874",
     "title": "1 Storey Terrace House",
     "address": "No. 644, Jalan Bandar Mutiara 1/12, Bandar Mutiara, 08000, Sungai Petani, Kedah",
     "postcode": "08000",
@@ -49508,7 +50013,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2847",
+    "id": "2875",
     "title": "Cluster House",
     "address": "Jalan Laman Cindai 1A, Taman Cindai Jaya, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -49525,7 +50030,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2848",
+    "id": "2876",
     "title": "2 Storey Cluster House",
     "address": "No. 19, Jalan Lapangan Bayu 3, Taman Lapangan Bayu, 31350 Ipoh, Perak",
     "postcode": "31350",
@@ -49542,7 +50047,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2849",
+    "id": "2877",
     "title": "Semi Detached House",
     "address": "No. 42, Jalan Harmoni 5, Taman Desa Harmoni, 36000 Bota, Perak",
     "postcode": "36000",
@@ -49559,7 +50064,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2850",
+    "id": "2878",
     "title": "1.5 Storey Terrace House",
     "address": "No. 50, Jalan Bandar U 40, Bandar Universiti, 32610 Seri Iskandar, Perak",
     "postcode": "32610",
@@ -49576,7 +50081,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2851",
+    "id": "2879",
     "title": "1 Storey Terrace House",
     "address": "No. 15, Jalan Bandar U46, Bandar Universiti, 32610 Seri Iskandar, Perak",
     "postcode": "32610",
@@ -49593,7 +50098,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2852",
+    "id": "2880",
     "title": "1 Storey Terrace House",
     "address": "No. 1119, Laluan Kledang 4/5, Taman Kledang, 31100 Sungai Siput (U), Perak",
     "postcode": "31100",
@@ -49610,7 +50115,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2853",
+    "id": "2881",
     "title": "3 Storey Semi Detached House",
     "address": "No. 12, Jalan Tropika, Bandar Batu Feringghi, 11100 Batu Ferringgi, Penang",
     "postcode": "11100",
@@ -49627,7 +50132,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2854",
+    "id": "2882",
     "title": "Flat",
     "address": "Unit No. 17-2-6, Tingkat Paya Terubong 5, Mukim 13, 11060, Penang",
     "postcode": "11060",
@@ -49644,7 +50149,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2855",
+    "id": "2883",
     "title": "Apartment",
     "address": "Unit No. 2D-14-10, Solok Tengku, Mutiara Idaman, 11600 Jelutong, Penang",
     "postcode": "11600",
@@ -49661,7 +50166,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2856",
+    "id": "2884",
     "title": "2 Storey Terrace House",
     "address": "No. 4, Jalan Putra D/7A, Taman Klebang Putra, 31200 Chemor, Perak",
     "postcode": "31200",
@@ -49678,7 +50183,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2857",
+    "id": "2885",
     "title": "2 Storey Terrace House",
     "address": "No. 150, Persiaran Cempaka Sari 28, Taman Cempaka, 31400 Ipoh, Perak",
     "postcode": "31400",
@@ -49695,7 +50200,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2858",
+    "id": "2886",
     "title": "1 Storey Terrace House",
     "address": "No. 177, Jalan Residen 3/4, Residen 3, Bandar Baru Setia Awan Perdana, 32000 Sitiawan, Perak",
     "postcode": "32000",
@@ -49712,7 +50217,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2859",
+    "id": "2887",
     "title": "Condominium",
     "address": "Unit No. B-4-3, Jalan Meru Idaman 1, Taman Meru Idaman, 30020 Ipoh, Perak",
     "postcode": "30020",
@@ -49729,7 +50234,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2860",
+    "id": "2888",
     "title": "1 Storey Terrace House",
     "address": "No. 163, Lorong 1, Taman Desa Bakti, 36000 Teluk Intan, Perak",
     "postcode": "36000",
@@ -49746,7 +50251,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2861",
+    "id": "2889",
     "title": "1 Storey Terrace House",
     "address": "No. 56, Lorong Lagenda 62, Seksyen 3, Bandar Lagenda Teluk Intan, 36000 Teluk Intan, Perak",
     "postcode": "36000",
@@ -49763,7 +50268,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2862",
+    "id": "2890",
     "title": "1 Storey Cluster Semi Detached House",
     "address": "No. 21, Lorong Lagenda 3, Bandar Lagenda Teluk Intan, 36000 Teluk Intan, Perak",
     "postcode": "36000",
@@ -49780,7 +50285,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2863",
+    "id": "2891",
     "title": "Industrial Land",
     "address": "Lot 2286, Lorong 6, Lorong Jalan Raja Sulong, 34000 Taiping, Perak",
     "postcode": "34000",
@@ -49797,7 +50302,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2864",
+    "id": "2892",
     "title": "1 Storey Terrace House",
     "address": "No. 88, Jalan Gelung Permai 3, Taman Gelung Permai, 32600 Bota, Perak",
     "postcode": "32600",
@@ -49814,7 +50319,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2865",
+    "id": "2893",
     "title": "1 Storey Terrace House",
     "address": "No.10, Jalan Permata 2, Taman Desa Permata, 33300 Gerik, Perak",
     "postcode": "33300",
@@ -49831,7 +50336,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2866",
+    "id": "2894",
     "title": "1 Storey Terrace House",
     "address": "No. 1028, Laluan Kledang 4/4, Taman Kledang, 31100 Sungai Siput (U), Perak",
     "postcode": "31100",
@@ -49848,7 +50353,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2867",
+    "id": "2895",
     "title": "1 Storey Terrace House",
     "address": "No. 528, Laluan Kledang 5/4, Taman Kledang, 31100 Sungai Siput, Perak",
     "postcode": "31100",
@@ -49865,7 +50370,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2868",
+    "id": "2896",
     "title": "1 Storey Terrace House",
     "address": "No. 1, Jalan Klebang Harmoni 3, Taman Klebang Harmoni, 31200 Chemor, Perak",
     "postcode": "31200",
@@ -49882,7 +50387,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2869",
+    "id": "2897",
     "title": "1 Storey Terrace House",
     "address": "No. 1110, Laluan Kledang 4/5, Taman Kledang, 31100 Sungai Siput (U), Perak",
     "postcode": "31100",
@@ -49899,7 +50404,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2870",
+    "id": "2898",
     "title": "1 Storey Terrace House",
     "address": "No. 629, Laluan Kledang 5/8, Taman Kledang, 31100 Sungai Siput (U), Perak",
     "postcode": "31100",
@@ -49916,7 +50421,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2871",
+    "id": "2899",
     "title": "2 Storey Terrace House",
     "address": "No. 15, Persiaran Perdana 4, Taman Pinji Perdana, 31500 Lahat, Perak",
     "postcode": "31500",
@@ -49933,7 +50438,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2872",
+    "id": "2900",
     "title": "2 Storey Terrace House",
     "address": "No. 77, Jalan 4/1A, Seksyen 1A, Bandar Baru Bidor, 35500 Bidor, Perak",
     "postcode": "35500",
@@ -49950,7 +50455,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2873",
+    "id": "2901",
     "title": "2 Storey Terrace House",
     "address": "No. 38, Persiaran Cempaka Sari 7, Taman Cempaka, 31400 Ipoh, Perak",
     "postcode": "31400",
@@ -49967,7 +50472,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2874",
+    "id": "2902",
     "title": "2 Storey Terrace House",
     "address": "No. 122, Laluan BTI 1/27, Bandar Tasik Idaman, 31000 Batu Gajah, Perak",
     "postcode": "31000",
@@ -49984,7 +50489,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2875",
+    "id": "2903",
     "title": "1 Storey Terrace House",
     "address": "No. 6, Jalan Kinding Perdana 1, Taman Kinding Perdana, 31200 Chemor, Perak",
     "postcode": "31200",
@@ -50001,7 +50506,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2876",
+    "id": "2904",
     "title": "1 Storey Terrace House",
     "address": "No. 503, Laluan Kledang 5/4, Taman Kledang, 31100 Sungai Siput, Perak",
     "postcode": "31100",
@@ -50018,7 +50523,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2877",
+    "id": "2905",
     "title": "2 Storey Terrace House",
     "address": "No. 95, Jalan Bintang Maya 2/3, Bintang Maya, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -50035,7 +50540,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2878",
+    "id": "2906",
     "title": "1 Storey Terrace House",
     "address": "No. 215, Jalan Anggerik 8/10, Bandar Amanjaya, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -50052,7 +50557,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2879",
+    "id": "2907",
     "title": "1 Storey Semi Detached House",
     "address": "No. 728, Jalan Bandar Puteri Jaya 3/10, Bandar Puteri Jaya, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -50069,7 +50574,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2880",
+    "id": "2908",
     "title": "1 Storey Terrace House",
     "address": "No. 644, Jalan Bandar Mutiara 1/12, Bandar Mutiara, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -50086,7 +50591,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2881",
+    "id": "2909",
     "title": "1 Storey Terrace House",
     "address": "No. 195, Taman Bandar Baru, Pokok Sena, 06400 Pokok Sena, Kedah",
     "postcode": "06400",
@@ -50103,7 +50608,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2882",
+    "id": "2910",
     "title": "1 Storey Semi Detached House",
     "address": "No. 287, Jalan Ria Vistana 7, Taman Ria Vistana, 09400 Padang Serai, Kedah",
     "postcode": "09400",
@@ -50120,7 +50625,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2883",
+    "id": "2911",
     "title": "Semi Detached House",
     "address": "No. 156, Jalan SP Heights 5, SP Heights, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -50137,7 +50642,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2884",
+    "id": "2912",
     "title": "1 Storey Semi Detached House",
     "address": "No. 1278A, Lorong Astana 43/5, Bandar Seri Astana, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -50154,7 +50659,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2885",
+    "id": "2913",
     "title": "1 Storey Terrace House",
     "address": "No. 212, Jalan Kemboja 21, Bandar Aman Jaya (Zon Kemboja), 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -50171,7 +50676,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2886",
+    "id": "2914",
     "title": "1 Storey Semi Detached House",
     "address": "No. 437, Jalan SP Heights 12, SP Heights, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -50188,7 +50693,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2887",
+    "id": "2915",
     "title": "2 Storey Semi Detached House",
     "address": "No. 8, Jalan Perdana Heights 3/4, Perdana Heights, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -50205,7 +50710,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2888",
+    "id": "2916",
     "title": "2 Storey Terrace House",
     "address": "No. 486, Taman Keranji, 09000 Kulim, Kedah",
     "postcode": "09000",
@@ -50222,7 +50727,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2889",
+    "id": "2917",
     "title": "1 Storey Terrace House",
     "address": "No. 409, Lorong Aman Perwira 1/17, Taman Aman Perwira, 09300 Kuala Ketil, Kedah",
     "postcode": "09300",
@@ -50239,7 +50744,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2890",
+    "id": "2918",
     "title": "1 Storey Terrace House",
     "address": "No. 238, Lorong Ceria 1, Bandar Utama, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -50256,7 +50761,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2891",
+    "id": "2919",
     "title": "1.5 Storey Semi Detached House",
     "address": "No. 369, Lebuh Kempas, Taman Kempas, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -50273,7 +50778,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2892",
+    "id": "2920",
     "title": "2 Storey Terrace House",
     "address": "No. 77, Jalan 4/1A BBB, Seksyen 1A, Bandar Baru Bidor, 35500 Bidor, Perak",
     "postcode": "35500",
@@ -50290,7 +50795,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2893",
+    "id": "2921",
     "title": "1 Storey Terrace House",
     "address": "Jalan Aman 3, Taman Larah Aman, 34600 Kamunting, Perak",
     "postcode": "34600",
@@ -50307,7 +50812,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2894",
+    "id": "2922",
     "title": "Flat",
     "address": "Unit No. 1-4-1, Lebuh Padang Tembak, Taman Air Itam, 11400 Georgetown, Penang",
     "postcode": "11400",
@@ -50324,7 +50829,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2895",
+    "id": "2923",
     "title": "Flat",
     "address": "Unit No. 46-11-17, Jalan Van Praagh, Desa Green, 11600 Jelutong, Penang",
     "postcode": "11600",
@@ -50341,7 +50846,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2896",
+    "id": "2924",
     "title": "Condominium",
     "address": "Unit No. 22A-7-4, Greenlane Park Condominium, Solok Tembaga, 11600, Penang",
     "postcode": "11600",
@@ -50358,7 +50863,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2897",
+    "id": "2925",
     "title": "2 Storey Terrace House",
     "address": "Jalan Jelapang Ria 1, Taman Jelapang Ria, 30020 Ipoh, Perak",
     "postcode": "30020",
@@ -50375,7 +50880,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2898",
+    "id": "2926",
     "title": "1 Storey Terrace House",
     "address": "Jalan RB 9, Residensi Bidoria, 35500 Bidor, Perak",
     "postcode": "35500",
@@ -50392,7 +50897,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2899",
+    "id": "2927",
     "title": "1 Storey Terrace House",
     "address": "Jalan Bandar U56, Bandar Universiti, 32610 Seri Iskandar, Perak",
     "postcode": "32610",
@@ -50409,7 +50914,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2900",
+    "id": "2928",
     "title": "1.5 Storey Terrace House",
     "address": "No. 35, Jalan Menglembu Impiana 15, Taman Menglembu Impiana Adril, 31450 Menglembu, Perak",
     "postcode": "31450",
@@ -50426,7 +50931,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2901",
+    "id": "2929",
     "title": "Shop Office",
     "address": "Taman Samudera, 32040 Seri Manjung, Perak",
     "postcode": "32040",
@@ -50443,7 +50948,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2902",
+    "id": "2930",
     "title": "1 Storey Detached House",
     "address": "No. 8, Jalan Wan Mohammad Salleh, 30450 Ipoh, Perak",
     "postcode": "30450",
@@ -50460,7 +50965,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2903",
+    "id": "2931",
     "title": "2 Storey Terrace House",
     "address": "No. 32, Laluan Pengkalan Timur 4, Desa Pakatan, 31650 Ipoh, Perak",
     "postcode": "31650",
@@ -50477,7 +50982,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2904",
+    "id": "2932",
     "title": "1 Storey Terrace House",
     "address": "Jalan Sungai Pari, Taman Pertama, 30100 Ipoh, Perak",
     "postcode": "30100",
@@ -50494,7 +50999,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2905",
+    "id": "2933",
     "title": "1 Storey Terrace House",
     "address": "No. 45, Persiaran Tawas Baru 14, Taman Tasek Mewah, 30010 Ipoh, Perak",
     "postcode": "30010",
@@ -50511,7 +51016,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2906",
+    "id": "2934",
     "title": "2 Storey Terrace House",
     "address": "No. 91, Lebuh Rapat Baru 16, Taman Song Choon, 31350 Ipoh, Perak",
     "postcode": "31350",
@@ -50528,7 +51033,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2907",
+    "id": "2935",
     "title": "1 Storey Terrace House",
     "address": "No. 51, Lorong Tiga (Lorong Samudera Baru 3), Taman Samudera Baru, 32040 Seri Manjung, Perak",
     "postcode": "32040",
@@ -50545,7 +51050,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2908",
+    "id": "2936",
     "title": "Condominium",
     "address": "Unit No. 22A-7-4, Greenlane Park Condominium, Solok Tembaga, 11600 Georgetown, Penang",
     "postcode": "11600",
@@ -50562,7 +51067,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2909",
+    "id": "2937",
     "title": "1 Storey Terrace House",
     "address": "No. 29, Jalan Bandar U56, Bandar Universiti, 32610 Seri Iskandar, Perak",
     "postcode": "32610",
@@ -50579,7 +51084,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2910",
+    "id": "2938",
     "title": "Flat",
     "address": "Unit No. 2B-2-23, Second Floor, Block 2B, Taman Desa Genting, Jalan Pulau Betong, 11000 Balik Pulau, Penang",
     "postcode": "11000",
@@ -50596,7 +51101,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2911",
+    "id": "2939",
     "title": "2 Storey Shop Office",
     "address": "No. 2261, Taman Samudera, 32040 Seri Manjung, Perak",
     "postcode": "32040",
@@ -50613,7 +51118,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2912",
+    "id": "2940",
     "title": "1 Storey Terrace House",
     "address": "No. 175, Laluan Kledang 1/2, Taman Kledang, 31100 Sungai Siput (U), Perak",
     "postcode": "31100",
@@ -50630,7 +51135,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2913",
+    "id": "2941",
     "title": "1 Storey Terrace House",
     "address": "No. 7, Lorong Bakti 8, Taman Desa Bakti, 36000 Teluk Intan, Perak",
     "postcode": "36000",
@@ -50647,7 +51152,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2914",
+    "id": "2942",
     "title": "1 Storey Terrace House",
     "address": "No. 13, Lorong Bakti 5, Jalan Tapah Road, 35400 Tapah Road, Perak",
     "postcode": "35400",
@@ -50664,7 +51169,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2915",
+    "id": "2943",
     "title": "Flat",
     "address": "Unit No. 88-4-46, Puncak Erskine, Jalan Fettes, 10470 Tanjong Tokong, Penang",
     "postcode": "10470",
@@ -50681,7 +51186,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2916",
+    "id": "2944",
     "title": "Apartment",
     "address": "Unit No. 18E-4-4, Blok K, Jalan Permatang Damar Laut, Desa Wangsa, 11960 Bayan Lepas, Penang",
     "postcode": "11960",
@@ -50698,7 +51203,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2917",
+    "id": "2945",
     "title": "Apartment",
     "address": "Unit No. 308-11-05, Jalan Bukit Gambir, Mukim 13, 11700 Glugor, Penang",
     "postcode": "11700",
@@ -50715,7 +51220,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2918",
+    "id": "2946",
     "title": "1 Storey Terrace House",
     "address": "No. 368, Jalan RB 9, Residensi Bidoria, 35500 Bidor, Perak",
     "postcode": "35500",
@@ -50732,7 +51237,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2919",
+    "id": "2947",
     "title": "1 Storey Terrace House",
     "address": "Persiaran Tawas Baru 14, Taman Tasek Mewah, 30010 Ipoh, Perak",
     "postcode": "30010",
@@ -50749,7 +51254,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2920",
+    "id": "2948",
     "title": "1 Storey Terrace House",
     "address": "No. 677, Jalan Residen 1/11, Residen 1, Bandar Baru Setia Awan Perdana, 32000 Sitiawan, Perak",
     "postcode": "32000",
@@ -50766,7 +51271,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2921",
+    "id": "2949",
     "title": "1 Storey Terrace House",
     "address": "No. 146, Lorong Yayasan 23, Taman Yayasan, 34600 Kamunting, Taiping, Perak",
     "postcode": "34600",
@@ -50783,7 +51288,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2922",
+    "id": "2950",
     "title": "2 Storey Terrace House",
     "address": "No. 49S, Jalan Jelapang Ria 1, Taman Jelapang Ria, 30020 Ipoh, Perak",
     "postcode": "30020",
@@ -50800,7 +51305,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2923",
+    "id": "2951",
     "title": "1 Storey Terrace House",
     "address": "No. 17, Lorong Lagenda 20, Seksyen 2, Bandar Lagenda Teluk Intan, 36000 Teluk Intan, Perak",
     "postcode": "36000",
@@ -50817,7 +51322,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2924",
+    "id": "2952",
     "title": "1 Storey Terrace House",
     "address": "No. 139, Jalan Sungai Pari, Taman Pertama, 30100 Ipoh, Perak",
     "postcode": "30100",
@@ -50834,7 +51339,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2925",
+    "id": "2953",
     "title": "2 Storey Shop House",
     "address": "No. 5, Jalan Niaga 1, Kampung Sungai Tapah, 30020 Ipoh, Perak",
     "postcode": "30020",
@@ -50851,7 +51356,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2926",
+    "id": "2954",
     "title": "1 Storey Terrace House",
     "address": "No. 5, Hala Bali 6, Medan Bali Emas, 31750 Tronoh, Perak",
     "postcode": "31750",
@@ -50868,7 +51373,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2927",
+    "id": "2955",
     "title": "1 Storey Terrace House",
     "address": "No. 387, Jalan SM 3C/14, Fasa 3C, 32040, Seri Manjung, Perak",
     "postcode": "32040",
@@ -50885,7 +51390,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2928",
+    "id": "2956",
     "title": "1 Storey Terrace House",
     "address": "No. 1110, Jalan Residen 4/6, Residen 4, Bandar Baru Setia Awan Perdana, 32000 Sitiawan, Perak",
     "postcode": "32000",
@@ -50902,7 +51407,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2929",
+    "id": "2957",
     "title": "Flat",
     "address": "Unit No. D-4-8, Persiaran Lapangan Perdana 3, Panorama Lapangan Perdana, 31650 Ipoh, Perak",
     "postcode": "31650",
@@ -50919,7 +51424,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2930",
+    "id": "2958",
     "title": "1 Storey Terrace House",
     "address": "No. 220, Jalan Sutra Jaya 3/1, Taman Sutera Jaya, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -50936,7 +51441,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2931",
+    "id": "2959",
     "title": "2.5 Storey Cluster House",
     "address": "Lorong Sejati 3/4, Taman Sejati III, 32000 Sitiawan, Perak",
     "postcode": "32000",
@@ -50953,7 +51458,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2932",
+    "id": "2960",
     "title": "1 Storey Terrace House",
     "address": "Laluan Klebang Jaya 32, Taman Klebang Jaya, 31200 Chemor, Perak",
     "postcode": "31200",
@@ -50970,7 +51475,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2933",
+    "id": "2961",
     "title": "2 Storey Terrace House",
     "address": "No. 53, Laluan Pengkalan Indah 8, Taman Pengkalan Indah, 31650 Ipoh, Perak",
     "postcode": "31650",
@@ -50987,7 +51492,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2934",
+    "id": "2962",
     "title": "2 Storey Terrace House",
     "address": "No. 31, Lorong Bidara 5, Taman Bidara, 14020 Bukit Mertajam, Penang",
     "postcode": "14020",
@@ -51004,7 +51509,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2935",
+    "id": "2963",
     "title": "2.5 Storey Cluster House",
     "address": "No. 13, Lorong Sejati 3/4, Taman Sejati III, 32000 Sitiawan, Perak",
     "postcode": "32000",
@@ -51021,7 +51526,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2936",
+    "id": "2964",
     "title": "1 Storey Cluster House",
     "address": "No. 1473, Jalan Residen 8/36, Residen 8, Bandar Baru Setia Awan Perdana, 32000 Sitiawan, Perak",
     "postcode": "32000",
@@ -51038,7 +51543,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2937",
+    "id": "2965",
     "title": "1 Storey Terrace House",
     "address": "No. 32, Laluan Chemor Maju 11, Taman Chemor Idaman, 31200 Chemor, Perak",
     "postcode": "31200",
@@ -51055,7 +51560,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2938",
+    "id": "2966",
     "title": "1 Storey Terrace House",
     "address": "No. 34, Laluan Permai 2, Taman Permai, 35600 Sungkai, Perak",
     "postcode": "35600",
@@ -51072,7 +51577,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2939",
+    "id": "2967",
     "title": "1 Storey Terrace House",
     "address": "No. 7, Persiaran Seri Cahaya 5, Taman Seri Cahaya, 31000 Batu Gajah, Perak",
     "postcode": "31000",
@@ -51089,7 +51594,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2940",
+    "id": "2968",
     "title": "2 Storey Terrace House",
     "address": "No. 1, Lorong Tasek Gelugor Utama 3/1, Taman Tasek Gelugor Utama, 13300 Tasek Gelugor, Penang",
     "postcode": "13300",
@@ -51106,7 +51611,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2941",
+    "id": "2969",
     "title": "2 Storey Terrace House",
     "address": "No. 11A, Lorong Cassia Tengah 22, 14110 Bandar Cassia, Penang",
     "postcode": "14110",
@@ -51123,7 +51628,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2942",
+    "id": "2970",
     "title": "1 Storey Terrace House",
     "address": "No. 23, Block C, Rancangan Perumahan Awam 1, RPA 1, Jalan Siputeh, 30200 Pusing, Perak",
     "postcode": "30200",
@@ -51140,7 +51645,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2943",
+    "id": "2971",
     "title": "1 Storey Cluster House",
     "address": "No. 692, Jalan Residen 7/11, Residen 7, Bandar Baru Setia Awan Perdana, 32000 Sitiawan, Perak",
     "postcode": "32000",
@@ -51157,7 +51662,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2944",
+    "id": "2972",
     "title": "1 Storey Terrace House",
     "address": "No. 28, Laluan Klebang Jaya 32, Taman Klebang Jaya, 31200 Chemor, Perak",
     "postcode": "31200",
@@ -51174,7 +51679,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2945",
+    "id": "2973",
     "title": "Apartment",
     "address": "Unit No. A4-5-5, Blok A4, Pangsapuri Samudera 1, 32040 Seri Manjung, Perak",
     "postcode": "32040",
@@ -51191,7 +51696,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2946",
+    "id": "2974",
     "title": "1 Storey Terrace House",
     "address": "No. 921, Jalan Residensi 3/21, Residen 3, Bandar Baru Setia Awan Perdana, 32000 Sitiawan, Perak",
     "postcode": "32000",
@@ -51208,7 +51713,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2947",
+    "id": "2975",
     "title": "1 Storey Terrace House",
     "address": "No. 14, Jalan Baru 9, Taman Tronoh Baru, 31750 Tronoh, Perak",
     "postcode": "31750",
@@ -51225,7 +51730,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2948",
+    "id": "2976",
     "title": "1 Storey Terrace House",
     "address": "No. 30, Jalan Impian 2, Taman Tronoh Impian, 31750 Tronoh, Perak",
     "postcode": "31750",
@@ -51242,7 +51747,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2949",
+    "id": "2977",
     "title": "Land",
     "address": "PT 6882, Jalan Tronoh, Wilayah RTB Tronoh, 31750, Tronoh, Perak",
     "postcode": "31750",
@@ -51259,7 +51764,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2950",
+    "id": "2978",
     "title": "1 Storey Terrace House",
     "address": "No. 45, Jalan Bandar Universiti 21, Bandar Universiti, 32610 Seri Iskandar, Perak",
     "postcode": "32610",
@@ -51276,7 +51781,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2951",
+    "id": "2979",
     "title": "Town House",
     "address": "No. 3A, Laluan Bemban Iris 2, Taman Bemban Iris, 31000 Batu Gajah, Perak",
     "postcode": "31000",
@@ -51293,7 +51798,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2952",
+    "id": "2980",
     "title": "2 Storey Terrace Shop House",
     "address": "No. 330, Jalan Sultan, Kampung Baru Pasir Pinji, 31650 Ipoh, Perak",
     "postcode": "31650",
@@ -51310,7 +51815,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2953",
+    "id": "2981",
     "title": "1 Storey Terrace House",
     "address": "No. 497, Jalan Residen 1/8, Residen 1, Bandar Baru Setia Awan Perdana, 32000 Sitiawan, Perak",
     "postcode": "32000",
@@ -51327,7 +51832,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2954",
+    "id": "2982",
     "title": "1 Storey Terrace House",
     "address": "No. 89, Jalan 25, Taman Sungai Mas, 34000 Taiping, Perak",
     "postcode": "34000",
@@ -51344,7 +51849,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2955",
+    "id": "2983",
     "title": "1 Storey Terrace House",
     "address": "No. 207, Blok M, Lorong 11, Perumahan Awam, Batu 2 1/2, Jalan Simpang, 34000 Taiping, Perak",
     "postcode": "34000",
@@ -51361,7 +51866,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2956",
+    "id": "2984",
     "title": "2 Storey Terrace House",
     "address": "No. 68, Lorong BLM 3/20, Bandar Laguna Merbok, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -51378,7 +51883,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2957",
+    "id": "2985",
     "title": "2 Storey Semi Detached House",
     "address": "Jalan Desa Manjung 2, Taman Desa Manjung, 32040 Seri Manjung, Perak",
     "postcode": "32040",
@@ -51395,7 +51900,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2958",
+    "id": "2986",
     "title": "1 Storey Terrace House",
     "address": "No. 35, Taman Bahagia, 32000 Sitiawan, Perak",
     "postcode": "32000",
@@ -51412,7 +51917,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2959",
+    "id": "2987",
     "title": "1 Storey Semi Detached House",
     "address": "No. 86, Jalan Sungai Kelian, 11200 Tanjong Bungah, Penang",
     "postcode": "11200",
@@ -51429,7 +51934,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2960",
+    "id": "2988",
     "title": "2 Storey Terrace House",
     "address": "No. 58, Lorong Tasek Gelugor Utama 3/6, Taman Tasek Gelugor Utama, 13300 Tasek Gelugor, Penang",
     "postcode": "13300",
@@ -51446,7 +51951,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2961",
+    "id": "2989",
     "title": "1 Storey Terrace House",
     "address": "Lorong Ara Suria 2, Taman Ara Suria, 13310 Tasek Gelugor, Penang",
     "postcode": "13310",
@@ -51463,7 +51968,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2962",
+    "id": "2990",
     "title": "Flat",
     "address": "Unit No. 7D-3-24, Desa Intan, Lebuhraya Thean Teik, 11500 Ayer Itam, Penang",
     "postcode": "11500",
@@ -51480,7 +51985,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2963",
+    "id": "2991",
     "title": "Flat",
     "address": "Unit No. A-4-3, Jalan Gertak Sanggul, Taman Gertak Sanggul, 11920 Bayan Lepas, Penang",
     "postcode": "11920",
@@ -51497,7 +52002,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2964",
+    "id": "2992",
     "title": "Town House",
     "address": "Unit No. F-1-11, Lorong Indera Putera 10, Kondo Villa Putera, Bandar Putera Bertam, 13200 Kepala Batas, Penang",
     "postcode": "13200",
@@ -51514,7 +52019,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2965",
+    "id": "2993",
     "title": "Apartment",
     "address": "Unit No. 35-05-3A, Century Park, Persiaran Batu Uban, 11700 Gelugor, Penang",
     "postcode": "11700",
@@ -51531,7 +52036,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2966",
+    "id": "2994",
     "title": "Flat",
     "address": "Unit No. A3-06, Jalan Helang, 11700 Gelugor, Penang",
     "postcode": "11700",
@@ -51548,7 +52053,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2967",
+    "id": "2995",
     "title": "2 Storey Terrace House",
     "address": "Laluan BTI 1/23A, Bandar Tasik Idaman, 31000 Batu Gajah, Perak",
     "postcode": "31000",
@@ -51565,7 +52070,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2968",
+    "id": "2996",
     "title": "Terrace House",
     "address": "Jalan Residen 4/23, Residen 4, Bandar Baru Setia Awan Perdana, Sitiawan, 32000, Perak",
     "postcode": "32000",
@@ -51582,7 +52087,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2969",
+    "id": "2997",
     "title": "2 Storey Terrace House",
     "address": "No. 9, Lintang Kerian Putra 6, Taman Kerian Putra, 34200 Parit Buntar, Perak",
     "postcode": "34200",
@@ -51599,7 +52104,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2970",
+    "id": "2998",
     "title": "2 Storey Terrace House",
     "address": "Lorong BLM 5/2, Bandar Laguna Merbok, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -51616,7 +52121,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2971",
+    "id": "2999",
     "title": "Terrace House",
     "address": "Jalan Arowana 11, Taman Arowana, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -51633,7 +52138,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2972",
+    "id": "3000",
     "title": "2 Storey Terrace House",
     "address": "Lorong BLM 2/12, Bandar Laguna Merbok, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -51650,7 +52155,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2973",
+    "id": "3001",
     "title": "2 Storey Terrace House",
     "address": "No. 30, Lorong BLM 5/2, Bandar Laguna Merbok, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -51667,7 +52172,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2974",
+    "id": "3002",
     "title": "2 Storey Terrace House",
     "address": "No. 3, Lorong BLM 2/12, Bandar Laguna Merbok, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -51684,7 +52189,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2975",
+    "id": "3003",
     "title": "Terrace House",
     "address": "No. 232, Lorong Emas 7, Taman Emas, 08100 Bedong, Kedah",
     "postcode": "08100",
@@ -51701,7 +52206,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2976",
+    "id": "3004",
     "title": "1 Storey Terrace House",
     "address": "No. 1466, Lorong Kenari 8/3A, Taman Kenari III, 09000 Kulim, Kedah",
     "postcode": "09000",
@@ -51718,7 +52223,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2977",
+    "id": "3005",
     "title": "1 Storey Semi Detached Cluster House",
     "address": "No. 135, Jalan Residen 2/1, Residen 2, Bandar Baru Setia Awan Perdana, 32000 Sitiawan, Perak",
     "postcode": "32000",
@@ -51735,7 +52240,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2978",
+    "id": "3006",
     "title": "Apartment",
     "address": "Jalan Casa Klebang, Apartment Casa Klebang 2, 31200 Chemor, Perak",
     "postcode": "31200",
@@ -51752,7 +52257,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2979",
+    "id": "3007",
     "title": "1 Storey Semi Detached House",
     "address": "No. 20, Jalan Belatuk, Taman Bersatu, 14300 Nibong Tebal, Penang",
     "postcode": "14300",
@@ -51769,7 +52274,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2980",
+    "id": "3008",
     "title": "2 Storey Terrace House",
     "address": "No. 5, Lorong Hijauan Hills 19, Hijauan Hills, 14120 Simpang Ampat, Penang",
     "postcode": "14120",
@@ -51786,7 +52291,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2981",
+    "id": "3009",
     "title": "2 Storey Semi Detached House",
     "address": "Jalan Presint 1/22, Darulaman Perdana, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -51803,7 +52308,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2982",
+    "id": "3010",
     "title": "1 Storey Terrace House",
     "address": "No. 243-A, Jalan Bukit Puteri 11/7, Bandar Puteri Jaya, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -51820,7 +52325,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2983",
+    "id": "3011",
     "title": "2 Storey Semi Detached House",
     "address": "No. 74, Jalan Desa Manjung 2, Taman Desa Manjung, 32040 Seri Manjung, Perak",
     "postcode": "32040",
@@ -51837,7 +52342,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2984",
+    "id": "3012",
     "title": "Flat",
     "address": "Unit No. 1B-3-1, Jalan Merbah, Desa Bayan, 11900 Bayan Lepas, Penang",
     "postcode": "11900",
@@ -51854,7 +52359,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2985",
+    "id": "3013",
     "title": "Apartment",
     "address": "Pangsapuri Pinang Laguna, Jalan Laguna 2, 13700 Perai, Penang",
     "postcode": "13700",
@@ -51871,7 +52376,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2986",
+    "id": "3014",
     "title": "Terrace House",
     "address": "No. 620, Jalan Mutiara 6/3, Taman Mutiara, 09700 Karangan, Kedah",
     "postcode": "09700",
@@ -51888,7 +52393,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2987",
+    "id": "3015",
     "title": "Apartment",
     "address": "Unit No. A-12-02, Pangsapuri Pinang Laguna, Jalan Laguna 2, 13700 Perai, Penang",
     "postcode": "13700",
@@ -51905,7 +52410,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2988",
+    "id": "3016",
     "title": "1 Storey Terrace House",
     "address": "Lorong 8/SS3, Bandar Tasek Mutiara, 14100 Simpang Ampat, Penang",
     "postcode": "14100",
@@ -51922,7 +52427,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2989",
+    "id": "3017",
     "title": "Flat",
     "address": "Unit No. 18-3-5, Persiaran Mayang Pasir 5, Bandar Bayan Baru, 11950 Bayan Lepas, Penang",
     "postcode": "11950",
@@ -51939,7 +52444,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2990",
+    "id": "3018",
     "title": "Apartment",
     "address": "Unit No. H-G-5, Jalan Casa Klebang, Apartment Casa Klebang 2, 31200 Chemor, Perak",
     "postcode": "31200",
@@ -51956,7 +52461,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2991",
+    "id": "3019",
     "title": "1 Storey Terrace House",
     "address": "No. 13, Jalan Seri Ara 2, Taman Seri Ara, 32800 Parit, Perak",
     "postcode": "32800",
@@ -51973,7 +52478,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2992",
+    "id": "3020",
     "title": "1 Storey Semi Detached House",
     "address": "Jalan Belatuk, Taman Bersatu, 14300 Nibong Tebal, Penang",
     "postcode": "14300",
@@ -51990,7 +52495,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2993",
+    "id": "3021",
     "title": "1 Storey Terrace House",
     "address": "No. 93, Lorong Ara Suria 2, Taman Ara Suria, 13310 Tasek Gelugor, Penang",
     "postcode": "13310",
@@ -52007,7 +52512,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2994",
+    "id": "3022",
     "title": "1 Storey Terrace House",
     "address": "No. 10, Lorong 8/SS3, Bandar Tasek Mutiara, 14100 Simpang Ampat, Penang",
     "postcode": "14100",
@@ -52024,7 +52529,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2995",
+    "id": "3023",
     "title": "1 Storey Terrace House",
     "address": "No. 10, Jalan LB 1/8, Lembah Beriah 1, 34310 Bagan Serai, Perak",
     "postcode": "34310",
@@ -52041,7 +52546,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2996",
+    "id": "3024",
     "title": "1 Storey Terrace House",
     "address": "No. 1594, Jalan Residen 4/23, Residen 4, Bandar Baru Setia Awan Perdana, Sitiawan, 32000, Perak",
     "postcode": "32000",
@@ -52058,7 +52563,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2997",
+    "id": "3025",
     "title": "1 Storey Terrace House",
     "address": "No. 35, Taman Bahagia, 32000 Sitiawan, Perak",
     "postcode": "32000",
@@ -52075,7 +52580,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2998",
+    "id": "3026",
     "title": "2 Storey Semi Detached House",
     "address": "No. 19, Jalan Presint 1/22, Darulaman Perdana, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -52092,7 +52597,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "2999",
+    "id": "3027",
     "title": "2 Storey Terrace House",
     "address": "No. 848, Jalan Arowana 11, Taman Arowana, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -52109,7 +52614,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3000",
+    "id": "3028",
     "title": "1 Storey Terrace House",
     "address": "No. 1466, Lorong Kenari 8/3A, Taman Kenari, 09000 Kulim, Kedah",
     "postcode": "09000",
@@ -52126,7 +52631,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3001",
+    "id": "3029",
     "title": "1 Storey Semi Detached House",
     "address": "Jalan Bukit Puteri 3A/3A, Bandar Puteri Jaya, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -52143,7 +52648,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3002",
+    "id": "3030",
     "title": "1 Storey Terrace House",
     "address": "No. 1056, Lorong Ria Mesra 43, Taman Ria Mesra II, 08300 Gurun, Kedah",
     "postcode": "08300",
@@ -52160,7 +52665,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3003",
+    "id": "3031",
     "title": "1 Storey Terrace House",
     "address": "No. 20, Lorong Belibis 12, Taman Belibis, 14100, Simpang Ampat, Penang",
     "postcode": "14100",
@@ -52177,7 +52682,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3004",
+    "id": "3032",
     "title": "2 Storey Shop House",
     "address": "No. 4, Persiaran Seksyen 4/4, Bandar Putra Bertam, 13200, Kepala Batas, Penang",
     "postcode": "13200",
@@ -52194,7 +52699,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3005",
+    "id": "3033",
     "title": "Flat",
     "address": "Unit No. 10-06-12, Jalan Sungai Satu, Taman Pinang Emas, 11100, Batu Ferringhi, Penang",
     "postcode": "11100",
@@ -52211,7 +52716,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3006",
+    "id": "3034",
     "title": "2 Storey Terrace House",
     "address": "No. 67, Laluan BTI 1/23A, Bandar Tasik Idaman, 31000 Batu Gajah, Perak",
     "postcode": "31000",
@@ -52228,7 +52733,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3007",
+    "id": "3035",
     "title": "1 Storey Terrace House",
     "address": "No. 611, Laluan Kledang 5/8, Taman Kledang, 31100 Sungai Siput (U), Perak",
     "postcode": "31100",
@@ -52245,7 +52750,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3008",
+    "id": "3036",
     "title": "2 Storey Terrace House",
     "address": "No. 59, Jalan Bandar Mutiara 2/1, Bandar Mutiara, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -52262,7 +52767,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3009",
+    "id": "3037",
     "title": "1 Storey Terrace House",
     "address": "No. 36, Jalan Mawar 5/1, Persiaran Amanjaya 4, Bandar Amanjaya, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -52279,7 +52784,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3010",
+    "id": "3038",
     "title": "Apartment",
     "address": "Unit No. 1150D-13-7, Jalan Teluk Kumbar, Saujana Heights Apartment, 11920 Bayan Lepas, Penang",
     "postcode": "11920",
@@ -52296,7 +52801,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3011",
+    "id": "3039",
     "title": "1 Storey Cluster House",
     "address": "Jalan Residen 7/7, Residen 7, Bandar Baru Setia Awan Perdana, 32000 Sitiawan, Perak",
     "postcode": "32000",
@@ -52313,7 +52818,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3012",
+    "id": "3040",
     "title": "1 Storey Terrace House",
     "address": "Lorong Lagenda 72, Seksyen 3, Bandar Lagenda Teluk Intan, 36000 Teluk Intan, Perak",
     "postcode": "36000",
@@ -52330,7 +52835,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3013",
+    "id": "3041",
     "title": "1 Storey Terrace House",
     "address": "Lorong Lagenda 41, Seksyen 3, Bandar Lagenda Teluk Intan, 36000 Teluk Intan, Perak",
     "postcode": "36000",
@@ -52347,7 +52852,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3014",
+    "id": "3042",
     "title": "1 Storey Terrace House",
     "address": "Rumah Murah II, 32000 Sitiawan, Perak",
     "postcode": "32000",
@@ -52364,7 +52869,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3015",
+    "id": "3043",
     "title": "3 Storey Terrace House",
     "address": "Jalan Seksyen 1/6, Bandar Barat, 31900 Kampar, Perak",
     "postcode": "31900",
@@ -52381,7 +52886,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3016",
+    "id": "3044",
     "title": "Service Apartment",
     "address": "Block C, MH Unilodge, Kampar Siswa, 31900 Kampar, Perak",
     "postcode": "31900",
@@ -52398,7 +52903,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3017",
+    "id": "3045",
     "title": "Terrace House",
     "address": "Taman Tapah Baru, 35000 Tapah, Perak",
     "postcode": "35000",
@@ -52415,7 +52920,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3018",
+    "id": "3046",
     "title": "Terrace House",
     "address": "Lorong Lagenda 41, Seksyen 3, Bandar Lagenda Teluk Intan, Teluk Intan, Perak",
     "postcode": "",
@@ -52432,7 +52937,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3019",
+    "id": "3047",
     "title": "2 Storey Terrace House",
     "address": "No. 664, Jalan PR1MA 15, PR1MA @ Bandar Baru Setia Awan Perdana, 32000 Sitiawan, Perak",
     "postcode": "32000",
@@ -52449,7 +52954,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3020",
+    "id": "3048",
     "title": "2 Storey Terrace House",
     "address": "Lorong BLM 3/5, Bandar Laguna Merbok, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -52466,7 +52971,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3021",
+    "id": "3049",
     "title": "2 Storey Terrace House",
     "address": "No. 60, Lorong BLM 3/5, Bandar Laguna Merbok, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -52483,7 +52988,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3022",
+    "id": "3050",
     "title": "1 Storey Semi Detached House",
     "address": "No. 36, Jalan Kenanga 9/4, Bandar Amanjaya, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -52500,7 +53005,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3023",
+    "id": "3051",
     "title": "1 Storey Semi Detached House",
     "address": "No. 208, Persiaran Sungai Buloh 10, Taman Sungai Buloh, 31100 Sungai Siput, Perak",
     "postcode": "31100",
@@ -52517,7 +53022,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3024",
+    "id": "3052",
     "title": "2 Storey Shop Office",
     "address": "No. 182, Persiaran Komersial 10, Komersial Waterfront, 31100 Sungai Siput, Perak",
     "postcode": "31100",
@@ -52534,7 +53039,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3025",
+    "id": "3053",
     "title": "2.5 Storey Semi Detached House",
     "address": "No. 11, Solok Gertak Sanggul 1, Taman Sahabat, 11910 Bayan Lepas, Penang",
     "postcode": "11910",
@@ -52551,7 +53056,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3026",
+    "id": "3054",
     "title": "2 Storey Detached House",
     "address": "No. 17, Solok Kekabu 2, Taman Desa Jelita, 11960 Bayan Lepas, Penang",
     "postcode": "11960",
@@ -52568,7 +53073,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3027",
+    "id": "3055",
     "title": "2 Storey Terrace House",
     "address": "Jalan PR1MA 15, PR1MA @ Bandar Baru Setia Awan Perdana, 32000 Sitiawan, Perak",
     "postcode": "32000",
@@ -52585,7 +53090,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3028",
+    "id": "3056",
     "title": "1 Storey Terrace House",
     "address": "No. 197, Laluan Kledang 1/5, Taman Kledang, 31100 Sungai Siput, Perak",
     "postcode": "31100",
@@ -52602,7 +53107,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3029",
+    "id": "3057",
     "title": "Flat",
     "address": "Unit No. B-3-18, Lorong Santuari 27, Taman Santuari, 14000 Bukit Mertajam, Penang",
     "postcode": "14000",
@@ -52619,7 +53124,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3030",
+    "id": "3058",
     "title": "Apartment",
     "address": "Unit No. 300-03-03, Taman Jade View, Jalan Bukit Gambir, 11700 Gelugor, Penang",
     "postcode": "11700",
@@ -52636,7 +53141,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3031",
+    "id": "3059",
     "title": "1 Storey Terrace House",
     "address": "No. 26, Lorong Lagenda 72, Seksyen 3, Bandar Lagenda Teluk Intan, 36000 Teluk Intan, Perak",
     "postcode": "36000",
@@ -52653,7 +53158,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3032",
+    "id": "3060",
     "title": "1 Storey Terrace House",
     "address": "No. 63, Lorong Lagenda 41, Seksyen 3, Bandar Lagenda Teluk Intan, 36000 Teluk Intan, Perak",
     "postcode": "36000",
@@ -52670,7 +53175,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3033",
+    "id": "3061",
     "title": "1 Storey Terrace House",
     "address": "No. 121, Rumah Murah II, 32000 Sitiawan, Perak",
     "postcode": "32000",
@@ -52687,7 +53192,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3034",
+    "id": "3062",
     "title": "3 Storey Terrace House",
     "address": "No. 1589, Jalan Seksyen 1/6, Bandar Barat, 31900 Kampar, Perak",
     "postcode": "31900",
@@ -52704,7 +53209,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3035",
+    "id": "3063",
     "title": "2 Storey Terrace House",
     "address": "No. 7, Lengkuk Meru Permai 5, Halaman Meru Permai, 30020 Ipoh, Perak",
     "postcode": "30020",
@@ -52721,7 +53226,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3036",
+    "id": "3064",
     "title": "2 Storey Terrace House",
     "address": "No. 16, Regat Taman Tasek, Taman Tasek Baru, 31400 Ipoh, Perak",
     "postcode": "31400",
@@ -52738,7 +53243,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3037",
+    "id": "3065",
     "title": "2 Storey Terrace House",
     "address": "No. 19, Jalan Temenggung 3, Taman Temenggong, 34000 Taiping, Perak",
     "postcode": "34000",
@@ -52755,7 +53260,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3038",
+    "id": "3066",
     "title": "Service Apartment",
     "address": "Unit No. M3-T2-153 (C-1-9), Block C, MH Unilodge, Kampar Siswa, 31900 Kampar, Perak",
     "postcode": "31900",
@@ -52772,7 +53277,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3039",
+    "id": "3067",
     "title": "1 Storey Cluster House",
     "address": "No. 500, Jalan Residen 7/7, Residen 7, Bandar Baru Setia Awan Perdana, 32000 Sitiawan, Perak",
     "postcode": "32000",
@@ -52789,7 +53294,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3040",
+    "id": "3068",
     "title": "1 Storey Terrace House",
     "address": "No. 87, Taman Tapah Baru, 35000 Tapah, Perak",
     "postcode": "35000",
@@ -52806,7 +53311,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3041",
+    "id": "3069",
     "title": "1 Storey Terrace House",
     "address": "No. 149, Lorong Lagenda 41, Seksyen 3, Bandar Lagenda Teluk Intan, 36000 Teluk Intan, Perak",
     "postcode": "36000",
@@ -52823,7 +53328,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3042",
+    "id": "3070",
     "title": "1 Storey Terrace House",
     "address": "No. 21, Laluan Wawasan 4, Taman Tronoh Wawasan, 31750 Tronoh, Perak",
     "postcode": "31750",
@@ -52840,7 +53345,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3043",
+    "id": "3071",
     "title": "1 Storey Terrace House",
     "address": "No. 34, Laluan Wawasan 2, Taman Tronoh Wawasan, 31750 Tronoh, Perak",
     "postcode": "31750",
@@ -52857,7 +53362,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3044",
+    "id": "3072",
     "title": "1 Storey Detached House",
     "address": "No. 69, Kampung Baru Sungai Rotan, 34800 Trong, Perak",
     "postcode": "34800",
@@ -52874,7 +53379,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3045",
+    "id": "3073",
     "title": "1 Storey Semi Detached House",
     "address": "No. 22, Jalan Segari Damai 4, Taman Segari Damai, 32200 Lumut, Perak",
     "postcode": "32200",
@@ -52891,7 +53396,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3046",
+    "id": "3074",
     "title": "1 Storey Terrace House",
     "address": "No. 5, Jalan Putra Berlian 18, Kampar Putra, 31900 Kampar, Perak",
     "postcode": "31900",
@@ -52908,7 +53413,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3047",
+    "id": "3075",
     "title": "1 Storey Terrace House",
     "address": "No. 5, Lorong Bakti 2, Taman Bakti, Jalan Tapah Road, 35400 Tapah Road, Perak",
     "postcode": "35400",
@@ -52925,7 +53430,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3048",
+    "id": "3076",
     "title": "1 Storey Terrace House",
     "address": "No. 21, Jalan Chenderong 4, Taman Chenderong Jaya, 31000 Batu Gajah, Perak",
     "postcode": "31000",
@@ -52942,7 +53447,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3049",
+    "id": "3077",
     "title": "1 Storey Terrace House",
     "address": "No. 36, Jalan Bemban Indah 9, Taman Bemban Indah, 31000 Batu Gajah, Perak",
     "postcode": "31000",
@@ -52959,7 +53464,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3050",
+    "id": "3078",
     "title": "1 Storey Terrace House",
     "address": "No. 3, Jalan Lahat Indah 6, Taman Lahat Indah, 31500 Ipoh, Perak",
     "postcode": "31500",
@@ -52976,7 +53481,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3051",
+    "id": "3079",
     "title": "2 Storey Shop House",
     "address": "No. 3-3A, Medan Stesen 19/5, Station 18, 31650 Ipoh, Perak",
     "postcode": "31650",
@@ -52993,7 +53498,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3052",
+    "id": "3080",
     "title": "2 Storey Terrace House",
     "address": "No. 4, Lorong Maju 5, Taman Assam Maju, 34000 Taiping, Perak",
     "postcode": "34000",
@@ -53010,7 +53515,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3053",
+    "id": "3081",
     "title": "2 Storey Terrace House",
     "address": "No. 319, Lorong 10, Taman Muhibbah, 36000 Teluk Intan, Perak",
     "postcode": "36000",
@@ -53027,7 +53532,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3054",
+    "id": "3082",
     "title": "2 Storey Terrace House",
     "address": "No. 123, Taman Laksamana, Off Jalan Laksamana, 36000 Teluk Intan, Perak",
     "postcode": "36000",
@@ -53044,7 +53549,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3055",
+    "id": "3083",
     "title": "1 Storey Terrace House",
     "address": "No. 3, Lorong SB 2, Taman Simpang Bakti, 34700 Simpang, Perak",
     "postcode": "34700",
@@ -53061,7 +53566,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3056",
+    "id": "3084",
     "title": "1 Storey Terrace House",
     "address": "No. L112, Taman Kinta, 31600, Gopeng, Perak",
     "postcode": "31600",
@@ -53078,7 +53583,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3057",
+    "id": "3085",
     "title": "1 Storey Detached House",
     "address": "No. 174, Darulaman Golf & Country Resort, Taman Suasana Permai, 06000 Jitra, Kedah",
     "postcode": "06000",
@@ -53095,7 +53600,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3058",
+    "id": "3086",
     "title": "2 Storey Semi Detached House",
     "address": "No. 19, Jalan Teratai Jingga 11, Taman Teratai Jingga, Fasa 2, Persiaran Sultan Abd Hamid, 05050 Alor Setar, Kedah",
     "postcode": "05050",
@@ -53112,7 +53617,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3059",
+    "id": "3087",
     "title": "2 Storey Shop House",
     "address": "No. 38, Pekan Gurun, 08300 Gurun, Kedah",
     "postcode": "08300",
@@ -53129,7 +53634,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3060",
+    "id": "3088",
     "title": "Semi Detached House",
     "address": "Taman Maamor, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -53146,7 +53651,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3061",
+    "id": "3089",
     "title": "2 Storey Semi Detached House",
     "address": "No. 3, Lintang Orkid, Taman Orkid, 34200 Parit Buntar, Perak",
     "postcode": "34200",
@@ -53163,7 +53668,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3062",
+    "id": "3090",
     "title": "1 Storey Terrace House",
     "address": "Lorong Lagenda 56, Seksyen 3, Bandar Lagenda Teluk Intan, 36000 Teluk Intan, Perak",
     "postcode": "36000",
@@ -53180,7 +53685,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3063",
+    "id": "3091",
     "title": "1 Storey Terrace House",
     "address": "Persiaran Rishah 3, Taman Rishah, 30100 Ipoh, Perak",
     "postcode": "30100",
@@ -53197,7 +53702,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3064",
+    "id": "3092",
     "title": "1 Storey Terrace House",
     "address": "Jalan Lagenda 17, Residensi Lagenda Tropika, 35350 Temoh, Perak",
     "postcode": "35350",
@@ -53214,7 +53719,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3065",
+    "id": "3093",
     "title": "1 Storey Terrace House",
     "address": "Lorong Selasih 2A/4, Taman Selasih, 09000 Kulim, Kedah",
     "postcode": "09000",
@@ -53231,7 +53736,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3066",
+    "id": "3094",
     "title": "1 Storey Terrace House",
     "address": "No. 143, Jalan Anggerik 2/6, Bandar Amanjaya, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -53248,7 +53753,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3067",
+    "id": "3095",
     "title": "1 Storey Terrace House",
     "address": "Jalan Damai 2/2, Taman Damai, 09400 Padang Serai, Kedah",
     "postcode": "09400",
@@ -53265,7 +53770,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3068",
+    "id": "3096",
     "title": "1 Storey Terrace House",
     "address": "Jalan Bandar Puteri Jaya 1/18, Bandar Puteri Jaya, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -53282,7 +53787,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3069",
+    "id": "3097",
     "title": "1.5 Storey Terrace House",
     "address": "No. 187, Jalan Mutiara BPJ 1, Mutiara Bandar Puteri Jaya, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -53299,7 +53804,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3070",
+    "id": "3098",
     "title": "2 Storey Cluster Terrace House",
     "address": "Jalan Meru Idaman 5, Taman Meru Idaman, 30020 Ipoh, Perak",
     "postcode": "30020",
@@ -53316,7 +53821,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3071",
+    "id": "3099",
     "title": "2 Storey Terrace House",
     "address": "No. 14, Jalan SM 2, Taman Saujana Megah, 31000 Batu Gajah, Perak",
     "postcode": "31000",
@@ -53333,7 +53838,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3072",
+    "id": "3100",
     "title": "2 Storey Shop Office",
     "address": "No. 2, Jalan Kebajikan 2, Off Gopeng, 31600 Gopeng, Perak",
     "postcode": "31600",
@@ -53350,7 +53855,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3073",
+    "id": "3101",
     "title": "1 Storey Shop",
     "address": "No. 15, Laluan Tronoh Universiti 36, Taman Tronoh Universiti, 31750 Tronoh, Perak",
     "postcode": "31750",
@@ -53367,7 +53872,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3074",
+    "id": "3102",
     "title": "Apartment",
     "address": "Unit No. B-5-1, Block B, Vista Perdana, Jalan Kampung Gajah, Taman Bagan Jermal, 12200 Butterworth, Penang",
     "postcode": "12200",
@@ -53384,7 +53889,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3075",
+    "id": "3103",
     "title": "1 Storey Terrace House",
     "address": "No. 15, Persiaran Iskandar Perdana 35, Seksyen 6, Taman Iskandar Perdana, 32610 Seri Iskandar, Perak",
     "postcode": "32610",
@@ -53401,7 +53906,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3076",
+    "id": "3104",
     "title": "2 Storey Shop Office",
     "address": "Jalan PP7, Bandar Universiti, 32610 Seri Iskandar, Perak",
     "postcode": "32610",
@@ -53418,7 +53923,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3077",
+    "id": "3105",
     "title": "2 Storey Bungalow",
     "address": "No. 14, Sri Klebang C/7, Bandar Baru Sri Klebang, 31200 Chemor, Perak",
     "postcode": "31200",
@@ -53435,7 +53940,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3078",
+    "id": "3106",
     "title": "1 Storey Terrace House",
     "address": "Jalan Sari 8, Taman Gerbang Siputeh Sari, 31650 Siputeh, Perak",
     "postcode": "31650",
@@ -53452,7 +53957,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3079",
+    "id": "3107",
     "title": "1 Storey Terrace House",
     "address": "Persiaran Makmur 4, Taman Makmur, 31100 Sungai Siput (U), Perak",
     "postcode": "31100",
@@ -53469,7 +53974,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3080",
+    "id": "3108",
     "title": "Terrace House",
     "address": "Jalan 2, Taman Bidor Jaya, 35500 Bidor, Perak",
     "postcode": "35500",
@@ -53486,7 +53991,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3081",
+    "id": "3109",
     "title": "1 Storey Terrace House",
     "address": "No. 305, Jalan Damai 2/2, Taman Damai, 09400 Padang Serai, Kedah",
     "postcode": "09400",
@@ -53503,7 +54008,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3082",
+    "id": "3110",
     "title": "1 Storey Terrace House",
     "address": "No. 2197, Jalan Bandar Puteri Jaya 1/18, Bandar Puteri Jaya, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -53520,7 +54025,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3083",
+    "id": "3111",
     "title": "1 Storey Terrace House",
     "address": "No. 4, Lorong Sejahtera 28, Taman Industri Cherok Tokun, 14000 Bukit Mertajam, Penang",
     "postcode": "14000",
@@ -53537,7 +54042,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3084",
+    "id": "3112",
     "title": "2 Storey Cluster Terrace House",
     "address": "No. 16, Jalan Meru Idaman 5, Taman Meru Idaman, 30020 Ipoh, Perak",
     "postcode": "30020",
@@ -53554,7 +54059,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3085",
+    "id": "3113",
     "title": "1 Storey Terrace House",
     "address": "Lorong Perdana 32, Taman Kamunting Perdana, 34600 Kamunting, Perak",
     "postcode": "34600",
@@ -53571,7 +54076,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3086",
+    "id": "3114",
     "title": "1 Storey Terrace House",
     "address": "No. 541, Laluan Kledang 5/4, Taman Kledang, 31100 Sungai Siput (U), Perak",
     "postcode": "31100",
@@ -53588,7 +54093,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3087",
+    "id": "3115",
     "title": "1 Storey Terrace House",
     "address": "Persiaran Iskandar Perdana 35, Seksyen 6, Taman Iskandar Perdana, 32610 Seri Iskandar, Perak",
     "postcode": "32610",
@@ -53605,7 +54110,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3088",
+    "id": "3116",
     "title": "1 Storey Terrace House",
     "address": "No. 70, Lorong Lekir Indah 5, Taman Lekir Indah, 32000 Sitiawan, Perak",
     "postcode": "32000",
@@ -53622,7 +54127,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3089",
+    "id": "3117",
     "title": "Terrace House",
     "address": "Lorong Merbau Jaya 5, Taman Seri Merbau, 13800 Butterworth, Penang",
     "postcode": "13800",
@@ -53639,7 +54144,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3090",
+    "id": "3118",
     "title": "3 Storey Terrace Shop Office",
     "address": "No. 61, Disney Avenue, Bandar Agacia, 31910 Kampar, Perak",
     "postcode": "31910",
@@ -53656,7 +54161,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3091",
+    "id": "3119",
     "title": "1 Storey Terrace House",
     "address": "No. 73, Lorong Lagenda 56, Seksyen 3, Bandar Lagenda Teluk Intan, 36000 Teluk Intan, Perak",
     "postcode": "36000",
@@ -53673,7 +54178,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3092",
+    "id": "3120",
     "title": "1 Storey Terrace House",
     "address": "No. 115, Persiaran Rishah 3, Taman Rishah, 30100 Ipoh, Perak",
     "postcode": "30100",
@@ -53690,7 +54195,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3093",
+    "id": "3121",
     "title": "2 Storey Shop Office",
     "address": "Unit No. 34 & 34A, Jalan PP7, Bandar Universiti, 32610 Seri Iskandar, Perak",
     "postcode": "32610",
@@ -53707,7 +54212,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3094",
+    "id": "3122",
     "title": "1 Storey Terrace House",
     "address": "No. 713, Jalan Lagenda 17, Residensi Lagenda Tropika, 35350 Temoh, Perak",
     "postcode": "35350",
@@ -53724,7 +54229,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3095",
+    "id": "3123",
     "title": "2 Storey Shop Office",
     "address": "No. 2, Jalan Kebajikan 2, Off Jalan Gopeng, 31600 Gopeng, Perak",
     "postcode": "31600",
@@ -53741,7 +54246,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3096",
+    "id": "3124",
     "title": "1 Storey Terrace House",
     "address": "No. 89, Persiaran Makmur 4, Taman Makmur, 31100 Sungai Siput (U), Perak",
     "postcode": "31100",
@@ -53758,7 +54263,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3097",
+    "id": "3125",
     "title": "1 Storey Terrace House",
     "address": "No. 61, Jalan 2, Taman Bidor Jaya, 35500 Bidor, Perak",
     "postcode": "35500",
@@ -53775,7 +54280,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3098",
+    "id": "3126",
     "title": "1 Storey Terrace House",
     "address": "No. 16, Lorong Perdana 32, Taman Kamunting Perdana, 34600 Kamunting, Perak",
     "postcode": "34600",
@@ -53792,7 +54297,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3099",
+    "id": "3127",
     "title": "1 Storey Terrace House",
     "address": "No. 176, Jalan Aman 9, Taman Aman Mambang Diawan, 31900 Kampar, Perak",
     "postcode": "31900",
@@ -53809,7 +54314,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3100",
+    "id": "3128",
     "title": "2 Storey Terrace House",
     "address": "No. 66, Jalan Permai 2/5, Taman Permai 2, 35500 Bidor, Perak",
     "postcode": "35500",
@@ -53826,7 +54331,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3101",
+    "id": "3129",
     "title": "1 Storey Terrace House",
     "address": "No. 67, Taman Bakti, 35600 Sungkai, Perak",
     "postcode": "35600",
@@ -53843,7 +54348,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3102",
+    "id": "3130",
     "title": "1 Storey Terrace House",
     "address": "No. 56, Laluan Prisma 11, Taman Pengkalan Prisma, 31550 Pusing, Perak",
     "postcode": "31550",
@@ -53860,7 +54365,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3103",
+    "id": "3131",
     "title": "2 Storey Terrace Shop Office",
     "address": "No. 3A, Jalan PPMP 10, Taman Manjung Point Seksyen IV, 32040 Seri Manjung, Perak",
     "postcode": "32040",
@@ -53877,7 +54382,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3104",
+    "id": "3132",
     "title": "1 Storey Terrace House",
     "address": "No. 20, Hala Bali 26, Medan Bali Emas, 31750 Tronoh, Perak",
     "postcode": "31750",
@@ -53894,7 +54399,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3105",
+    "id": "3133",
     "title": "1 Storey Terrace House",
     "address": "No. 59, Lorong Lagenda 71, Bandar Lagenda Teluk Intan, 36000 Teluk Intan, Perak",
     "postcode": "36000",
@@ -53911,7 +54416,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3106",
+    "id": "3134",
     "title": "1 Storey Terrace House",
     "address": "No. 152, Jalan Pr1ma 7, Pr1ma @ Bandar Baru Setia Awan Perdana, 32000 Sitiawan, Perak",
     "postcode": "32000",
@@ -53928,7 +54433,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3107",
+    "id": "3135",
     "title": "1 Storey Terrace House",
     "address": "No. 44, Lorong Lagenda 56, Seksyen 3, Bandar Lagenda Teluk Intan, 36000 Teluk Intan, Perak",
     "postcode": "36000",
@@ -53945,7 +54450,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3108",
+    "id": "3136",
     "title": "1 Storey Terrace House",
     "address": "No. 257, Jalan Bersatu 11, Taman Bersatu, 35500 Bidor, Perak",
     "postcode": "35500",
@@ -53962,7 +54467,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3109",
+    "id": "3137",
     "title": "1 Storey Terrace House",
     "address": "No. 127, Jalan Bidor Perkasa 7, Taman Bidor Perkasa, 35500 Bidor, Perak",
     "postcode": "35500",
@@ -53979,7 +54484,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3110",
+    "id": "3138",
     "title": "1 Storey Terrace House",
     "address": "No. 1774, Lorong Selasih 2A/4, Taman Selasih, 09000 Kulim, Kedah",
     "postcode": "09000",
@@ -53996,7 +54501,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3111",
+    "id": "3139",
     "title": "1 Storey Terrace House",
     "address": "No. 77A, Jalan Bujang Indah 1, Taman Lembah Bujang Indah, 08100 Bedong, Kedah",
     "postcode": "08100",
@@ -54013,7 +54518,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3112",
+    "id": "3140",
     "title": "1 Storey Terrace House",
     "address": "No. 2272, Jalan Mahsuri 3/G, Taman Mahsuri, 09400 Padang Serai, Kedah",
     "postcode": "09400",
@@ -54030,7 +54535,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3113",
+    "id": "3141",
     "title": "1 Storey Terrace House",
     "address": "Lorong 6, Taman Sungai Lalang 2, 08100 Bedong, Kedah",
     "postcode": "08100",
@@ -54047,7 +54552,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3114",
+    "id": "3142",
     "title": "2 Storey Terrace House",
     "address": "Taman Pelangi, 32000 Sitiawan, Perak",
     "postcode": "32000",
@@ -54064,7 +54569,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3115",
+    "id": "3143",
     "title": "2 Storey Semi Detached House",
     "address": "Jalan SM 1D2/10, Fasa 1D2, Bandar Baru Seri Manjung, 32040 Seri Manjung, Perak",
     "postcode": "32040",
@@ -54081,7 +54586,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3116",
+    "id": "3144",
     "title": "1 Storey Terrace House",
     "address": "Dataran Setia 5, Taman Bemban Setia, 31000 Batu Gajah, Perak",
     "postcode": "31000",
@@ -54098,7 +54603,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3117",
+    "id": "3145",
     "title": "3 Storey Terrace House",
     "address": "No. 90, Lapangan Perdana 7, Panorama Lapangan Perdana, 31650 Ipoh, Perak",
     "postcode": "31650",
@@ -54115,7 +54620,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3118",
+    "id": "3146",
     "title": "1 Storey Terrace House",
     "address": "No. 279, Jalan Cempaka 12, Taman Cempaka, 09810 Selama, Kedah",
     "postcode": "09810",
@@ -54132,7 +54637,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3119",
+    "id": "3147",
     "title": "2 Storey Detached House",
     "address": "Persiaran Venice Sutera 8/1, Desa Manjung Raya, 32200 Lumut, Perak",
     "postcode": "32200",
@@ -54149,7 +54654,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3120",
+    "id": "3148",
     "title": "2 Storey Terrace House",
     "address": "No. 60, Simpang Tiga Perumahan (Laluan Tai Chong 3), Taman Tai Chong, 31100 Sungai Siput (U), Perak",
     "postcode": "31100",
@@ -54166,7 +54671,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3121",
+    "id": "3149",
     "title": "Apartment",
     "address": "Jalan Pusat Perniagaan Falim, Residensi Prima Falim, 30200 Ipoh, Perak",
     "postcode": "30200",
@@ -54183,7 +54688,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3122",
+    "id": "3150",
     "title": "2 Storey Terrace House",
     "address": "No. 18, Jalan RPS 1, Residensi Pr1ma Segari, 32200 Lumut, Perak",
     "postcode": "32200",
@@ -54200,7 +54705,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3123",
+    "id": "3151",
     "title": "2 Storey Pre-war Shop House",
     "address": "No. 22, Jalan Mustapha Al Bakri, 30300 Ipoh, Perak",
     "postcode": "30300",
@@ -54217,7 +54722,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3124",
+    "id": "3152",
     "title": "1 Storey Terrace House",
     "address": "Jalan Kota Kenari 3, Taman Kota Kenari, 09000 Kulim, Kedah",
     "postcode": "09000",
@@ -54234,7 +54739,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3125",
+    "id": "3153",
     "title": "2 Storey Terrace House",
     "address": "Lorong Astana 7/8, Bandar Seri Astana, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -54251,7 +54756,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3126",
+    "id": "3154",
     "title": "1 Storey Detached House",
     "address": "No. 90, Taman Bunga Raya, 06000 Jitra, Kedah",
     "postcode": "06000",
@@ -54268,7 +54773,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3127",
+    "id": "3155",
     "title": "1 Storey Terrace House",
     "address": "Jalan Residen 1/32, Residen 1, Bandar Baru Setia Awan Perdana, 32000 Sitiawan, Perak",
     "postcode": "32000",
@@ -54285,7 +54790,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3128",
+    "id": "3156",
     "title": "Agricultural Land with Development Potential and Zoned for Residential Used",
     "address": "Kampung Serdang, 32000 Sitiawan, Perak",
     "postcode": "32000",
@@ -54302,7 +54807,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3129",
+    "id": "3157",
     "title": "1 Storey Terrace House",
     "address": "No. 623, Jalan Kelisa Ria 1/23, Taman Kelisa Ria, 08000, Sungai Petani, Kedah",
     "postcode": "08000",
@@ -54319,7 +54824,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3130",
+    "id": "3158",
     "title": "2 Storey Shop Office",
     "address": "No. 8, Taman Sena, 06010 Changlun, Kedah",
     "postcode": "06010",
@@ -54336,7 +54841,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3131",
+    "id": "3159",
     "title": "Apartment",
     "address": "Unit No. 104-3-12, Villa Emas Condo, Persiaran Bayan Indah, 11900, Bayan Lepas, Penang",
     "postcode": "11900",
@@ -54353,7 +54858,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3132",
+    "id": "3160",
     "title": "Apartment",
     "address": "Unit No. 33-6-6, Persiaran Sungai Emas, 11100 Batu Ferringhi, Penang",
     "postcode": "11100",
@@ -54370,7 +54875,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3133",
+    "id": "3161",
     "title": "2 Storey Detached House",
     "address": "No. A123A, Persiaran Venice Sutera 8/1, Desa Manjung Raya, 32200 Lumut, Perak",
     "postcode": "32200",
@@ -54387,7 +54892,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3134",
+    "id": "3162",
     "title": "Agricultural Land with Development Potential and Zoned for Residential Used",
     "address": "Lot 2924, Kampung Serdang, 32000 Sitiawan, Perak",
     "postcode": "32000",
@@ -54404,7 +54909,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3135",
+    "id": "3163",
     "title": "1 Storey Terrace House",
     "address": "No. 2614, Jalan Residen 1/32, Residen 1, Bandar Baru Setia Awan Perdana, 32000 Sitiawan, Perak",
     "postcode": "32000",
@@ -54421,7 +54926,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3136",
+    "id": "3164",
     "title": "2 Storey Terrace House",
     "address": "No. 12, Margosa E/5, Bandar Seri Botani, 31350 Ipoh, Perak",
     "postcode": "31350",
@@ -54438,7 +54943,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3137",
+    "id": "3165",
     "title": "2 Storey Detached House",
     "address": "No. 27, Persiaran Indah Lapan, RPT Desa Pengkalan Indah, 31650 Ipoh, Perak",
     "postcode": "31650",
@@ -54455,7 +54960,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3138",
+    "id": "3166",
     "title": "3 Storey Terrace House",
     "address": "Lapangan Perdana 7, Panorama Lapangan Perdana, 31650 Ipoh, Perak",
     "postcode": "31650",
@@ -54472,7 +54977,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3139",
+    "id": "3167",
     "title": "1 Storey Terrace House",
     "address": "No. 879, Taman Kledang, 31100 Sungai Siput (U), Perak",
     "postcode": "31100",
@@ -54489,7 +54994,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3140",
+    "id": "3168",
     "title": "1 Storey Terrace House",
     "address": "No. 547, Jalan Kota Kenari 3, Taman Kota Kenari, 09000 Kulim, Kedah",
     "postcode": "09000",
@@ -54506,7 +55011,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3141",
+    "id": "3169",
     "title": "2 Storey Terrace House",
     "address": "No. 174-B, Lorong Astana 7/8, Bandar Seri Astana, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -54523,7 +55028,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3142",
+    "id": "3170",
     "title": "2 Storey Semi Detached House",
     "address": "No. 480, Lorong Rambai 2/8, Taman Seri Rambai (Permata Residence), 09000, Kulim, Kedah",
     "postcode": "09000",
@@ -54540,7 +55045,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3143",
+    "id": "3171",
     "title": "1 Storey Terrace House",
     "address": "No. 81A, Jalan Murni 4, Taman Murni, 32000 Sitiawan, Perak",
     "postcode": "32000",
@@ -54557,7 +55062,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3144",
+    "id": "3172",
     "title": "1 Storey Terrace House",
     "address": "Lorong Trong Bakti 12, Taman Trong Bakti, 34800 Trong, Perak",
     "postcode": "34800",
@@ -54574,7 +55079,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3145",
+    "id": "3173",
     "title": "2 Storey Semi Detached House",
     "address": "No. 2, Lorong Panglima 1, Taman Panglima, 36000 Teluk Intan, Perak",
     "postcode": "36000",
@@ -54591,7 +55096,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3146",
+    "id": "3174",
     "title": "2 Storey Terrace House With Extra Land",
     "address": "Jalan Tawas Impiana 2, Anjung Tawas Impiana, 30010 Ipoh, Perak",
     "postcode": "30010",
@@ -54608,7 +55113,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3147",
+    "id": "3175",
     "title": "1 Storey Terrace House",
     "address": "Taman Kemiri, 31100 Sungai Siput (U), Perak",
     "postcode": "31100",
@@ -54625,7 +55130,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3148",
+    "id": "3176",
     "title": "Terrace House",
     "address": "Lorong AD 17, Taman Aur Damai, 34000 Taiping, Perak",
     "postcode": "34000",
@@ -54642,7 +55147,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3149",
+    "id": "3177",
     "title": "2 Storey Semi Detached House",
     "address": "No. 1F, Jalan Beriksa 4, Mukim 13, 11500 Ayer Itam, Penang",
     "postcode": "11500",
@@ -54659,7 +55164,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3150",
+    "id": "3178",
     "title": "2 Storey Terrace House",
     "address": "No. 26, Lorong 8/SS6, Bandar Tasek Mutiara, 14120 Simpang Ampat, Penang",
     "postcode": "14120",
@@ -54676,7 +55181,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3151",
+    "id": "3179",
     "title": "1 Storey Terrace House",
     "address": "No. 7, Tingkat Murai 6, Taman Rantau Damai, 14300, Nibong Tebal, Penang",
     "postcode": "14300",
@@ -54693,7 +55198,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3152",
+    "id": "3180",
     "title": "Apartment",
     "address": "Melati Apartment, Lebuh Bukit Kecil 3, Taman Sri Nibong, 11900 Bayan Lepas, Penang",
     "postcode": "11900",
@@ -54710,7 +55215,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3153",
+    "id": "3181",
     "title": "2 Storey Terrace House",
     "address": "No. 3, Sri Klebang E/11, Bandar Baru Sri Klebang, 31200 Chemor, Perak",
     "postcode": "31200",
@@ -54727,7 +55232,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3154",
+    "id": "3182",
     "title": "1 Storey Terrace House",
     "address": "No. 3, Lorong Trong Bakti 12, Taman Trong Bakti, 34800 Trong, Perak",
     "postcode": "34800",
@@ -54744,7 +55249,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3155",
+    "id": "3183",
     "title": "1 Storey Terrace House",
     "address": "No. 2, Jalan Mahkota Kampar 8, Taman Mahkota Kampar, 31900 Kampar, Perak",
     "postcode": "31900",
@@ -54761,7 +55266,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3156",
+    "id": "3184",
     "title": "1 Storey Terrace House",
     "address": "No. 20, Regat Menglembu Timur 11, Taman Menglembu Timur, 31450 Menglembu, Perak",
     "postcode": "31450",
@@ -54778,7 +55283,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3157",
+    "id": "3185",
     "title": "1 Storey Terrace House",
     "address": "No. 9, Lorong Seri Kijang 32, Taman Seri Kijang, 14000 Bukit Mertajam, Penang",
     "postcode": "14000",
@@ -54795,7 +55300,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3158",
+    "id": "3186",
     "title": "Apartment",
     "address": "Unit No. 46-17-18, Desa Green, Jalan Van Praagh, 11600 Jelutong, Penang",
     "postcode": "11600",
@@ -54812,7 +55317,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3159",
+    "id": "3187",
     "title": "Apartment",
     "address": "Unit No. 86-4-13, Block 86, Persiaran Paya Terubong 2, Desa Indah, 11900 Bayan Lepas, Penang",
     "postcode": "11900",
@@ -54829,7 +55334,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3160",
+    "id": "3188",
     "title": "1 Storey Terrace House",
     "address": "No. 11, Lorong Bertam Indah 34, Taman Bertam Indah, 13200 Kepala Batas, Penang",
     "postcode": "13200",
@@ -54846,7 +55351,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3161",
+    "id": "3189",
     "title": "1 Storey Terrace House",
     "address": "No. 124, Jalan Kota Wira, Taman Kota Wira, Ulu Sepetang, 34010 Taiping, Perak",
     "postcode": "34010",
@@ -54863,7 +55368,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3162",
+    "id": "3190",
     "title": "1 Storey Terrace House",
     "address": "No. 28, Lintasan Taman Tasek 2, Taman Tasek, 31400 Ipoh, Perak",
     "postcode": "31400",
@@ -54880,7 +55385,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3163",
+    "id": "3191",
     "title": "2 Storey Terrace House",
     "address": "No. 43, Lintang PR1MA 24, Residensi PR1MA Bagan Serai, 34300 Bagan Serai, Perak",
     "postcode": "34300",
@@ -54897,7 +55402,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3164",
+    "id": "3192",
     "title": "Condominium",
     "address": "Unit No. 23A-12B, Pangsapuri Eco Bloom, Tingkat Eco Meadows 1, 14100 Simpang Ampat, Penang",
     "postcode": "14100",
@@ -54914,7 +55419,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3165",
+    "id": "3193",
     "title": "2 Storey Terrace House",
     "address": "No. 1204, Jalan PR1MA 2, PR1MA @ Bandar Baru Setia Awam Perdana, 32000 Sitiawan, Perak",
     "postcode": "32000",
@@ -54931,7 +55436,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3166",
+    "id": "3194",
     "title": "1 Storey Terrace House",
     "address": "Jalan Residen 4/10, Residen 4, Bandar Baru Setia Awan Perdana, 32000 Sitiawan, Perak",
     "postcode": "32000",
@@ -54948,7 +55453,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3167",
+    "id": "3195",
     "title": "1 Storey Terrace House",
     "address": "No. 1466, Jalan Residen 1/22, Bandar Baru Setia Awan Perdana, 32000 Sitiawan, Perak",
     "postcode": "32000",
@@ -54965,7 +55470,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3168",
+    "id": "3196",
     "title": "1 Storey Semi Detached House",
     "address": "No. 51, Jalan Berlian, Taman Berlian, Sungai Petani, Kedah",
     "postcode": "",
@@ -54982,7 +55487,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3169",
+    "id": "3197",
     "title": "1 Storey Terrace House",
     "address": "No. 340, Jalan Saujana Jaya, Taman Saujana Jaya, Assam Kumbang, 34000 Taiping, Perak",
     "postcode": "34000",
@@ -54999,7 +55504,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3170",
+    "id": "3198",
     "title": "2 Storey Terrace House",
     "address": "No. 41, Jalan Sena 2, Taman Sena, 06010 Changlun, Kedah",
     "postcode": "06010",
@@ -55016,7 +55521,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3171",
+    "id": "3199",
     "title": "1 Storey Terrace House",
     "address": "No. 492, Jalan Residen 4/10, Residen 4, Bandar Baru Setia Awan Perdana, 32000 Sitiawan, Perak",
     "postcode": "32000",
@@ -55033,7 +55538,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3172",
+    "id": "3200",
     "title": "1 Storey Terrace House",
     "address": "No. 1466, Jalan Residen 1/22, Residen 1, Bandar Baru Setia Awan Perdana, 32000 Sitiawan, Perak",
     "postcode": "32000",
@@ -55050,7 +55555,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3173",
+    "id": "3201",
     "title": "Town House (Upper Unit)",
     "address": "Unit No. 351B, Taman Kledang, 31100 Sungai Siput (U), Perak",
     "postcode": "31100",
@@ -55067,7 +55572,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3174",
+    "id": "3202",
     "title": "2 Storey Terrace House",
     "address": "House No. 69, Lorong Matahari 13, Taman Bunga Matahari, 32400, Ayer Tawar, Perak",
     "postcode": "32400",
@@ -55084,7 +55589,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3175",
+    "id": "3203",
     "title": "2 Storey Terrace House",
     "address": "No. 39, Laluan Prisma 3, Taman Pengkalan Prisma, 31550 Pusing, Perak",
     "postcode": "31550",
@@ -55101,7 +55606,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3176",
+    "id": "3204",
     "title": "1 Storey Terrace House",
     "address": "No. 4940, Lorong Inang 9/2, Taman Ria Jaya, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -55118,7 +55623,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3177",
+    "id": "3205",
     "title": "Detached House",
     "address": "No. 168, Kampung Tradisi Lembah Keriang, 06010 Changlun, Kedah",
     "postcode": "06010",
@@ -55135,7 +55640,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3178",
+    "id": "3206",
     "title": "Terrace House",
     "address": "No. 30, Jalan Semarak Utama, Taman Semarak, Bukit Jenun, 06700 Pendang, Kedah",
     "postcode": "06700",
@@ -55152,7 +55657,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3179",
+    "id": "3207",
     "title": "1 Storey Terrace House",
     "address": "No. A-87, Jalan Kota Sarang Semut 10, Taman Kota Sarang Semut 2, 06650 Alor Setar, Kedah",
     "postcode": "06650",
@@ -55169,7 +55674,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3180",
+    "id": "3208",
     "title": "2 Storey Cluster Terrace House",
     "address": "Hala Meru Damai 11, Halaman Meru Damai, 30020 Ipoh, Perak",
     "postcode": "30020",
@@ -55186,7 +55691,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3181",
+    "id": "3209",
     "title": "1 Storey Terrace House",
     "address": "Persiaran Hulu Bercham 6, Bandar Baru Putra, 31400 Ipoh, Perak",
     "postcode": "31400",
@@ -55203,7 +55708,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3182",
+    "id": "3210",
     "title": "Terrace House",
     "address": "Jalan Tawas Baru 2, Taman Tasek Damai, 30010 Ipoh, Perak",
     "postcode": "30010",
@@ -55220,7 +55725,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3183",
+    "id": "3211",
     "title": "Condominium",
     "address": "Unit No. B-6-2, Kondominium Kelab Golf, Jalan Kelab Golf, 30350 Ipoh, Perak",
     "postcode": "30350",
@@ -55237,7 +55742,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3184",
+    "id": "3212",
     "title": "Flat",
     "address": "Unit No. 22B, Tingkat 2, Jalan Iskandar, Taman Pelangi, 31900 Kampar, Perak",
     "postcode": "31900",
@@ -55254,7 +55759,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3185",
+    "id": "3213",
     "title": "2 Storey Terrace House",
     "address": "No.64, Jalan Degong, Taman Indah, 31900 Kampar, Perak",
     "postcode": "31900",
@@ -55271,7 +55776,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3186",
+    "id": "3214",
     "title": "2 Storey Terrace House",
     "address": "No. 27, Jalan Lahat Mines 11, Bandar Lahat Mines, 31500 Lahat, Perak",
     "postcode": "31500",
@@ -55288,7 +55793,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3187",
+    "id": "3215",
     "title": "2 Storey Shop House",
     "address": "Unit No. 11 & 11A, Jalan PP 6, Bandar Universiti Seri Iskandar, 32610 Seri Iskandar, Perak",
     "postcode": "32610",
@@ -55305,7 +55810,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3188",
+    "id": "3216",
     "title": "2 Storey Detached House",
     "address": "Lorong Teknik, Batu 2, Jalan Sungai Korok, 05400 Alor Setar, Kedah",
     "postcode": "05400",
@@ -55322,7 +55827,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3189",
+    "id": "3217",
     "title": "Town House",
     "address": "Blok 1, Aras 3, Persiaran Residensi, Bandar Agacia (The Residence @ Kampar), 31910 Kampar, Perak",
     "postcode": "31910",
@@ -55339,7 +55844,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3190",
+    "id": "3218",
     "title": "1 Storey Terrace House",
     "address": "Jalan 2, Taman Bidor Jaya, 35500 Bidor, Perak",
     "postcode": "35500",
@@ -55356,7 +55861,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3191",
+    "id": "3219",
     "title": "Terrace House",
     "address": "Lorong 3, Taman Desa Bernam Indah, Fasa 2, 36400 Hutan Melintang, Perak",
     "postcode": "36400",
@@ -55373,7 +55878,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3192",
+    "id": "3220",
     "title": "Terrace House",
     "address": "Persiaran Tasik Saujana 16, Pinggiran Tasik Saujana, 31100 Sungai Siput (U), Perak",
     "postcode": "31100",
@@ -55390,7 +55895,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3193",
+    "id": "3221",
     "title": "Terrace House",
     "address": "Lorong Lagenda 79, Seksyen 3, Bandar Lagenda Teluk Intan, 36000 Teluk Intan, Perak",
     "postcode": "36000",
@@ -55407,7 +55912,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3194",
+    "id": "3222",
     "title": "Apartment",
     "address": "Unit No. B-2-27, Pangsapuri Desa Alpine, Persiaran Lagun Sunway, Bandar Sunway, 31150 Ulu Kinta, Perak",
     "postcode": "31150",
@@ -55424,7 +55929,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3195",
+    "id": "3223",
     "title": "Condominium",
     "address": "Unit No. 5-02-B, Block B, Kondominium Mutiara, Jalan Perda Barat, Bandar Perda, 14000 Bukit Mertajam, Penang",
     "postcode": "14000",
@@ -55441,7 +55946,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3196",
+    "id": "3224",
     "title": "1 Storey Terrace House",
     "address": "No. 66, Persiaran Hulu Bercham 6, Bandar Baru Putra, 31400 Ipoh, Perak",
     "postcode": "31400",
@@ -55458,7 +55963,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3197",
+    "id": "3225",
     "title": "1 Storey Terrace House",
     "address": "No. 56, Jalan Tawas Baru 2, Taman Tasek Damai, 30010 Ipoh, Perak",
     "postcode": "30010",
@@ -55475,7 +55980,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3198",
+    "id": "3226",
     "title": "1 Storey Terrace House",
     "address": "No. 11, Persiaran Tasik Saujana 16, Pinggiran Tasik Saujana, 31100 Sungai Siput (U), Perak",
     "postcode": "31100",
@@ -55492,7 +55997,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3199",
+    "id": "3227",
     "title": "1 Storey Terrace House",
     "address": "No. 14, Lorong Lagenda 79, Seksyen 3, Bandar Lagenda Teluk Intan, 36000 Teluk Intan, Perak",
     "postcode": "36000",
@@ -55509,7 +56014,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3200",
+    "id": "3228",
     "title": "3 Storey Terrace Shop",
     "address": "No. 65, Taman Setia, 32000 Sitiawan, Perak",
     "postcode": "32000",
@@ -55526,7 +56031,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3201",
+    "id": "3229",
     "title": "1 Storey Terrace House",
     "address": "No. 4, Laluan Wawasan 8, Taman Tronoh Wawasan, 31750 Tronoh, Perak",
     "postcode": "31750",
@@ -55543,7 +56048,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3202",
+    "id": "3230",
     "title": "2 Storey Terrace House",
     "address": "No. 39, Chemor Impian 7, Bandar Baru Sri Klebang, 31200 Chemor, Perak",
     "postcode": "31200",
@@ -55560,7 +56065,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3203",
+    "id": "3231",
     "title": "1 Storey Terrace House",
     "address": "No. 6, Laluan Wawasan 4, Taman Tronoh Wawasan, 31750 Tronoh, Perak",
     "postcode": "31750",
@@ -55577,7 +56082,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3204",
+    "id": "3232",
     "title": "1 Storey Bungalow House",
     "address": "Lot. 60223, Lorong Zambrut, Kampung Dato Ahmad Said, 30020 Ipoh, Perak",
     "postcode": "60223",
@@ -55594,7 +56099,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3205",
+    "id": "3233",
     "title": "2 Storey Terrace House",
     "address": "No. 16, Jalan Metro 4, Metro Pengkalan, 31550 Pusing, Perak",
     "postcode": "31550",
@@ -55611,7 +56116,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3206",
+    "id": "3234",
     "title": "1 Storey Terrace House",
     "address": "No. 31, Jalan Mahkota Kampar 8, Taman Mahkota Kampar, 31900 Kampar, Perak",
     "postcode": "31900",
@@ -55628,7 +56133,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3207",
+    "id": "3235",
     "title": "1 Storey Terrace House",
     "address": "No. 634, Jalan Bidor Bistari 20, Taman Bidor Bistari, 35500 Bidor, Perak",
     "postcode": "35500",
@@ -55645,7 +56150,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3208",
+    "id": "3236",
     "title": "1 Storey Terrace House",
     "address": "No. 623, Jalan Lagenda 14, Residensi Lagenda Tropika, 35350 Temoh, Perak",
     "postcode": "35350",
@@ -55662,7 +56167,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3209",
+    "id": "3237",
     "title": "1 Storey Terrace House",
     "address": "No. 66, Laluan Hulu Bercham 8, Bandar Baru Putra, 31400 Ipoh, Perak",
     "postcode": "31400",
@@ -55679,7 +56184,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3210",
+    "id": "3238",
     "title": "1 Storey Terrace House",
     "address": "Jalan Tapah Jaya 2, Taman Tapah Jaya, 35000 Tapah, Perak",
     "postcode": "35000",
@@ -55696,7 +56201,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3211",
+    "id": "3239",
     "title": "2 Storey Terrace House",
     "address": "Jalan Taman Meru 9, Taman Meru 2B, 30020 Ipoh, Perak",
     "postcode": "30020",
@@ -55713,7 +56218,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3212",
+    "id": "3240",
     "title": "1 Storey Cluster Semi Detached House",
     "address": "No. 160, Persiaran Presint 1/3, Presint 1, Bandar Baru Segari, 32200 Lumut, Perak",
     "postcode": "32200",
@@ -55730,7 +56235,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3213",
+    "id": "3241",
     "title": "1 Storey Terrace House",
     "address": "Jalan Chepor Perdana 7, Bandar Baru Chepor, 31200 Chemor, Perak",
     "postcode": "31200",
@@ -55747,7 +56252,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3214",
+    "id": "3242",
     "title": "1 Storey Terrace House",
     "address": "No. 197-K21, Persiaran Muhibbah 10, Kampung Muhibbah Fasa 1, 31100 Sungai Siput, Perak",
     "postcode": "31100",
@@ -55764,7 +56269,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3215",
+    "id": "3243",
     "title": "2 Storey Terrace House",
     "address": "No. 20, Laluan Bercham Utara 15, Taman Utama, 31400 Ipoh, Perak",
     "postcode": "31400",
@@ -55781,7 +56286,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3216",
+    "id": "3244",
     "title": "2 Storey Terrace House",
     "address": "No. 17, Jalan Taman Meru 9, Taman Meru 2B, 30020 Ipoh, Perak",
     "postcode": "30020",
@@ -55798,7 +56303,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3217",
+    "id": "3245",
     "title": "1 Storey Terrace House",
     "address": "No. 18, Jalan Bandar Universiti 34, Bandar Universiti, 32610 Seri Iskandar, Perak",
     "postcode": "32610",
@@ -55815,7 +56320,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3218",
+    "id": "3246",
     "title": "1 Storey Terrace House",
     "address": "No. 769, Taman Kledang, 31100 Sungai Siput (U), Perak",
     "postcode": "31100",
@@ -55832,7 +56337,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3219",
+    "id": "3247",
     "title": "1 Storey Semi Detached House",
     "address": "No. 72, Jalan Jalai Jaya, Taman Jalai Jaya, 06200 Kepala Batas, Kedah",
     "postcode": "06200",
@@ -55849,7 +56354,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3220",
+    "id": "3248",
     "title": "1 Storey Terrace House",
     "address": "No. 30, Lorong 6/SS2, Taman Tasek Mutiara, 14120 Simpang Ampat, Penang",
     "postcode": "14120",
@@ -55866,7 +56371,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3221",
+    "id": "3249",
     "title": "Town House",
     "address": "Unit No. E-1-24, Lorong Indera Putera 10, Kondominium Villa Putera, 13200 Kepala Batas, Penang",
     "postcode": "13200",
@@ -55883,7 +56388,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3222",
+    "id": "3250",
     "title": "1 Storey Semi Detached House",
     "address": "No. A 169, Jalan Bahtera 4, Taman Bahtera, 06600, Kuala Kedah, Kedah",
     "postcode": "06600",
@@ -55900,7 +56405,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3223",
+    "id": "3251",
     "title": "3 Storey Terrace House",
     "address": "Jalan Putra Berlian 13A, Kampar Putra, 31900 Kampar, Perak",
     "postcode": "31900",
@@ -55917,7 +56422,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3224",
+    "id": "3252",
     "title": "1 Storey Terrace House",
     "address": "Jalan Desa Jaya II, Taman Desa Jaya II, 34600 Kamunting, Perak",
     "postcode": "34600",
@@ -55934,7 +56439,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3225",
+    "id": "3253",
     "title": "3 Storey Terrace House",
     "address": "No. 19, Jalan Putra Berlian 13A, Kampar Putra, 31900 Kampar, Perak",
     "postcode": "31900",
@@ -55951,7 +56456,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3226",
+    "id": "3254",
     "title": "1 Storey Terrace House",
     "address": "No. 22, Jalan Mahkota Kampar 8, Taman Mahkota Kampar, 31900 Kampar, Perak",
     "postcode": "31900",
@@ -55968,7 +56473,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3227",
+    "id": "3255",
     "title": "1 Storey Terrace House",
     "address": "No. 31, Jalan Desa Jaya II, Taman Desa Jaya II, 34600 Kamunting, Perak",
     "postcode": "34600",
@@ -55985,7 +56490,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3228",
+    "id": "3256",
     "title": "1 Storey Terrace House",
     "address": "No. 478, Lorong Putih 1/1, Taman Rakyat, Mergong, 05150, Alor Setar, Kedah",
     "postcode": "05150",
@@ -56002,7 +56507,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3229",
+    "id": "3257",
     "title": "1 Storey Shop",
     "address": "No. 32, Jalan Tunku Yaakub (Pekan Cina), 05000 Alor Setar, Kedah",
     "postcode": "05000",
@@ -56019,7 +56524,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3230",
+    "id": "3258",
     "title": "3 Storey Shop Office",
     "address": "No. 64, Kompleks Perniagaan Sultan Abdul Hamid, 05050 Alor Setar, Kedah",
     "postcode": "05050",
@@ -56036,7 +56541,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3231",
+    "id": "3259",
     "title": "3 Storey Shop Office",
     "address": "No. 65, Kompleks Perniagaan Sultan Abdul Hamid, 05050 Alor Setar, Kedah",
     "postcode": "05050",
@@ -56053,7 +56558,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3232",
+    "id": "3260",
     "title": "1 Storey Terrace House",
     "address": "Lorong Cermai 8/3, Taman Putra Jaya, Off Jalan Tanjung Bendahara, 05300 Alor Setar, Kedah",
     "postcode": "05300",
@@ -56070,7 +56575,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3233",
+    "id": "3261",
     "title": "Flat",
     "address": "Jalan Bagan 21, Taman Bagan, 13400 Butterworth, Penang",
     "postcode": "13400",
@@ -56087,7 +56592,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3234",
+    "id": "3262",
     "title": "Flat",
     "address": "Unit No. 2-1-07, Jalan Bagan 21, Taman Bagan, 13400 Butterworth, Penang",
     "postcode": "13400",
@@ -56104,7 +56609,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3235",
+    "id": "3263",
     "title": "2 Storey Shop Office",
     "address": "No. 58, Kuala Jalan Bahru, 11000 Balik Pulau, Penang",
     "postcode": "11000",
@@ -56121,7 +56626,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3236",
+    "id": "3264",
     "title": "Apartment",
     "address": "Blok D, Aprt.Permata, Jalan Perda Utama, Bandar Perda, 14000 Bukit Mertajam, Penang",
     "postcode": "14000",
@@ -56138,7 +56643,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3237",
+    "id": "3265",
     "title": "Terrace House",
     "address": "Jalan Putra Pertama 3, Taman Putra Pertama, 31400 Ipoh, Perak",
     "postcode": "31400",
@@ -56155,7 +56660,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3238",
+    "id": "3266",
     "title": "1 Storey Cluster Semi Detached House",
     "address": "No. 494, Jalan Residen 7/7, Residen 7, Bandar Baru Setia Awan Perdana, 32000, Sitiawan, Perak",
     "postcode": "32000",
@@ -56172,7 +56677,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3239",
+    "id": "3267",
     "title": "1 Storey Terrace House",
     "address": "No. 41, Lorong Lekir Indah 3, Taman Lekir Indah, 32000 Sitiawan, Perak",
     "postcode": "32000",
@@ -56189,7 +56694,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3240",
+    "id": "3268",
     "title": "1 Storey Terrace House",
     "address": "No. 210, Lorong Cermai 8/3, Taman Putra Jaya, Off Jalan Tanjung Bendahara, 05300 Alor Setar, Kedah",
     "postcode": "05300",
@@ -56206,7 +56711,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3241",
+    "id": "3269",
     "title": "Flat",
     "address": "Unit No. 4-07, Blok D, Apartment Permata, Jalan Perda Utama, Bandar Perda, 14000 Bukit Mertajam, Penang",
     "postcode": "14000",
@@ -56223,7 +56728,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3242",
+    "id": "3270",
     "title": "Apartment",
     "address": "Unit No. 89-1-2, Taman Tanjong Bungah, 11200 Tanjong Bungah, Penang",
     "postcode": "11200",
@@ -56240,7 +56745,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3243",
+    "id": "3271",
     "title": "2 Storey Semi Detached Cluster House",
     "address": "No. 21, Lorong Desa Impian 14, Desa Impian, 14000 Bukit Mertajam, Penang",
     "postcode": "14000",
@@ -56257,7 +56762,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3244",
+    "id": "3272",
     "title": "Apartment",
     "address": "Unit No. M03-1, Jalan Helang, 11700 Glugor, Penang",
     "postcode": "11700",
@@ -56274,7 +56779,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3245",
+    "id": "3273",
     "title": "Flat",
     "address": "Unit No. 6-4-06, Villa Sri Kenanga, Jalan Batu Uban 2, 11700 Glugor, Penang",
     "postcode": "11700",
@@ -56291,7 +56796,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3246",
+    "id": "3274",
     "title": "2 Storey Semi Detached House",
     "address": "No. 19, Jalan Sungai Air Putih 2/2, Bandar Botanica CT, 11000 Balik Pulau, Penang",
     "postcode": "11000",
@@ -56308,7 +56813,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3247",
+    "id": "3275",
     "title": "2 Storey Terrace House",
     "address": "No. 70, Lorong Bukit Juru 2, Taman Bukit Juru, 14100 Simpang Ampat, Penang",
     "postcode": "14100",
@@ -56325,7 +56830,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3248",
+    "id": "3276",
     "title": "1 Storey Terrace House",
     "address": "No. 21, Lorong Bistari 3, Taman Bistari, 14300 Nibong Tebal, Penang",
     "postcode": "14300",
@@ -56342,7 +56847,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3249",
+    "id": "3277",
     "title": "1 Storey Terrace House",
     "address": "Persiaran Hulu Bercham 1, Bandar Baru Putra, 31400 Ipoh, Perak",
     "postcode": "31400",
@@ -56359,7 +56864,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3250",
+    "id": "3278",
     "title": "1 Storey Terrace House",
     "address": "No. 7, Chemor Ria 7, Taman Chemor Ria, 31200 Chemor, Perak",
     "postcode": "31200",
@@ -56376,7 +56881,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3251",
+    "id": "3279",
     "title": "1.5 Storey Terrace House",
     "address": "No. 113, Taman Bukit Maju, 32200 Lumut, Perak",
     "postcode": "32200",
@@ -56393,7 +56898,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3252",
+    "id": "3280",
     "title": "1 Storey Terrace House",
     "address": "No. 272, Laluan Kledang 1/7, Taman Kledang, 31100 Sungai Siput, Perak",
     "postcode": "31100",
@@ -56410,7 +56915,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3253",
+    "id": "3281",
     "title": "2 Storey Terrace Shop Office",
     "address": "No. 36, Jalan Permatang Kling, Taman Fajar, 14300 Nibong Tebal, Penang",
     "postcode": "14300",
@@ -56427,7 +56932,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3254",
+    "id": "3282",
     "title": "Flat",
     "address": "Unit No. 1-2-3, Jalan Sempadan, 11400, Georgetown, Penang",
     "postcode": "11400",
@@ -56444,7 +56949,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3255",
+    "id": "3283",
     "title": "2 Storey Terrace House",
     "address": "No. 93, Jalan Tawas Mewah 8, Taman Tawas Mewah, 30010 Ipoh, Perak",
     "postcode": "30010",
@@ -56461,7 +56966,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3256",
+    "id": "3284",
     "title": "2 Storey Terrace House",
     "address": "No. 2, Lorong Kijang Indah 1, Taman Kijang Indah, 14000 Bukit Mertajam, Penang",
     "postcode": "14000",
@@ -56478,7 +56983,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3257",
+    "id": "3285",
     "title": "Flat",
     "address": "Unit No. 3-16-16, Desa Ixora, Solok Angsana, 11500 Ayer Itam, Penang",
     "postcode": "11500",
@@ -56495,7 +57000,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3258",
+    "id": "3286",
     "title": "1 Storey Terrace House",
     "address": "Jalan Aman Damai 2/5, Taman Aman Damai II, Lekir, 32000 Sitiawan, Perak",
     "postcode": "32000",
@@ -56512,7 +57017,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3259",
+    "id": "3287",
     "title": "3 Storey Terrace Shop Office",
     "address": "No. 57, Disney Avenue, Bandar Agacia, 31910 Kampar, Perak",
     "postcode": "31910",
@@ -56529,7 +57034,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3260",
+    "id": "3288",
     "title": "2 Storey Terrace House",
     "address": "No. 2, Lorong Saujana 3, Taman Saujana Bakti, 36000 Teluk Intan, Perak",
     "postcode": "36000",
@@ -56546,7 +57051,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3261",
+    "id": "3289",
     "title": "Flat",
     "address": "Desa Ixora, Solok Angsana, 11500 Ayer Itam, Penang",
     "postcode": "11500",
@@ -56563,7 +57068,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3262",
+    "id": "3290",
     "title": "1 Storey Terrace House",
     "address": "No. 113, Persiaran Raia Utama, Taman Raia Utama, 31600 Gopeng, Perak",
     "postcode": "31600",
@@ -56580,7 +57085,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3263",
+    "id": "3291",
     "title": "3 Storey Terrace House",
     "address": "No. 36, Jalan Putra Berlian 15, Kampar Putra, 31900 Kampar, Perak",
     "postcode": "31900",
@@ -56597,7 +57102,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3264",
+    "id": "3292",
     "title": "1 Storey Terrace House",
     "address": "No. 31, Laluan Klebang Restu 6, Medan Klebang Restu, 31200 Chemor, Perak",
     "postcode": "31200",
@@ -56614,7 +57119,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3265",
+    "id": "3293",
     "title": "1 Storey Terrace House",
     "address": "Lorong Kemiri 3, Taman Kemiri, 31100 Sungai Siput (U), Perak",
     "postcode": "31100",
@@ -56631,7 +57136,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3266",
+    "id": "3294",
     "title": "2 Storey Terrace House",
     "address": "No. 27, Lintasan Pegoh 4, Medan Pengkalan Mutiara, 31650 Ipoh, Perak",
     "postcode": "31650",
@@ -56648,7 +57153,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3267",
+    "id": "3295",
     "title": "1 Storey Semi Detached House",
     "address": "No. 199, Jalan Bukit Puteri 2/6, Bandar Puteri Jaya, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -56665,7 +57170,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3268",
+    "id": "3296",
     "title": "1 Storey Terrace House",
     "address": "Jalan Tropika 7, Residensi Lagenda Tropika, 35350 Temoh, Perak",
     "postcode": "35350",
@@ -56682,7 +57187,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3269",
+    "id": "3297",
     "title": "2 Storey Terrace House",
     "address": "Lorong Perdana 2/12, Bandar Perdana, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -56699,7 +57204,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3270",
+    "id": "3298",
     "title": "1 Storey Terrace House",
     "address": "Taman Cicely, 36000 Teluk Intan, Perak",
     "postcode": "36000",
@@ -56716,7 +57221,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3271",
+    "id": "3299",
     "title": "1 Storey Terrace House",
     "address": "Lebuh Rapat Baru 5, Taman Song Choon, 31350 Ipoh, Perak",
     "postcode": "31350",
@@ -56733,7 +57238,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3272",
+    "id": "3300",
     "title": "1 Storey Terrace House",
     "address": "No. 417, Jalan Bandar Puteri Jaya 2/12, Bandar Puteri Jaya, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -56750,7 +57255,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3273",
+    "id": "3301",
     "title": "1 Storey Semi Detached House",
     "address": "No. 396, Jalan SP Heights 10, SP Heights, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -56767,7 +57272,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3274",
+    "id": "3302",
     "title": "Terrace House",
     "address": "No. 54, Lorong KTC 1/21, Kulim Techno-City, Kulim Hi-Tech Park, 09090 Kulim, Kedah",
     "postcode": "09090",
@@ -56784,7 +57289,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3275",
+    "id": "3303",
     "title": "1 Storey Terrace House",
     "address": "No. 1, Lorong Jati 89-D, Taman Bandar Baru, 08100 Sungai Lalang, Kedah",
     "postcode": "08100",
@@ -56801,7 +57306,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3276",
+    "id": "3304",
     "title": "1 Storey Semi Detached House",
     "address": "Jalan Bukit Puteri 2/6, Bandar Puteri Jaya, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -56818,7 +57323,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3277",
+    "id": "3305",
     "title": "1 Storey Terrace House",
     "address": "Jalan Bandar Puteri Jaya 2/12, Bandar Puteri Jaya, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -56835,7 +57340,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3278",
+    "id": "3306",
     "title": "2 Storey Terrace House",
     "address": "No. 82, Jalan Mahsuri 11, Taman Mahsuri Jaya, 31900 Kampar, Perak",
     "postcode": "31900",
@@ -56852,7 +57357,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3279",
+    "id": "3307",
     "title": "1 Storey Terrace House",
     "address": "No. 196, Jalan Lestari 12, Lestari IUS, 32610 Seri Iskandar, Perak",
     "postcode": "32610",
@@ -56869,7 +57374,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3280",
+    "id": "3308",
     "title": "2 Storey Terrace House",
     "address": "No. 11, Lahat Sri Wang 21, Desa Lahat Sri Wang, 31500 Lahat, Perak",
     "postcode": "31500",
@@ -56886,7 +57391,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3281",
+    "id": "3309",
     "title": "2 Storey Terrace House",
     "address": "Hala Kledang Emas 3, Taman Kledang Emas, 30100 Ipoh, Perak",
     "postcode": "30100",
@@ -56903,7 +57408,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3282",
+    "id": "3310",
     "title": "1 Storey Terrace House",
     "address": "No. 16, Jalan Kinta Baru 4, Taman Kinta Baru, 31600 Gopeng, Perak",
     "postcode": "31600",
@@ -56920,7 +57425,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3283",
+    "id": "3311",
     "title": "2 Storey Terrace House",
     "address": "No. 33, Lorong Desa Jaya 2, Taman Desa Jaya, 32400 Ayer Tawar, Perak",
     "postcode": "32400",
@@ -56937,7 +57442,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3284",
+    "id": "3312",
     "title": "1 Storey Terrace House",
     "address": "No. 2, Jalan Perdana 3/6, Taman Serai Perdana, 34300 Bagan Serai, Perak",
     "postcode": "34300",
@@ -56954,7 +57459,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3285",
+    "id": "3313",
     "title": "1 Storey Terrace House",
     "address": "No. 902, Laluan Kledang 4/1, Taman Kledang, 31100 Sungai Siput (U), Perak",
     "postcode": "31100",
@@ -56971,7 +57476,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3286",
+    "id": "3314",
     "title": "Flat",
     "address": "Unit No. 09-01, Block C, Pangsa Ria, Lebuh Kampung Benggali, 12200 Butterworth, Penang",
     "postcode": "12200",
@@ -56988,7 +57493,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3287",
+    "id": "3315",
     "title": "Flat",
     "address": "Unit No. 25-12-12, Taman Seri Damai, Lintang Batu Lanchang, 11600 Jelutong, Penang",
     "postcode": "11600",
@@ -57005,7 +57510,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3288",
+    "id": "3316",
     "title": "Condominium",
     "address": "Unit No. A-7-12A, Taman Casa Utopia, Lorong Sungai Dua Utama 34, 13800 Butterworth, Penang",
     "postcode": "13800",
@@ -57022,7 +57527,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3289",
+    "id": "3317",
     "title": "2 Storey Terrace House",
     "address": "Jalan Yarra 7/7, Bandar Puteri Jaya, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -57039,7 +57544,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3290",
+    "id": "3318",
     "title": "Apartment",
     "address": "Jalan Batu Uban, Mukim 13, 11700 Gelugor, Penang",
     "postcode": "11700",
@@ -57056,7 +57561,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3291",
+    "id": "3319",
     "title": "Flat",
     "address": "Unit No. 7D-10-02, Lebuhraya Thean Tek, Bandar Baru Ayer Itam-Desa Intan, 11500 Ayer Itam, Penang",
     "postcode": "11500",
@@ -57073,7 +57578,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3292",
+    "id": "3320",
     "title": "1 Storey Terrace House",
     "address": "No. 2, Lorong Bentara 28, Bertam Perdana 3, 13200 Kepala Batas, Penang",
     "postcode": "13200",
@@ -57090,7 +57595,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3293",
+    "id": "3321",
     "title": "Flat",
     "address": "Unit No. 10-14-10, Jalan Sungai Satu, Taman Pinang Emas, 11100 Batu Ferringhi, Penang",
     "postcode": "11100",
@@ -57107,7 +57612,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3294",
+    "id": "3322",
     "title": "2 Storey Terrace House",
     "address": "No. 39, Lorong Tasek Gelugor Utama 3/8, Taman Tasek Gelugor Utama, 13300 Tasek Gelugor, Penang",
     "postcode": "13300",
@@ -57124,7 +57629,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3295",
+    "id": "3323",
     "title": "Apartment",
     "address": "Unit No. 4-03, Block B, Pangsapuri Bagan Sena, Jalan Bagan Sena, 12100 Butterworth, Penang",
     "postcode": "12100",
@@ -57141,7 +57646,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3296",
+    "id": "3324",
     "title": "1 Storey Terrace House",
     "address": "Lorong Jati 2A, Taman Bandar Baru, 08100 Sungai Lalang, Kedah",
     "postcode": "08100",
@@ -57158,7 +57663,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3297",
+    "id": "3325",
     "title": "1 Storey Terrace House",
     "address": "Jalan Yarra 5/11, Bandar Puteri Jaya, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -57175,7 +57680,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3298",
+    "id": "3326",
     "title": "2 Storey Semi Detached House",
     "address": "Lorong 1/SS9, Bandar Tasek Mutiara, 14120 Simpang Ampat, Penang",
     "postcode": "14120",
@@ -57192,7 +57697,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3299",
+    "id": "3327",
     "title": "2 Storey Terrace House",
     "address": "Jalan PR1MA Tapah 10, Residensi PR1MA Tapah, 35000 Tapah, Perak",
     "postcode": "35000",
@@ -57209,7 +57714,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3300",
+    "id": "3328",
     "title": "Terrace House",
     "address": "Jalan KPK 9, Kediaman Prima Kampar, 31900, Perak",
     "postcode": "31900",
@@ -57226,7 +57731,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3301",
+    "id": "3329",
     "title": "Apartment",
     "address": "Unit No. 14-09, Jalan Assumption, Park View Tower, 12100 Butterworth, Penang",
     "postcode": "12100",
@@ -57243,7 +57748,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3302",
+    "id": "3330",
     "title": "Apartment",
     "address": "Unit No. 28C-4-3, Jalan Pantai Miami, Pantai Miami, 11100 Batu Ferringgi, Penang",
     "postcode": "11100",
@@ -57260,7 +57765,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3303",
+    "id": "3331",
     "title": "Apartment",
     "address": "Unit No. 61-11-13A, Tingkat Paya Terubong 4, Paya Terubong, 11060, Penang",
     "postcode": "11060",
@@ -57277,7 +57782,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3304",
+    "id": "3332",
     "title": "Apartment",
     "address": "Unit No. 88-5-5, Puncak Erskine, Jalan Fettes, 10470 Tanjung Tokong, Penang",
     "postcode": "10470",
@@ -57294,7 +57799,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3305",
+    "id": "3333",
     "title": "2 Storey Terrace House",
     "address": "No. 12, Jalan Villa Mutiara Indah 3, Taman Villa Mutiara Indah, 14120, Simpang Ampat, Penang",
     "postcode": "14120",
@@ -57311,7 +57816,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3306",
+    "id": "3334",
     "title": "Condominium",
     "address": "Unit No. 10B-1-1, Pearl View Condominium, Jalan Bunga Pudak, 11200 Tanjung Bungah, Penang",
     "postcode": "11200",
@@ -57328,7 +57833,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3307",
+    "id": "3335",
     "title": "2 Storey Semi Detached House",
     "address": "No. 54, Jalan Syabil Kathigasu, Arena Kepayang Putra, 31400 Ipoh, Perak",
     "postcode": "31400",
@@ -57345,7 +57850,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3308",
+    "id": "3336",
     "title": "1 Storey Terrace House",
     "address": "No. 27, Lorong Jati 2A, Taman Bandar Baru, 08100 Sungai Lalang, Kedah",
     "postcode": "08100",
@@ -57362,7 +57867,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3309",
+    "id": "3337",
     "title": "1 Storey Terrace House",
     "address": "No. 471A, Lorong Astana 17/2, Bandar Seri Astana, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -57379,7 +57884,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3310",
+    "id": "3338",
     "title": "Terrace House",
     "address": "No. 307A, Lorong Astana 11/2, Bandar Seri Astana, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -57396,7 +57901,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3311",
+    "id": "3339",
     "title": "1 Storey Terrace House",
     "address": "No. 1008, Lorong Ria 6/6, Taman Ria III, 09400 Padang Serai, Kedah",
     "postcode": "09400",
@@ -57413,7 +57918,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3312",
+    "id": "3340",
     "title": "1 Storey Terrace House",
     "address": "No. 118, Lorong Teja 6/3, Bandar Perdana, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -57430,7 +57935,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3313",
+    "id": "3341",
     "title": "2 Storey Terrace House",
     "address": "No. 22, Lengkok Idaman 4, Taman Idaman, 14100 Simpang Ampat, Penang",
     "postcode": "14100",
@@ -57447,7 +57952,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3314",
+    "id": "3342",
     "title": "1 Storey Cluster House",
     "address": "No. 259, Jalan Harmonis 9, Taman Harmonis, 32610 Seri Iskandar, Perak",
     "postcode": "32610",
@@ -57464,7 +57969,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3315",
+    "id": "3343",
     "title": "Condominium",
     "address": "Jalan Meru Idaman 1, Taman Meru Idaman, 30020 Ipoh, Perak",
     "postcode": "30020",
@@ -57481,7 +57986,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3316",
+    "id": "3344",
     "title": "3 Storey Shop Office with a mezzanine floor",
     "address": "No. 18, Laluan Sentral Intan, Pusat Komersial Sentral Intan, 36000, Teluk Intan, Perak",
     "postcode": "36000",
@@ -57498,7 +58003,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3317",
+    "id": "3345",
     "title": "2 Storey Terrace House",
     "address": "Lorong Amaryn 7, Bukit Banyan, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -57515,7 +58020,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3318",
+    "id": "3346",
     "title": "Apartment",
     "address": "Damiana Apartment, No. 1, Jalan Kempas 3, Proton City, 35900 Tanjung Malim, Perak",
     "postcode": "35900",
@@ -57532,7 +58037,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3319",
+    "id": "3347",
     "title": "2 Storey Terrace House",
     "address": "Lorong Sejati 2, Taman Melor Sejati, 36000 Teluk Intan, Perak",
     "postcode": "36000",
@@ -57549,7 +58054,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3320",
+    "id": "3348",
     "title": "1 Storey Terrace House",
     "address": "No. 81, Jalan Bougainvillea 7, Taman Kinding Flora, 31250 Tanjung Rambutan, Perak",
     "postcode": "31250",
@@ -57566,7 +58071,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3321",
+    "id": "3349",
     "title": "2 Storey Terrace House",
     "address": "Persiaran Venice Raya 8, Desa Manjung Raya, 32200 Lumut, Perak",
     "postcode": "32200",
@@ -57583,7 +58088,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3322",
+    "id": "3350",
     "title": "Terrace House",
     "address": "Jalan Delima 2, Taman Delima Guar Chempedak, 08800, Kedah",
     "postcode": "08800",
@@ -57600,7 +58105,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3323",
+    "id": "3351",
     "title": "2.5 Storey Terrace House",
     "address": "Persiaran Murni, Taman Desa Murni, Sungai Dua, 13800 Butterworth, Penang",
     "postcode": "13800",
@@ -57617,7 +58122,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3324",
+    "id": "3352",
     "title": "1 Storey Terrace House",
     "address": "Jalan Bayu Mutiara 1, Taman Bayu Mutiara, Pasir Panjang Laut, 32000 Sitiawan, Perak",
     "postcode": "32000",
@@ -57634,7 +58139,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3325",
+    "id": "3353",
     "title": "3 Storey Shop Office with a mezzanine floor",
     "address": "Laluan Sentral Intan, Pusat Komersial Sentral Intan, 36000, Teluk Intan, Perak",
     "postcode": "36000",
@@ -57651,7 +58156,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3326",
+    "id": "3354",
     "title": "Industrial Land",
     "address": "Lot 227261, Kawasan Perindustrian Changkat Larang, 31000 Batu Gajah, Perak",
     "postcode": "31000",
@@ -57668,7 +58173,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3327",
+    "id": "3355",
     "title": "Industrial Land",
     "address": "Lot 219539, Kawasan Perindustrian Changkat Larang, 31000 Batu Gajah, Perak",
     "postcode": "31000",
@@ -57685,7 +58190,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3328",
+    "id": "3356",
     "title": "Vacant Industrial land",
     "address": "Lot 302391, Kawasan Perindustrian Changkat Larang, 31000 Batu Gajah, Perak",
     "postcode": "31000",
@@ -57702,7 +58207,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3329",
+    "id": "3357",
     "title": "Industrial Land",
     "address": "Lot No. 201741, Kawasan Perindustrian Changkat Larang, 31000 Batu Gajah, Perak",
     "postcode": "31000",
@@ -57719,7 +58224,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3330",
+    "id": "3358",
     "title": "Vacant Land",
     "address": "Bukit Kinding, 31250, Perak",
     "postcode": "31250",
@@ -57736,7 +58241,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3331",
+    "id": "3359",
     "title": "Apartment",
     "address": "Unit No. 3A-11-02, Jalan Batu Uban, 11700 Gelugor, Penang",
     "postcode": "11700",
@@ -57753,7 +58258,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3332",
+    "id": "3360",
     "title": "1 Storey Terrace House",
     "address": "No. 367, Jalan RB 8, Residensi Bidoria, 35500 Bidor, Perak",
     "postcode": "35500",
@@ -57770,7 +58275,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3333",
+    "id": "3361",
     "title": "1 Storey Terrace House",
     "address": "No. 8, Hala Chepor 5, Taman Chepor Raya, 31200 Chemor, Perak",
     "postcode": "31200",
@@ -57787,7 +58292,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3334",
+    "id": "3362",
     "title": "1 Storey Terrace House",
     "address": "No. 40, Jalan Seri Wangsa 4, Taman Seri Wangsa, 31000 Batu Gajah, Perak",
     "postcode": "31000",
@@ -57804,7 +58309,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3335",
+    "id": "3363",
     "title": "1 Storey Terrace House",
     "address": "No. 51, Margosa B/3, Bandar Seri Botani, 31350 Ipoh, Perak",
     "postcode": "31350",
@@ -57821,7 +58326,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3336",
+    "id": "3364",
     "title": "2 Storey Terrace House",
     "address": "No. 41, Hala Taman Meru 15, Taman Meru 2B, 30020 Ipoh, Perak",
     "postcode": "30020",
@@ -57838,7 +58343,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3337",
+    "id": "3365",
     "title": "2 Storey Terrace House",
     "address": "No. 965, Jalan Saujana 2/5, Bandar Sp Saujana, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -57855,7 +58360,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3338",
+    "id": "3366",
     "title": "1 Storey Terrace House",
     "address": "No. 52C, Jalan Lembah Bujang 8/2, Taman Lembah Bujang, 08400 Merbok, Kedah",
     "postcode": "08400",
@@ -57872,7 +58377,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3339",
+    "id": "3367",
     "title": "2 Storey Terrace House",
     "address": "No. 219, Jalan Seri Bayu 2/9, Taman Seri Bayu, Sungai Lalang, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -57889,7 +58394,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3340",
+    "id": "3368",
     "title": "1 Storey Terrace House",
     "address": "No. 366, Lorong Kenari 2/2A, Taman Kenari, 09000 Kulim, Kedah",
     "postcode": "09000",
@@ -57906,7 +58411,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3341",
+    "id": "3369",
     "title": "2 Storey Terrace House",
     "address": "No. 519, Jalan Batik 1/2 A, Taman Batik, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -57923,7 +58428,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3342",
+    "id": "3370",
     "title": "2 Storey Terrace House",
     "address": "No. 12-A, Lorong BLM 5/2, Bandar Laguna Merbok, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -57940,7 +58445,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3343",
+    "id": "3371",
     "title": "1 Storey Terrace House",
     "address": "Jalan Yarra 5/11, Bandar Puteri Jaya, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -57957,7 +58462,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3344",
+    "id": "3372",
     "title": "1 Storey Terrace House",
     "address": "No. 15, Laluan Menglembu 3, Taman Menglembu Berlian, 31450 Menglembu, Perak",
     "postcode": "31450",
@@ -57974,7 +58479,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3345",
+    "id": "3373",
     "title": "2 Storey Shop House",
     "address": "No. 8, Hala Pegoh Aman 7, Taman Pegoh, 31500 Lahat, Perak",
     "postcode": "31500",
@@ -57991,7 +58496,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3346",
+    "id": "3374",
     "title": "1 Storey Terrace House",
     "address": "No. 620, Laluan Kledang 5/8, Taman Kledang, 31100 Sungai Siput (U), Perak",
     "postcode": "31100",
@@ -58008,7 +58513,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3347",
+    "id": "3375",
     "title": "Semi Detached House",
     "address": "No. 1, Jalan Wangsa Jaya 6, Taman Wangsa Jaya, 35900 Tanjong Malim, Perak",
     "postcode": "35900",
@@ -58025,7 +58530,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3348",
+    "id": "3376",
     "title": "Terrace House",
     "address": "No. A394, Jalan Sinar Mentari A18, Taman Sinar Mentari, 08100 Bedong, Kedah",
     "postcode": "08100",
@@ -58042,7 +58547,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3349",
+    "id": "3377",
     "title": "1 Storey Terrace House",
     "address": "Lorong Astana 9/2, Bandar Seri Astana, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -58059,7 +58564,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3350",
+    "id": "3378",
     "title": "Flat",
     "address": "Unit No. 1062-19-23, Jalan Paya Terubong, Mukim 13, 11060, Penang",
     "postcode": "11060",
@@ -58076,7 +58581,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3351",
+    "id": "3379",
     "title": "2 Storey Terrace House",
     "address": "No. 85, Persiaran Mayang Pasir, MK 12, Bandar Bayan Baru, 11950 Bayan Lepas, Penang",
     "postcode": "11950",
@@ -58093,7 +58598,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3352",
+    "id": "3380",
     "title": "2 Storey Terrace House",
     "address": "No. 5, Laluan Lapangan, Taman Sri Perkasa, 31650 Ipoh, Perak",
     "postcode": "31650",
@@ -58110,7 +58615,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3353",
+    "id": "3381",
     "title": "2 Storey Terrace House",
     "address": "Jalan Lakeview 37, Bandar Universiti, 32610 Seri Iskandar, Perak",
     "postcode": "32610",
@@ -58127,7 +58632,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3354",
+    "id": "3382",
     "title": "Semi Detached House",
     "address": "Lorong Eugenia 9, Bukit Banyan, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -58144,7 +58649,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3355",
+    "id": "3383",
     "title": "Apartment",
     "address": "Unit No. 35-03-03, Century Park, Persiaran Batu Uban, Mukim 13, 11700 Gelugor, Penang",
     "postcode": "11700",
@@ -58161,7 +58666,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3356",
+    "id": "3384",
     "title": "Apartment",
     "address": "Unit No. 5-17-02, Sri Ivori, Lengkok Angsana, Bandar Baru Air Itam, 11500 Ayer Itam, Penang",
     "postcode": "11500",
@@ -58178,7 +58683,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3357",
+    "id": "3385",
     "title": "Flat",
     "address": "Unit No. 1066-7-06, Green Garden, Jalan Paya Terubong, Mukim 13, 11060 Paya Terubong, Penang",
     "postcode": "11060",
@@ -58195,7 +58700,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3358",
+    "id": "3386",
     "title": "2 Storey Semi Detached House",
     "address": "No. 2, Lorong Batu Nilam 6, 11960 Batu Maung, Penang",
     "postcode": "11960",
@@ -58212,7 +58717,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3359",
+    "id": "3387",
     "title": "Flat",
     "address": "Unit No. 2-16-15, Pusat Bayan, Jalan Merbah, 11900, Bayan Lepas, Penang",
     "postcode": "11900",
@@ -58229,7 +58734,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3360",
+    "id": "3388",
     "title": "2 Storey Semi Detached House",
     "address": "No. 12A, Lorong Hijauan Valdor 35, Hijauan Valdor, 14200 Sungai Jawi, Penang",
     "postcode": "14200",
@@ -58246,7 +58751,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3361",
+    "id": "3389",
     "title": "2 Storey Terrace House",
     "address": "Lorong Bukit Panchor Indah 3, Taman Bukit Panchor, 14300 Nibong Tebal, Penang",
     "postcode": "14300",
@@ -58263,7 +58768,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3362",
+    "id": "3390",
     "title": "Apartment",
     "address": "Unit No. 7C-8-3, Pangsapuri Palm Court, Jalan Seri Tanjung Pinang, 10470 Tanjung Tokong, Penang",
     "postcode": "10470",
@@ -58280,7 +58785,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3363",
+    "id": "3391",
     "title": "Condominium",
     "address": "Jalan Meru Idaman 1, Taman Meru Idaman, 30020 Ipoh, Perak",
     "postcode": "30020",
@@ -58297,7 +58802,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3364",
+    "id": "3392",
     "title": "1 Storey Terrace House",
     "address": "No. 2018, Jalan Residen 1/18, Residen 1 Bandar Baru Setia Awan, 32000 Sitiawan, Perak",
     "postcode": "32000",
@@ -58314,7 +58819,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3365",
+    "id": "3393",
     "title": "1 Storey Terrace House",
     "address": "No. 5, Hala Bekor 1, Taman Pertama, 30100 Ipoh, Perak",
     "postcode": "30100",
@@ -58331,7 +58836,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3366",
+    "id": "3394",
     "title": "2 Storey Terrace House",
     "address": "No. 241, Jalan Seri Bayu 2/7, Taman Seri Bayu, Sungai Lalang, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -58348,7 +58853,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3367",
+    "id": "3395",
     "title": "1 Storey Terrace House",
     "address": "No. 453A, Lorong Astana 9/2, Bandar Seri Astana, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -58365,7 +58870,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3368",
+    "id": "3396",
     "title": "2 Storey Terrace House",
     "address": "No. 4, Lorong BLM 3/16, Bandar Laguna Merbok, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -58382,7 +58887,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3369",
+    "id": "3397",
     "title": "Flat",
     "address": "Unit No. 1066-10-38, Jalan Paya Terubong, Mukim 13, 11060, Paya Terubong, Penang",
     "postcode": "11060",
@@ -58399,7 +58904,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3370",
+    "id": "3398",
     "title": "Flat",
     "address": "Unit No. G-37, Blok B, Jalan Seruling Emas 1, Taman Seruling Emas, 14200 Sungai Jawi, Penang",
     "postcode": "14200",
@@ -58416,7 +58921,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3371",
+    "id": "3399",
     "title": "1 Storey Terrace House",
     "address": "No. 398, Lorong Tun Sambanthan 6, Taman Tun Sambanthan, 31100 Sungai Siput (U), Perak",
     "postcode": "31100",
@@ -58433,7 +58938,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3372",
+    "id": "3400",
     "title": "Flat",
     "address": "Unit No. 7A-12-10, Desa Intan, Lebuhraya Thean Teik, Bandar Baru Ayer Itam, 11500 Ayer Itam, Penang",
     "postcode": "11500",
@@ -58450,7 +58955,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3373",
+    "id": "3401",
     "title": "2 Storey Semi Detached House",
     "address": "No. 257, Persiaran Venice Intan 5/9, Desa Manjung Raya, 32200 Lumut, Perak",
     "postcode": "32200",
@@ -58467,7 +58972,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3374",
+    "id": "3402",
     "title": "2 Storey Terrace House",
     "address": "No. 2, Persiaran Cempaka Sari 26, Taman Cempaka, 31400 Ipoh, Perak",
     "postcode": "31400",
@@ -58484,7 +58989,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3375",
+    "id": "3403",
     "title": "1 Storey Terrace House",
     "address": "No. 31, Lebuh Taman Jati 2, Taman Meru Jaya, 30020 Ipoh, Perak",
     "postcode": "30020",
@@ -58501,7 +59006,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3376",
+    "id": "3404",
     "title": "2 Storey Detached House",
     "address": "No. 362, Persiaran Cinta Sayang, Kelab Cinta Sayang, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -58518,7 +59023,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3377",
+    "id": "3405",
     "title": "2 Storey Terrace House",
     "address": "No. 731, Jalan PR1MA 16, PR1MA Residensi Utama, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -58535,7 +59040,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3378",
+    "id": "3406",
     "title": "Apartment",
     "address": "Unit No. 6-9-3A, Sri Kristal, Lengkok Angsana, 11500 Ayer Itam, Penang",
     "postcode": "11500",
@@ -58552,7 +59057,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3379",
+    "id": "3407",
     "title": "2 Storey Terrace House",
     "address": "No. 64, Puncak Jelapang Maju, Persiaran Puncak Jelapang 6, 30020 Ipoh, Perak",
     "postcode": "30020",
@@ -58569,7 +59074,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3380",
+    "id": "3408",
     "title": "Apartment",
     "address": "Unit No. 84-6-4, Kayangan Puri Mutiara, Medan Fettes, 10470 Tanjong Tokong, Penang",
     "postcode": "10470",
@@ -58586,7 +59091,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3381",
+    "id": "3409",
     "title": "3 Storey Terrace House",
     "address": "Gerbang Mak Mandin 6, Taman Sri Nasib, 13400 Butterworth, Penang",
     "postcode": "13400",
@@ -58603,7 +59108,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3382",
+    "id": "3410",
     "title": "Flat",
     "address": "Unit No. 1066-10-43, Green Garden, Jalan Paya Terubong, 11060 Paya Terubong, Penang",
     "postcode": "11060",
@@ -58620,7 +59125,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3383",
+    "id": "3411",
     "title": "1 Storey Semi Detached House",
     "address": "No. 60, Lebuh Tembikai, Taman Sri Rambai, 14000 Bukit Mertajam, Penang",
     "postcode": "14000",
@@ -58637,7 +59142,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3384",
+    "id": "3412",
     "title": "Service Apartment",
     "address": "Unit No. B-2-02, Pangsapuri Perkhidmatan Suasana, Jalan Cassia Barat 2, 14110 Bandar Cassia, Penang",
     "postcode": "14110",
@@ -58654,7 +59159,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3385",
+    "id": "3413",
     "title": "Service Apartment",
     "address": "Unit No. 14-07, Pangsapuri Luminari, Jalan Harbour Place 1, 12100 Butterworth, Penang",
     "postcode": "12100",
@@ -58671,7 +59176,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3386",
+    "id": "3414",
     "title": "Apartment",
     "address": "Unit No. 46-6-10, Mutiara Ria, Jalan Bukit Gambir, 11700 Gelugor, Penang",
     "postcode": "11700",
@@ -58688,7 +59193,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3387",
+    "id": "3415",
     "title": "Apartment",
     "address": "Jalan Dr Wu Lien Teh, Taman Harapan, The Rise Collection II, 10150 Georgetown, Penang",
     "postcode": "10150",
@@ -58705,7 +59210,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3388",
+    "id": "3416",
     "title": "1 Storey Semi Detached House",
     "address": "Jalan Aman 5, Taman Aman Perdana, 09800 Serdang, Kedah",
     "postcode": "09800",
@@ -58722,7 +59227,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3389",
+    "id": "3417",
     "title": "1 Storey Terrace House",
     "address": "Jalan Universiti Bestari 1, Taman Universiti Bestari, 08100 Bedong, Kedah",
     "postcode": "08100",
@@ -58739,7 +59244,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3390",
+    "id": "3418",
     "title": "2 Storey Terrace House",
     "address": "Lorong BLM 3/11, Bandar Laguna Merbok, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -58756,7 +59261,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3391",
+    "id": "3419",
     "title": "2 Storey Terrace Shop Office",
     "address": "Jalan Shahab 1, Shahab Perdana, 05150 Alor Setar, Kedah",
     "postcode": "05150",
@@ -58773,7 +59278,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3392",
+    "id": "3420",
     "title": "1 Storey Terrace House",
     "address": "Jalan Kelisa Ria 2/12, Taman Kelisa Ria, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -58790,7 +59295,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3393",
+    "id": "3421",
     "title": "1 Storey Terrace House",
     "address": "No. 101, Lorong Kucai 3/3, Taman Kucai, 09600 Lunas, Kedah",
     "postcode": "09600",
@@ -58807,7 +59312,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3394",
+    "id": "3422",
     "title": "1 Storey Terrace House",
     "address": "No. 273A, Jalan Seri Bayu 8, Taman Seri Bayu, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -58824,7 +59329,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3395",
+    "id": "3423",
     "title": "Terrace House",
     "address": "Lorong Selasih 3A/5, Taman Selasih, 09000 Kulim, Kedah",
     "postcode": "09000",
@@ -58841,7 +59346,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3396",
+    "id": "3424",
     "title": "Apartment",
     "address": "Unit No. 22-19-13, Jalan Bukit Belah 1, Mercury Apartment, Teluk Kumbar Heights, 11920 Bayan Lepas, Penang",
     "postcode": "11920",
@@ -58858,7 +59363,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3397",
+    "id": "3425",
     "title": "1 Storey Terrace House",
     "address": "No. 37, Lorong Lagenda 51, Seksyen 3, Bandar Lagenda Teluk Intan, 36000 Teluk Intan, Perak",
     "postcode": "36000",
@@ -58875,7 +59380,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3398",
+    "id": "3426",
     "title": "1 Storey Terrace House",
     "address": "No. 21, Lorong SS3, Taman Semesti Selesa, 36400 Hutan Melintang, Perak",
     "postcode": "36400",
@@ -58892,7 +59397,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3399",
+    "id": "3427",
     "title": "2 Storey Terrace House",
     "address": "No. A-111, Jalan Restu 4, Taman Restu Fasa 5, Jalan Batas Paip, 06600 Kuala Kedah, Kedah",
     "postcode": "06600",
@@ -58909,7 +59414,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3400",
+    "id": "3428",
     "title": "1 Storey Terrace House",
     "address": "No. 36, Lorong Desa Kob 1/2, Taman Sungai Kob, 09700, Karangan, Kedah",
     "postcode": "09700",
@@ -58926,7 +59431,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3401",
+    "id": "3429",
     "title": "1 Storey Terrace House",
     "address": "Lorong Teja 6/2, Bandar Perdana, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -58943,7 +59448,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3402",
+    "id": "3430",
     "title": "1 Storey Terrace House",
     "address": "No. 182, Jalan Kemboja 20/2, 08000 Bandar Amanjaya, Sungai Petani, Kedah",
     "postcode": "08000",
@@ -58960,7 +59465,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3403",
+    "id": "3431",
     "title": "2 Storey Terrace House",
     "address": "Lorong Ceria 7, Bandar Utama, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -58977,7 +59482,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3404",
+    "id": "3432",
     "title": "2 Storey Semi Detached House",
     "address": "No. 125, Lorong Seri Akasia 1/2, Taman Seri Akasia, 09000 Kulim, Kedah",
     "postcode": "09000",
@@ -58994,7 +59499,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3405",
+    "id": "3433",
     "title": "1 Storey Terrace House",
     "address": "No. 132, Jalan Puyu, Taman Seluang, 09000 Kulim, Kedah",
     "postcode": "09000",
@@ -59011,7 +59516,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3406",
+    "id": "3434",
     "title": "1 Storey Terrace House",
     "address": "Jalan Koperasi 22, Taman Perpaduan Koperasi @ Le Green, 31400 Ipoh, Perak",
     "postcode": "31400",
@@ -59028,7 +59533,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3407",
+    "id": "3435",
     "title": "2 Storey Terrace House",
     "address": "No. 13, Laluan Desa Pengkalan 7, Taman Desa Pengkalan, 31500 Lahat, Perak",
     "postcode": "31500",
@@ -59045,7 +59550,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3408",
+    "id": "3436",
     "title": "1 Storey Terrace House",
     "address": "Jalan Residen 4/10, Residen 4, Bandar Baru Setia Awan Perdana, 32000 Sitiawan, Perak",
     "postcode": "32000",
@@ -59062,7 +59567,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3409",
+    "id": "3437",
     "title": "Condominium",
     "address": "Persiaran Sungai Emas 1, Ferringhi Residence 2, 11100 Batu Ferringgi, Penang",
     "postcode": "11100",
@@ -59079,7 +59584,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3410",
+    "id": "3438",
     "title": "Terrace House",
     "address": "Lorong Seri Pauh 2, Residensi Seri Pauh, 13700 Perai, Penang",
     "postcode": "13700",
@@ -59096,7 +59601,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3411",
+    "id": "3439",
     "title": "1 Storey Terrace House",
     "address": "No. 451, Jalan Residen 4/10, Residen 4, Bandar Baru Setia Awan Perdana, 32000 Sitiawan, Perak",
     "postcode": "32000",
@@ -59113,7 +59618,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3412",
+    "id": "3440",
     "title": "1 Storey Semi Detached House",
     "address": "No. 246, Lorong Perwira M 1/9, Taman Cicely, 36000 Teluk Intan, Perak",
     "postcode": "36000",
@@ -59130,7 +59635,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3413",
+    "id": "3441",
     "title": "2 Storey Terrace Shop House",
     "address": "No. 119, Jalan Besar (Jalan Lin Chen Mei), Kampung Koh, 32000, Sitiawan, Perak",
     "postcode": "32000",
@@ -59147,7 +59652,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3414",
+    "id": "3442",
     "title": "1 Storey Terrace House",
     "address": "No. 748, Persiaran Tun Sambanthan 6, Taman Tun Sambanthan, 31100 Sungai Siput (U), Perak",
     "postcode": "31100",
@@ -59164,7 +59669,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3415",
+    "id": "3443",
     "title": "Terrace House",
     "address": "Jalan PJ 3, Taman Perwira Jaya, Tapah Road, 35400, Perak",
     "postcode": "35400",
@@ -59181,7 +59686,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3416",
+    "id": "3444",
     "title": "2 Storey Terrace House",
     "address": "No. 33, Persiaran Klebang Selatan 7C, Panorama Tawas Savana, 31200 Chemor, Perak",
     "postcode": "31200",
@@ -59198,7 +59703,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3417",
+    "id": "3445",
     "title": "Apartment",
     "address": "Unit No. 6-17, Jalan Terbilang, Taman Terbilang, 13000 Butterworth, Penang",
     "postcode": "13000",
@@ -59215,7 +59720,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3418",
+    "id": "3446",
     "title": "2 Storey Terrace House",
     "address": "Jalan Raintree 5, Villa Raintree II, 14120 Simpang Ampat, Penang",
     "postcode": "14120",
@@ -59232,7 +59737,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3419",
+    "id": "3447",
     "title": "2 Storey Terrace House",
     "address": "No. 15, Lorong Mekar Sari 12, Taman Mekar Sari, 13200 Kepala Batas, Penang",
     "postcode": "13200",
@@ -59249,7 +59754,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3420",
+    "id": "3448",
     "title": "Flat",
     "address": "Unit No. 4A-15-19, Blok 4A, Lorong Semarak Api 1, Bandar Baru Air Itam, 11500 Bandar Baru Air Itam, Penang",
     "postcode": "11500",
@@ -59266,7 +59771,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3421",
+    "id": "3449",
     "title": "1.5 Storey Terrace House",
     "address": "No. 29, Lorong Kempas 3, Taman Kempas, 06400 Pokok Sena, Kedah",
     "postcode": "06400",
@@ -59283,7 +59788,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3422",
+    "id": "3450",
     "title": "2 Storey Terrace House",
     "address": "No. 11A, Lorong Machang Bubok 2, Taman Machang Bubok, 14020 Bukit Mertajam, Penang",
     "postcode": "14020",
@@ -59300,7 +59805,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3423",
+    "id": "3451",
     "title": "2 Storey Terrace House",
     "address": "No. 31, Lorong Bukit Minyak 13, Taman Bukit Minyak Indah, 14000 Bukit Mertajam, Penang",
     "postcode": "14000",
@@ -59317,7 +59822,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3424",
+    "id": "3452",
     "title": "Detached House",
     "address": "Jalan Berapit, 14000, Penang",
     "postcode": "14000",
@@ -59334,7 +59839,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3425",
+    "id": "3453",
     "title": "Terrace House",
     "address": "No. 2036, Lorong Angsana 53, Taman Keladi, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -59351,7 +59856,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3426",
+    "id": "3454",
     "title": "2 Storey Bungalow",
     "address": "No. 3, Cangkat Minden, Jalan 16, Mukim 13, 11700, Glugor, Penang",
     "postcode": "11700",
@@ -59368,7 +59873,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3427",
+    "id": "3455",
     "title": "2 Storey Semi Detached House",
     "address": "No. 32, Lorong Jambu Madu 2, Taman Jambu Madu, 14000 Bukit Mertajam, Penang",
     "postcode": "14000",
@@ -59385,7 +59890,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3428",
+    "id": "3456",
     "title": "Condominium",
     "address": "Unit No. 1-B1-23A-1, Jalan Bukit Belah, Emerald Residence, 11920 Bayan Lepas, Penang",
     "postcode": "11920",
@@ -59402,7 +59907,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3429",
+    "id": "3457",
     "title": "Condominium",
     "address": "Unit No. 5-7-3, Persiaran Tanjong Bungah, Twin Tower, 11200 Tanjong Bungah, Penang",
     "postcode": "11200",
@@ -59419,7 +59924,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3430",
+    "id": "3458",
     "title": "Flat",
     "address": "Unit No. 78-14-16, Jalan Ooi Thiam Siew, Casa Impian, 11600 Jelutong, Penang",
     "postcode": "11600",
@@ -59436,7 +59941,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3431",
+    "id": "3459",
     "title": "1 Storey Semi Detached House",
     "address": "No. 7, Lorong Macang 2, Taman Macang Manis, 14020 Bukit Mertajam, Penang",
     "postcode": "14020",
@@ -59453,7 +59958,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3432",
+    "id": "3460",
     "title": "Shop Lot",
     "address": "Unit No. 4C-01-04, Lorong Semarak Api 1, Mukim 13, 11500 Ayer Itam, Penang",
     "postcode": "11500",
@@ -59470,7 +59975,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3433",
+    "id": "3461",
     "title": "Flat",
     "address": "Unit No. 1-4-5, Lebuh Padang Tembak, Taman Air Itam, 11400 Georgetown, Penang",
     "postcode": "11400",
@@ -59487,7 +59992,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3434",
+    "id": "3462",
     "title": "Terrace House",
     "address": "Jalan Saujana 3/8, Bandar SP Saujana, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -59504,7 +60009,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3435",
+    "id": "3463",
     "title": "Apartment",
     "address": "Unit No. MA-3-11, Block MA, Pangsapuri Delima Intan, Jalan Delima 1, Taman Seri Delima, 14100 Simpang Ampat, Penang",
     "postcode": "14100",
@@ -59521,7 +60026,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3436",
+    "id": "3464",
     "title": "2.5 Storey Terrace House",
     "address": "No. 85, Jalan Perai Utama 1, Taman Perai Utama, 13600 Perai, Penang",
     "postcode": "13600",
@@ -59538,7 +60043,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3437",
+    "id": "3465",
     "title": "1 Storey Terrace House",
     "address": "Jalan Mahkota Kampar 4, Taman Mahkota Kampar, 31900 Kampar, Perak",
     "postcode": "31900",
@@ -59555,7 +60060,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3438",
+    "id": "3466",
     "title": "1 Storey Terrace House",
     "address": "No. 33, Laluan Pinji Perdana 11, Taman Pinji Perdana, 31500 Lahat, Perak",
     "postcode": "31500",
@@ -59572,7 +60077,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3439",
+    "id": "3467",
     "title": "2 Storey Terrace House",
     "address": "No. 31, Jalan Pengkalan Bersatu 3A, Desa Pengkalan Bersatu, 31500 Lahat, Perak",
     "postcode": "31500",
@@ -59589,7 +60094,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3440",
+    "id": "3468",
     "title": "1 Storey Terrace House",
     "address": "Lorong Segari Maju 4, Taman Segari Maju, 32200 Lumut, Perak",
     "postcode": "32200",
@@ -59606,7 +60111,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3441",
+    "id": "3469",
     "title": "2 Storey Terrace House",
     "address": "No. 52, Jalan Pengkalan Bersatu 5A, Desa Pengkalan Bersatu, 31500 Lahat, Perak",
     "postcode": "31500",
@@ -59623,7 +60128,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3442",
+    "id": "3470",
     "title": "1 Storey Terrace House",
     "address": "No. 35, Jalan Nakhoda Bestari 2, Taman Nakhoda Bestari, 32200 Lumut, Perak",
     "postcode": "32200",
@@ -59640,7 +60145,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3443",
+    "id": "3471",
     "title": "1 Storey Terrace House",
     "address": "No. 17, Lorong Mawar 2/2, Taman Mawar 2, 34700 Simpang, Perak",
     "postcode": "34700",
@@ -59657,7 +60162,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3444",
+    "id": "3472",
     "title": "Flat",
     "address": "Unit No. 25-4-5, Block 25, Taman Sri Damai, Lintang Batu Lancang, 11600 Jelutong, Penang",
     "postcode": "11600",
@@ -59674,7 +60179,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3445",
+    "id": "3473",
     "title": "1 Storey Semi Detached House",
     "address": "Lorong 22, Taman Kota Jaya, 34700 Simpang, Perak",
     "postcode": "34700",
@@ -59691,7 +60196,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3446",
+    "id": "3474",
     "title": "Office Suite",
     "address": "Unit No. 102-05-02, By The Sea, Jalan Batu Ferringgi, 11100 Batu Ferringgi, Penang",
     "postcode": "11100",
@@ -59708,7 +60213,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3447",
+    "id": "3475",
     "title": "1 Storey Terrace House",
     "address": "Jalan RB 6, Residensi Bidoria, 35500 Bidor, Perak",
     "postcode": "35500",
@@ -59725,7 +60230,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3448",
+    "id": "3476",
     "title": "2 Storey Terrace House",
     "address": "Jalan Aman 16, Taman Aman Fasa 2, 31950 Mambang Diawan, Perak",
     "postcode": "31950",
@@ -59742,7 +60247,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3449",
+    "id": "3477",
     "title": "Terrace House",
     "address": "Jalan Putra Berlian 9, Kampar Putra, 31900 Kampar, Perak",
     "postcode": "31900",
@@ -59759,7 +60264,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3450",
+    "id": "3478",
     "title": "1 Storey Terrace House",
     "address": "Lorong Lagenda 51, Bandar Lagenda Teluk Intan, 36000 Teluk Intan, Perak",
     "postcode": "36000",
@@ -59776,7 +60281,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3451",
+    "id": "3479",
     "title": "Residential Land",
     "address": "Lot No. PT 1339, Lorong Anggerik 1, Kampung Tersusun Batu 7 Lekir, 32020 Lekir, Perak",
     "postcode": "32020",
@@ -59793,7 +60298,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3452",
+    "id": "3480",
     "title": "2 Storey Semi Detached House",
     "address": "No. 372, Jalan Puteri Residensi 11, Bandar Puteri Jaya, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -59810,7 +60315,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3453",
+    "id": "3481",
     "title": "Land",
     "address": "Lot No. 667, Kawasan Perusahaan Bukit Selambau, 08010 Bukit Selambau, Kedah",
     "postcode": "08010",
@@ -59827,7 +60332,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3454",
+    "id": "3482",
     "title": "1 Storey Terrace House",
     "address": "No. 339, Lorong Ria Mesra 16, Taman Ria Mesra II, 08400 Gurun, Kedah",
     "postcode": "08400",
@@ -59844,7 +60349,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3455",
+    "id": "3483",
     "title": "2 Storey Terrace House",
     "address": "No. A72, Fasa 2, Taman Selayang, Lebuhraya Sultanah Bahiyah, 05150 Alor Setar, Kedah",
     "postcode": "05150",
@@ -59861,7 +60366,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3456",
+    "id": "3484",
     "title": "Duplex Penthouse Apartment",
     "address": "Unit No. C-7-1, Lapangan Perdana 19, Pangsapuri Lapangan Perdana (Treetops Residency), 31350 Ipoh, Perak",
     "postcode": "31350",
@@ -59878,7 +60383,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3457",
+    "id": "3485",
     "title": "1 Storey Terrace House",
     "address": "No. 23, Persiaran Desa Pinji Utara 3, Taman Desa Pinji, 31500 Lahat, Perak",
     "postcode": "31500",
@@ -59895,7 +60400,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3458",
+    "id": "3486",
     "title": "1 Storey Semi Detached House",
     "address": "Pengkalan Bandaraya 29, Desa Pengkalan Bandaraya, 31500 Lahat, Perak",
     "postcode": "31500",
@@ -59912,7 +60417,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3459",
+    "id": "3487",
     "title": "1 Storey Terrace House",
     "address": "No. 1878, Lorong Tenggiri 8, Taman Samudera, 32040, Seri Manjung, Perak",
     "postcode": "32040",
@@ -59929,7 +60434,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3460",
+    "id": "3488",
     "title": "2 Storey Terrace House",
     "address": "No. 8, Persiaran Kelebang Selatan 4, Taman Bertuah, 31200 Chemor, Perak",
     "postcode": "31200",
@@ -59946,7 +60451,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3461",
+    "id": "3489",
     "title": "1 Storey Terrace House",
     "address": "Jalan Residen 1/10, Residen 1, Bandar Baru Setia Awan Perdana, 32000 Sitiawan, Perak",
     "postcode": "32000",
@@ -59963,7 +60468,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3462",
+    "id": "3490",
     "title": "2 Storey Terrace House",
     "address": "Jalan Putra Berlian 3A, Kampar Putra, 31900 Kampar, Perak",
     "postcode": "31900",
@@ -59980,7 +60485,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3463",
+    "id": "3491",
     "title": "1 Storey Semi Detached House",
     "address": "Jalan Ixora 3, Taman Ixora, Jalan Pahang, 35000 Tapah, Perak",
     "postcode": "35000",
@@ -59997,7 +60502,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3464",
+    "id": "3492",
     "title": "1 Storey Semi Detached House",
     "address": "No. 13, Pengkalan Bandaraya 29, Desa Pengkalan Bandaraya, 31500 Lahat, Perak",
     "postcode": "31500",
@@ -60014,7 +60519,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3465",
+    "id": "3493",
     "title": "2 Storey Terrace House",
     "address": "Seri Beringin A/21, Bandar Seri Botani, 31350 Ipoh, Perak",
     "postcode": "31350",
@@ -60031,7 +60536,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3466",
+    "id": "3494",
     "title": "2 Storey Semi Detached House",
     "address": "No. 22, Taman Maju, Kampung Koh, 32000, Sitiawan, Perak",
     "postcode": "32000",
@@ -60048,7 +60553,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3467",
+    "id": "3495",
     "title": "1 Storey Terrace House",
     "address": "No. 13, Jalan Baru 2, Taman Tronoh Baru, 31750 Tronoh, Perak",
     "postcode": "31750",
@@ -60065,7 +60570,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3468",
+    "id": "3496",
     "title": "1 Storey Cluster Semi Detached House",
     "address": "No. 88, Jalan Residen 7/2, Residen 7, Bandar Baru Setia Awan Perdana, 32000 Sitiawan, Perak",
     "postcode": "32000",
@@ -60082,7 +60587,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3469",
+    "id": "3497",
     "title": "1 Storey Terrace House",
     "address": "No. 22, Jalan Klebang Pertama 7, 1st Residence, 31200 Chemor, Perak",
     "postcode": "31200",
@@ -60099,7 +60604,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3470",
+    "id": "3498",
     "title": "Terrace House",
     "address": "Persiaran Tasik Saujana 14, Pinggiran Tasik Saujana, 31100, Perak",
     "postcode": "31100",
@@ -60116,7 +60621,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3471",
+    "id": "3499",
     "title": "1 Storey Terrace House",
     "address": "No. 20, Lebuh Rapat Baru 5, Taman Song Choon, 31350 Ipoh, Perak",
     "postcode": "31350",
@@ -60133,7 +60638,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3472",
+    "id": "3500",
     "title": "1 Storey Terrace House",
     "address": "No. 59, Dataran Rapat Baru 10, Medan Lapangan Sentosa, 31350 Ipoh, Perak",
     "postcode": "31350",
@@ -60150,7 +60655,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3473",
+    "id": "3501",
     "title": "Town House",
     "address": "Unit No. 73A-3, Block 73A, Aras 3, The Residence @ Kampar, Persiaran Residensi, Bandar Agacia, 31910 Kampar, Perak",
     "postcode": "31910",
@@ -60167,7 +60672,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3474",
+    "id": "3502",
     "title": "2 Storey Semi Detached House",
     "address": "No. 46, Jalan Harum, Taman Camay, 31650 Ipoh, Perak",
     "postcode": "31650",
@@ -60184,7 +60689,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3475",
+    "id": "3503",
     "title": "Retail Shop Lot",
     "address": "Unit No. A-3-31, Great World Centre, Jalan Raja Permaisuri Bainun, 30250 Ipoh, Perak",
     "postcode": "30250",
@@ -60201,7 +60706,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3476",
+    "id": "3504",
     "title": "3 Storey Shop Office",
     "address": "No. 85, Taman Dindings, 32400 Ayer Tawar, Perak",
     "postcode": "32400",
@@ -60218,7 +60723,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3477",
+    "id": "3505",
     "title": "2 Storey Shop House",
     "address": "No. 10, Hala Kledang Emas 9, Taman Kledang Emas, 30100 Ipoh, Perak",
     "postcode": "30100",
@@ -60235,7 +60740,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3478",
+    "id": "3506",
     "title": "1 Storey Terrace House",
     "address": "No. 23, Lorong Lagenda 80, Seksyen 3, Bandar Lagenda Teluk Intan, 36000 Teluk Intan, Perak",
     "postcode": "36000",
@@ -60252,7 +60757,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3479",
+    "id": "3507",
     "title": "2 Storey Terrace House",
     "address": "No. 14, Laluan Prisma 13, Taman Pengkalan Prisma, 31550, Pusing, Perak",
     "postcode": "31550",
@@ -60269,7 +60774,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3480",
+    "id": "3508",
     "title": "Terrace House",
     "address": "Tingkat Perpaduan 22, Taman Perpaduan, 31150 Ulu Kinta, Perak",
     "postcode": "31150",
@@ -60286,7 +60791,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3481",
+    "id": "3509",
     "title": "1 Storey Terrace House",
     "address": "Jalan Semarak 10, Taman Seri Semarak, Rumah Awam IV, 34200 Parit Buntar, Perak",
     "postcode": "34200",
@@ -60303,7 +60808,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3482",
+    "id": "3510",
     "title": "1 Storey Terrace House",
     "address": "Laluan Tronoh Universiti 9, Taman Tronoh Universiti, 31750 Tronoh, Perak",
     "postcode": "31750",
@@ -60320,7 +60825,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3483",
+    "id": "3511",
     "title": "1 Storey Semi Detached House",
     "address": "Jalan Seri Melur 5, Taman Seri Melur, 32400 Ayer Tawar, Perak",
     "postcode": "32400",
@@ -60337,7 +60842,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3484",
+    "id": "3512",
     "title": "1 Storey Terrace House",
     "address": "Jalan Cahaya 7, Taman Cahaya, 31900 Kampar, Perak",
     "postcode": "31900",
@@ -60354,7 +60859,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3485",
+    "id": "3513",
     "title": "2 Storey Terrace House",
     "address": "No. 925, Persiaran Chandan 2/5, Taman Chandan Puteri Fasa 4, 33000 Kuala Kangsar, Perak",
     "postcode": "33000",
@@ -60371,7 +60876,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3486",
+    "id": "3514",
     "title": "Condominium",
     "address": "Hala Meru Raya, Residensi PR1MA Meru, Bandar Meru Raya, 30020 Ipoh, Perak",
     "postcode": "30020",
@@ -60388,7 +60893,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3487",
+    "id": "3515",
     "title": "1 Storey Terrace House",
     "address": "No. 40, Hala Pengkalan Barat 28, Taman Seri Sayang, 31650 Ipoh, Perak",
     "postcode": "31650",
@@ -60405,7 +60910,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3488",
+    "id": "3516",
     "title": "2 Storey Terrace Shop House",
     "address": "No. 17, Halaman Pasar (Market Square), 34000, Taiping, Perak",
     "postcode": "34000",
@@ -60422,7 +60927,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3489",
+    "id": "3517",
     "title": "2 Storey Terrace House",
     "address": "No. 33, Persiaran Klebang Selatan 3B, Klebang Tekoma, 31200 Chemor, Perak",
     "postcode": "31200",
@@ -60439,7 +60944,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3490",
+    "id": "3518",
     "title": "Shop Office",
     "address": "Persiaran Tronoh Universiti 1, Taman Tronoh Universiti, 31750, Perak",
     "postcode": "31750",
@@ -60456,7 +60961,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3491",
+    "id": "3519",
     "title": "1 Storey Terrace House",
     "address": "No. 1458, Jalan Residen 1/22, Bandar Baru Setia Awan Perdana, 32000 Setiawan, Perak",
     "postcode": "32000",
@@ -60473,7 +60978,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3492",
+    "id": "3520",
     "title": "1 Storey Terrace House",
     "address": "No. 18, Jalan Rengas, Taman Bersatu, 31000 Batu Gajah, Perak",
     "postcode": "31000",
@@ -60490,7 +60995,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3493",
+    "id": "3521",
     "title": "2 Storey Semi Detached House",
     "address": "No. 1 (PT 2470), Jalan Pusing, 31000 Batu Gajah, Perak",
     "postcode": "31000",
@@ -60507,7 +61012,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3494",
+    "id": "3522",
     "title": "1 Storey Terrace House",
     "address": "Taman Malaysia, 36000 Teluk Intan, Perak",
     "postcode": "36000",
@@ -60524,7 +61029,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3495",
+    "id": "3523",
     "title": "Flat",
     "address": "Unit No. 3-12-9, Tingkat Paya Terubong 5, Mukim 13, 11060, Penang",
     "postcode": "11060",
@@ -60541,7 +61046,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3496",
+    "id": "3524",
     "title": "1 Storey Terrace House",
     "address": "No. 736, Jalan Residen 8/13, Residen 8, Bandar Baru Setia Awan Perdana, 32000 Sitiawan, Perak",
     "postcode": "32000",
@@ -60558,7 +61063,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3497",
+    "id": "3525",
     "title": "2 Storey Terrace House",
     "address": "Selasar Rokam 4, Taman Ipoh Jaya, 31350 Ipoh, Perak",
     "postcode": "31350",
@@ -60575,7 +61080,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3498",
+    "id": "3526",
     "title": "Apartment",
     "address": "Blok A3, Pangsapuri Samudera 1, 32040 Seri Manjung, Perak",
     "postcode": "32040",
@@ -60592,7 +61097,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3499",
+    "id": "3527",
     "title": "3 Storey Terrace House",
     "address": "Jalan Putra Berlian 13A, Kampar Putra, 31900 Kampar, Perak",
     "postcode": "31900",
@@ -60609,7 +61114,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3500",
+    "id": "3528",
     "title": "1 Storey Terrace House",
     "address": "Lorong Lagenda 43 (TIC67A/44), Seksyen 3, Bandar Lagenda Teluk Intan, 36000 Teluk Intan, Perak",
     "postcode": "36000",
@@ -60626,7 +61131,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3501",
+    "id": "3529",
     "title": "1 Storey Cluster Semi Detached House",
     "address": "Jalan Residen 7/9, Residen 7, Bandar Baru Setia Awan Perdana, 32000 Sitiawan, Perak",
     "postcode": "32000",
@@ -60643,7 +61148,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3502",
+    "id": "3530",
     "title": "1 Storey Semi Detached House",
     "address": "Laluan Seri Rahmat 4, Halaman Seri Rahmat, 31000 Batu Gajah, Perak",
     "postcode": "31000",
@@ -60660,7 +61165,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3503",
+    "id": "3531",
     "title": "3 Storey Shop Office",
     "address": "Unit No. 162 & 162A & 162B, Jalan Sultan Nazrin Shah, 31350 Ipoh, Perak",
     "postcode": "31350",
@@ -60677,7 +61182,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3504",
+    "id": "3532",
     "title": "1 Storey Terrace House",
     "address": "Jalan Residen 3/2, Residen 3, Bandar Baru Setia Awan Perdana, 32000 Sitiawan, Perak",
     "postcode": "32000",
@@ -60694,7 +61199,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3505",
+    "id": "3533",
     "title": "1 Storey Terrace House",
     "address": "Lorong Lagenda 79, Seksyen 3, Bandar Lagenda Teluk Intan, 36000 Teluk Intan, Perak",
     "postcode": "36000",
@@ -60711,7 +61216,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3506",
+    "id": "3534",
     "title": "2 Storey Shop Office",
     "address": "No. 28 & 28A, Jalan Teknologi 2, Kawasan Perindustrian Gopeng 2, 31600 Gopeng, Perak",
     "postcode": "31600",
@@ -60728,7 +61233,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3507",
+    "id": "3535",
     "title": "1 Storey Terrace House",
     "address": "No. 357, Jalan Residen 3/8, Residen 3, Bandar Baru Setia Awan Perdana, 32000 Sitiawan, Perak",
     "postcode": "32000",
@@ -60745,7 +61250,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3508",
+    "id": "3536",
     "title": "1 Storey Terrace House",
     "address": "No. 4, Laluan Prisma 19, Taman Pengkalan Prisma, 31550 Pusing, Perak",
     "postcode": "31550",
@@ -60762,7 +61267,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3509",
+    "id": "3537",
     "title": "Industrial Land",
     "address": "No. 136 (Lot 15724), Kawasan Perusahaan Fasa 2, 31100 Sungai Siput (U), Perak",
     "postcode": "15724",
@@ -60779,7 +61284,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3510",
+    "id": "3538",
     "title": "1 Storey Terrace House",
     "address": "Jalan Mahsuri 12/G, Taman Mahsuri, 09400 Padang Serai, Kedah",
     "postcode": "09400",
@@ -60796,7 +61301,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3511",
+    "id": "3539",
     "title": "2 Storey Semi Detached House",
     "address": "No. 19, Lorong Cendana 5, Taman Cendana, 14100 Simpang Ampat, Penang",
     "postcode": "14100",
@@ -60813,7 +61318,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3512",
+    "id": "3540",
     "title": "Factory",
     "address": "No. 6, Persiaran Perindustrian Pengkalan 13, Kawasan Perindustrian Pengkalan, 31500 Lahat, Perak",
     "postcode": "31500",
@@ -60830,7 +61335,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3513",
+    "id": "3541",
     "title": "Commercial Unit",
     "address": "Unit No. B-3-13, 3rd Floor, Block B, Persiaran Greentown 1, Greentown Business Centre, 30450 Ipoh, Perak",
     "postcode": "30450",
@@ -60847,7 +61352,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3514",
+    "id": "3542",
     "title": "2 Storey Cluster Semi Detached House",
     "address": "Jalan SP Saujana Permai 2/9, Taman SP Saujana Permai, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -60864,7 +61369,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3515",
+    "id": "3543",
     "title": "1 Storey Terrace House",
     "address": "Jalan Kelisa Ria 1/24, Taman Kelisa Ria, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -60881,7 +61386,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3516",
+    "id": "3544",
     "title": "2 Storey Semi Detached House",
     "address": "Lorong Eugenia 4, Bukit Banyan, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -60898,7 +61403,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3517",
+    "id": "3545",
     "title": "Apartment",
     "address": "Lorong 16, Taman Sejati Indah, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -60915,7 +61420,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3518",
+    "id": "3546",
     "title": "2 Storey Terrace House",
     "address": "Jalan Melor 5, Bandar Amanjaya, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -60932,7 +61437,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3519",
+    "id": "3547",
     "title": "Apartment",
     "address": "Jalan Selesa 1, Taman Selesa, 08100 Bedong, Kedah",
     "postcode": "08100",
@@ -60949,7 +61454,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3520",
+    "id": "3548",
     "title": "1 Storey Terrace House",
     "address": "Lorong Perdana 1/10, Bandar Perdana, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -60966,7 +61471,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3521",
+    "id": "3549",
     "title": "1 Storey Terrace House",
     "address": "No. 53, Lorong Cenderawasih Indah 2, Taman Cenderawasih Indah, 14300 Nibong Tebal, Penang",
     "postcode": "14300",
@@ -60983,7 +61488,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3522",
+    "id": "3550",
     "title": "2 Storey Semi Detached House",
     "address": "Lorong Cendana 15, Taman Cendana, 14100 Simpang Ampat, Penang",
     "postcode": "14100",
@@ -61000,7 +61505,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3523",
+    "id": "3551",
     "title": "Apartment",
     "address": "Persiaran Bayan Indah, Villa Emas Condominium, 11900 Bayan Lepas, Penang",
     "postcode": "11900",
@@ -61017,7 +61522,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3524",
+    "id": "3552",
     "title": "Apartment",
     "address": "Block A, Pangsapuri Bagan Sena, Jalan Bagan Sena, 12100 Butterworth, Penang",
     "postcode": "12100",
@@ -61034,7 +61539,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3525",
+    "id": "3553",
     "title": "1 Storey Terrace House",
     "address": "Lorong Astana 11/1, Bandar Seri Astana, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -61051,7 +61556,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3526",
+    "id": "3554",
     "title": "1 Storey Terrace House",
     "address": "No. 70E, Lorong Astana 14/6, Bandar Seri Astana, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -61068,7 +61573,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3527",
+    "id": "3555",
     "title": "2 Storey Terrace House",
     "address": "No. 47, Persiaran Rapat Baru 5, Medan Lapangan Lagenda, 31350 Ipoh, Perak",
     "postcode": "31350",
@@ -61085,7 +61590,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3528",
+    "id": "3556",
     "title": "1 Storey Terrace House",
     "address": "No. 39, Lorong Mahsuri 10, Mukim 12, Bandar Bayan Baru, 11950 Bayan Lepas, Penang",
     "postcode": "11950",
@@ -61102,7 +61607,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3529",
+    "id": "3557",
     "title": "3 Storey Semi Detached House",
     "address": "No. 2, Solok Kampung Paya, 11920 Bayan Lepas, Penang",
     "postcode": "11920",
@@ -61119,7 +61624,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3530",
+    "id": "3558",
     "title": "2 Storey Terrace House",
     "address": "Lorong 9/SS6, Bandar Tasek Mutiara, 14120 Simpang Ampat, Penang",
     "postcode": "14120",
@@ -61136,7 +61641,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3531",
+    "id": "3559",
     "title": "1 Storey Terrace House",
     "address": "Jalan RB 5, Residensi Bidoria, 35500 Bidor, Perak",
     "postcode": "35500",
@@ -61153,7 +61658,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3532",
+    "id": "3560",
     "title": "2 Storey Terrace House",
     "address": "Jalan Taman Jana Setia, Taman Jana Setia, 34600 Kamunting, Perak",
     "postcode": "34600",
@@ -61170,7 +61675,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3533",
+    "id": "3561",
     "title": "2 Storey Terrace House",
     "address": "Jalan Serdang Bestari 2/1, Taman Serdang Bestari II, 32000 Sitiawan, Perak",
     "postcode": "32000",
@@ -61187,7 +61692,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3534",
+    "id": "3562",
     "title": "Terrace House",
     "address": "Klebang Prima 11, Medan Klebang Prima, 31200 Chemor, Perak",
     "postcode": "31200",
@@ -61204,7 +61709,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3535",
+    "id": "3563",
     "title": "1 Storey Terrace House",
     "address": "Jalan Impiana 28, Taman Impiana Bidor, 35500 Bidor, Perak",
     "postcode": "35500",
@@ -61221,7 +61726,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3536",
+    "id": "3564",
     "title": "1 Storey Terrace House",
     "address": "Jalan Impiana 33, Taman Impiana Bidor, 35500 Bidor, Perak",
     "postcode": "35500",
@@ -61238,7 +61743,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3537",
+    "id": "3565",
     "title": "1 Storey Terrace House",
     "address": "No. 500, Laluan Kledang 5/3, Taman Kledang, 31100 Sungai Siput, Perak",
     "postcode": "31100",
@@ -61255,7 +61760,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3538",
+    "id": "3566",
     "title": "1 Storey Terrace House",
     "address": "No. 520, Laluan Kledang 5/4, Taman Kledang, 31100 Sungai Siput (U), Perak",
     "postcode": "31100",
@@ -61272,7 +61777,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3539",
+    "id": "3567",
     "title": "1 Storey Terrace House",
     "address": "No. 679, Laluan Kledang 3/6, Taman Kledang, 31100 Sungai Siput (U), Perak",
     "postcode": "31100",
@@ -61289,7 +61794,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3540",
+    "id": "3568",
     "title": "Town House",
     "address": "No. 404A, Persiaran Kledang 5/1, Taman Kledang, 31100 Sungai Siput (U), Perak",
     "postcode": "31100",
@@ -61306,7 +61811,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3541",
+    "id": "3569",
     "title": "2 Storey Terrace House",
     "address": "Taman Bersatu, Off Jalan Batas Paip, 06600 Kuala Kedah, Kedah",
     "postcode": "06600",
@@ -61323,7 +61828,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3542",
+    "id": "3570",
     "title": "2 Storey Terrace House",
     "address": "No. 290, Taman Melur, Jalan Wang Tepus, 06000 Jitra, Kedah",
     "postcode": "06000",
@@ -61340,7 +61845,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3543",
+    "id": "3571",
     "title": "2 Storey Terrace House",
     "address": "Lorong Betek 1, Taman Sungai Rambai, 14000 Bukit Mertajam, Penang",
     "postcode": "14000",
@@ -61357,7 +61862,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3544",
+    "id": "3572",
     "title": "1 Storey Detached House",
     "address": "Jalan Baru, Kampung Pinang, 34600 Kamunting, Perak",
     "postcode": "34600",
@@ -61374,7 +61879,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3545",
+    "id": "3573",
     "title": "1 Storey Terrace House",
     "address": "Jalan Tropika 1, Residensi Lagenda Tropika, 35350 Temoh, Perak",
     "postcode": "35350",
@@ -61391,7 +61896,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3546",
+    "id": "3574",
     "title": "Terrace House",
     "address": "Taman Darulaman Jaya, 06000 Jitra, Kedah",
     "postcode": "06000",
@@ -61408,7 +61913,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3547",
+    "id": "3575",
     "title": "1 Storey Terrace House",
     "address": "Lorong Astana 35/3, Bandar Seri Astana, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -61425,7 +61930,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3548",
+    "id": "3576",
     "title": "Condominium",
     "address": "Unit No. 33-9-1, Persiaran Sungai Emas, Ferringhi Delima Condominium, 11100 Batu Ferringhi, Penang",
     "postcode": "11100",
@@ -61442,7 +61947,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3549",
+    "id": "3577",
     "title": "Apartment",
     "address": "Unit No. 22-07-10, Jalan Bukit Belah 1, Mercury Apartment, Teluk Kumbar Heights, 11920 Bayan Lepas, Penang",
     "postcode": "11920",
@@ -61459,7 +61964,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3550",
+    "id": "3578",
     "title": "1 Storey Terrace House",
     "address": "Hala Puncak Jelapang 8B, Puncak Jelapang Indah, 30020 Ipoh, Perak",
     "postcode": "30020",
@@ -61476,7 +61981,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3551",
+    "id": "3579",
     "title": "1 Storey Terrace House",
     "address": "No. 5, Jalan Melur 1, Taman Melur, 31000 Batu Gajah, Perak",
     "postcode": "31000",
@@ -61493,7 +61998,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3552",
+    "id": "3580",
     "title": "1 Storey Terrace House",
     "address": "No. 6, Jalan Akasia 6, Taman Kinding Akasia, 31200 Chemor, Perak",
     "postcode": "31200",
@@ -61510,7 +62015,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3553",
+    "id": "3581",
     "title": "Duplex Condominium",
     "address": "Club Condominium, Jalan Sultan Azlan Shah, 31400 Ipoh, Perak",
     "postcode": "31400",
@@ -61527,7 +62032,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3554",
+    "id": "3582",
     "title": "1 Storey Semi Detached House",
     "address": "No. 649, Jalan Residen 7/10, Residen 7, Bandar Baru Setia Awan Perdana, 32000, Sitiawan, Perak",
     "postcode": "32000",
@@ -61544,7 +62049,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3555",
+    "id": "3583",
     "title": "Terrace House",
     "address": "Hala Pengkalan Barat 1, Taman Pengkalan Barat, 31650 Ipoh, Perak",
     "postcode": "31650",
@@ -61561,7 +62066,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3556",
+    "id": "3584",
     "title": "2 Storey Terrace House",
     "address": "Persiaran Halaman Ampang 3, Taman Pelangi, 31350 Ipoh, Perak",
     "postcode": "31350",
@@ -61578,7 +62083,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3557",
+    "id": "3585",
     "title": "1 Storey Terrace House",
     "address": "No. 944A, Lorong Astana 35/3, Bandar Seri Astana, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -61595,7 +62100,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3558",
+    "id": "3586",
     "title": "2 Storey Terrace House",
     "address": "No. 48, Jalan Taman Marisa, Taman Marisa, 34000 Taiping, Perak",
     "postcode": "34000",
@@ -61612,7 +62117,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3559",
+    "id": "3587",
     "title": "1 Storey Terrace House",
     "address": "No. 81, Lorong Mewah 11, Taman Mewah, 34600 Kamunting, Perak",
     "postcode": "34600",
@@ -61629,7 +62134,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3560",
+    "id": "3588",
     "title": "1 Storey Terrace House",
     "address": "No. 1059, Laluan Kledang 4/4, Taman Kledang, 31100 Sungai Siput (U), Perak",
     "postcode": "31100",
@@ -61646,7 +62151,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3561",
+    "id": "3589",
     "title": "Flat",
     "address": "Unit No. 3-3-20, 3rd Floor, Block 3, Taman Sri Indah, Tingkat Seri Genting 1, Taman Seri Indah, 11000 Balik Pulau, Penang",
     "postcode": "11000",
@@ -61663,7 +62168,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3562",
+    "id": "3590",
     "title": "Office Lot",
     "address": "Jalan Meru Bestari D1, Kompleks Perdagangan DWJ @ Meru, 30020 Ipoh, Perak",
     "postcode": "30020",
@@ -61680,7 +62185,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3563",
+    "id": "3591",
     "title": "1 Storey Terrace House",
     "address": "Jalan Residen 8/12, Residen 8, Bandar Baru Setia Awan Perdana, 32000 Sitiawan, Perak",
     "postcode": "32000",
@@ -61697,7 +62202,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3564",
+    "id": "3592",
     "title": "Apartment",
     "address": "Lapangan Perdana 19, Pangsapuri Lapangan Perdana, 31350 Ipoh, Perak",
     "postcode": "31350",
@@ -61714,7 +62219,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3565",
+    "id": "3593",
     "title": "Terrace House",
     "address": "Jalan Pengkalan Setia 2, Medan Pengkalan Setia, 31650 Ipoh, Perak",
     "postcode": "31650",
@@ -61731,7 +62236,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3566",
+    "id": "3594",
     "title": "Terrace House",
     "address": "Jalan Seri Bayu 13, Taman Seri Bayu, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -61748,7 +62253,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3567",
+    "id": "3595",
     "title": "Terrace House",
     "address": "Jalan Seri Bayu 2/11, Taman Seri Bayu, Sungai Lalang, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -61765,7 +62270,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3568",
+    "id": "3596",
     "title": "1 Storey Bungalow House",
     "address": "No. 59, Taman Sri Wangsa Yuar Chempedak, 08800 Yan, Kedah",
     "postcode": "08800",
@@ -61782,7 +62287,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3569",
+    "id": "3597",
     "title": "1 Storey Terrace House",
     "address": "No. 290, Jalan Belimbing 4, Taman Belimbing, 06000 Jitra, Kedah",
     "postcode": "06000",
@@ -61799,7 +62304,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3570",
+    "id": "3598",
     "title": "1 Storey Terrace House",
     "address": "Jalan Belimbing 4, Taman Belimbing, 06000 Jitra, Kedah",
     "postcode": "06000",
@@ -61816,7 +62321,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3571",
+    "id": "3599",
     "title": "1 Storey Terrace House",
     "address": "Jalan Klebang Tropika 1, Taman Klebang Tropika, 31200 Chemor, Perak",
     "postcode": "31200",
@@ -61833,7 +62338,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3572",
+    "id": "3600",
     "title": "2 Storey Terrace House",
     "address": "No. 51, Jalan Klebang Kayangan 2, Taman Klebang Kayangan, 31200 Chemor, Perak",
     "postcode": "31200",
@@ -61850,7 +62355,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3573",
+    "id": "3601",
     "title": "Terrace House",
     "address": "Taman Sri Utama, 06000 Jitra, Kedah",
     "postcode": "06000",
@@ -61867,7 +62372,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3574",
+    "id": "3602",
     "title": "2 Storey Terrace House",
     "address": "Taman Jati Indah, 32000 Sitiawan, Perak",
     "postcode": "32000",
@@ -61884,7 +62389,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3575",
+    "id": "3603",
     "title": "1 Storey Terrace House",
     "address": "Taman Tun Sambanthan, 31100 Sungai Siput (U), Perak",
     "postcode": "31100",
@@ -61901,7 +62406,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3576",
+    "id": "3604",
     "title": "1 Storey Semi Detached Cluster House",
     "address": "Jalan SP Saujana Permai 1/12, Taman SP Saujana Permai, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -61918,7 +62423,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3577",
+    "id": "3605",
     "title": "1 Storey Semi Detached House",
     "address": "No. 288, Lorong Seroja 7A, Taman Seroja, 09000 Kulim, Kedah",
     "postcode": "09000",
@@ -61935,7 +62440,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3578",
+    "id": "3606",
     "title": "2 Storey Terrace House",
     "address": "Laluan Lahat Sentosa 15, Taman Lahat Sentosa, 31500 Lahat, Perak",
     "postcode": "31500",
@@ -61952,7 +62457,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3579",
+    "id": "3607",
     "title": "1.5 Storey Detached House",
     "address": "Lot 378377, Laluan Meru Indah E6, Gerbang Meru Indah, 30020 Ipoh, Perak",
     "postcode": "30020",
@@ -61969,7 +62474,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3580",
+    "id": "3608",
     "title": "1 Storey Terrace House",
     "address": "Laluan Kinta Permai 2/7, Taman Kinta Permai, 31000 Batu Gajah, Perak",
     "postcode": "31000",
@@ -61986,7 +62491,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3581",
+    "id": "3609",
     "title": "3 Storey Terrace House",
     "address": "Tingkat Sungai Rusa 6, Rena Park, 11010 Balik Pulau, Penang",
     "postcode": "11010",
@@ -62003,7 +62508,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3582",
+    "id": "3610",
     "title": "Condominium",
     "address": "Kelisa Jaya Residence, Jalan Kelisa Emas 8, 13700 Perai, Penang",
     "postcode": "13700",
@@ -62020,7 +62525,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3583",
+    "id": "3611",
     "title": "1 Storey Terrace House",
     "address": "Lorong Lagenda 62, Seksyen 3, Bandar Lagenda Teluk Intan, 36000 Teluk Intan, Perak",
     "postcode": "36000",
@@ -62037,7 +62542,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3584",
+    "id": "3612",
     "title": "1 Storey Semi Detached House",
     "address": "Jalan Lagenda 15/6, Taman Lagenda, 09400 Padang Serai, Kedah",
     "postcode": "09400",
@@ -62054,7 +62559,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3585",
+    "id": "3613",
     "title": "1 Storey Terrace House",
     "address": "Jalan Bandar Puteri Jaya 2/3A, Bandar Puteri Jaya, 08000 Sungai Petani, Kedah",
     "postcode": "08000",
@@ -62071,7 +62576,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3586",
+    "id": "3614",
     "title": "1 Storey Terrace House",
     "address": "Jalan Mutiara 4, Taman Mutiara, 09700 Karangan, Kedah",
     "postcode": "09700",
@@ -62088,7 +62593,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3587",
+    "id": "3615",
     "title": "Condominium",
     "address": "Unit No. 1-B3-18-06, Jalan Bukit Belah, Emerald Residence, 11920 Bayan Lepas, Penang",
     "postcode": "11920",
@@ -62105,7 +62610,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3588",
+    "id": "3616",
     "title": "1 Storey Terrace House",
     "address": "Jalan Diawan 6, Taman Permai, 31950 Mambang Diawan, Perak",
     "postcode": "31950",
@@ -62122,7 +62627,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3589",
+    "id": "3617",
     "title": "1 Storey Terrace House",
     "address": "Jalan Impiana 31, Taman Impiana Bidor, 35500 Bidor, Perak",
     "postcode": "35500",
@@ -62139,7 +62644,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3590",
+    "id": "3618",
     "title": "2 Storey Terrace House",
     "address": "Laluan Lapangan Perdana 6, Panorama Lapangan Perdana, 31650 Ipoh, Perak",
     "postcode": "31650",
@@ -62156,7 +62661,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3591",
+    "id": "3619",
     "title": "2 Storey Terrace House",
     "address": "No. 14, Laluan Chepor Permai 3, Taman Chepor Permai, 31200 Chemor, Perak",
     "postcode": "31200",
@@ -62173,7 +62678,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3592",
+    "id": "3620",
     "title": "1 Storey Terrace House",
     "address": "Jalan Gerbang Tanjong 9, Gerbang Tanjong Idaman, 31250 Tanjong Rambutan, Perak",
     "postcode": "31250",
@@ -62190,7 +62695,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3593",
+    "id": "3621",
     "title": "1.5 Storey Terrace House",
     "address": "No. 24, Laluan Kelebang Jaya 41, Taman Klebang Jaya, 31200 Chemor, Perak",
     "postcode": "31200",
@@ -62207,7 +62712,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3594",
+    "id": "3622",
     "title": "2.5 Storey Terrace House",
     "address": "Persiaran Pegoh Aman 10, Taman Pegoh, 31500 Lahat, Perak",
     "postcode": "31500",
@@ -62224,7 +62729,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3595",
+    "id": "3623",
     "title": "2 Storey Terrace House",
     "address": "No. 222, Jalan SM5A/9, Fasa 2D, 32040 Seri Manjung, Perak",
     "postcode": "32040",
@@ -62241,7 +62746,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3596",
+    "id": "3624",
     "title": "Apartment",
     "address": "Unit No. J-5-16, Jalan Klebang Sentosa 2, Apartmen Casa Klebang 1, 31200 Chemor, Perak",
     "postcode": "31200",
@@ -62258,7 +62763,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3597",
+    "id": "3625",
     "title": "2.5 Storey Terrace House",
     "address": "No. 8, Lorong Bukit Minyak Utama 20, Taman Bukit Minyak Utama, 14000 Bukit Mertajam, Penang",
     "postcode": "14000",
@@ -62275,7 +62780,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3598",
+    "id": "3626",
     "title": "2 Storey Detached House",
     "address": "Lot 362026, Lorong Jalapang 44/7, RRT Jelapang Tambahan, 30020 Ipoh, Perak",
     "postcode": "30020",
@@ -62292,7 +62797,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3599",
+    "id": "3627",
     "title": "1 Storey Terrace House",
     "address": "No. 357, Jalan KS 6, Kulim Square, 09000 Lunas, Kedah",
     "postcode": "09000",
@@ -62309,7 +62814,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3600",
+    "id": "3628",
     "title": "Semi Detached Industrial Factory",
     "address": "No. 6, Jalan Industri Tangkas 2, Taman Industri Tangkas, 14000 Bukit Mertajam, Seberang Perai Tengah, Penang",
     "postcode": "14000",
@@ -62326,7 +62831,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3601",
+    "id": "3629",
     "title": "2.5 Storey Terrace House",
     "address": "No. 3, Lorong Mesra Permai 3, Taman Mesra Permai, 13400 Butterworth, Penang",
     "postcode": "13400",
@@ -62343,7 +62848,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3602",
+    "id": "3630",
     "title": "1 Storey Terrace House",
     "address": "No. 81, Taman Pertama, 06010 Changloon, Kedah",
     "postcode": "06010",
@@ -62360,7 +62865,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3603",
+    "id": "3631",
     "title": "Service Apartment",
     "address": "Unit No. 17-03, Blok B, Laman Damai, Persiaran Aliff Harmoni Utama, Country Garden Sentral, 81200 Johor Bahru, Johor",
     "postcode": "81200",
@@ -62377,7 +62882,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3604",
+    "id": "3632",
     "title": "Service Apartment",
     "address": "Unit No. 19-05, Residensi Idaman Ria, Jalan Susur Idaman, Nusa Idaman, 79100 Iskandar Puteri, Johor",
     "postcode": "79100",
@@ -62394,7 +62899,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3605",
+    "id": "3633",
     "title": "Service Apartment",
     "address": "Unit No. C-24-02, Residensi Idaman Ria, Jalan Susur Idaman, Nusa Idaman, 79100 Iskandar Puteri, Johor",
     "postcode": "79100",
@@ -62411,7 +62916,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3606",
+    "id": "3634",
     "title": "1 Storey Terrace House",
     "address": "Jalan Selayang 13, Taman Pasir Putih, 81700 Pasir Gudang, Johor",
     "postcode": "81700",
@@ -62428,7 +62933,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3607",
+    "id": "3635",
     "title": "1 Storey Semi Detached House",
     "address": "No. 10, Jalan 1, Taman Dato Amar Diraja, 86000 Kluang, Johor",
     "postcode": "86000",
@@ -62445,7 +62950,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3608",
+    "id": "3636",
     "title": "2 Storey Terrace House",
     "address": "No. 7-4, Jalan Murni 2, Taman Temiang Murni, Jalan Kim Kee, 84000 Muar, Johor",
     "postcode": "84000",
@@ -62462,7 +62967,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3609",
+    "id": "3637",
     "title": "2 Storey Terrace House",
     "address": "No. 23A, Jalan Kemuning 1, Taman Perling, 85300 Labis, Johor",
     "postcode": "85300",
@@ -62479,7 +62984,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3610",
+    "id": "3638",
     "title": "2 Storey Terrace House",
     "address": "No. 28, Jalan Kelapa Sawit, Taman Soga, 83000 Batu Pahat, Johor",
     "postcode": "83000",
@@ -62496,7 +63001,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3611",
+    "id": "3639",
     "title": "1 Storey Terrace House",
     "address": "No. 11, Jalan Limau 3, Taman Bintang, 86400 Parit Raja, Johor",
     "postcode": "86400",
@@ -62513,7 +63018,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3612",
+    "id": "3640",
     "title": "2 Storey Terrace House",
     "address": "No. 50, Jalan Indah 7/10, Taman Bukit Indah, 79100, Iskandar Puteri, Johor",
     "postcode": "79100",
@@ -62530,7 +63035,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3613",
+    "id": "3641",
     "title": "2 Storey Terrace House",
     "address": "No. 5, Jalan Sulaiman Ninam Shah 3, Taman Tun Sulaiman Ninam Shah, Jalan Junid, 84000 Muar, Johor",
     "postcode": "84000",
@@ -62547,7 +63052,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3614",
+    "id": "3642",
     "title": "1 Storey Detached House",
     "address": "No. 7, Jalan Cheng Poh, 85300, Labis, Johor",
     "postcode": "85300",
@@ -62564,7 +63069,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3615",
+    "id": "3643",
     "title": "2 Storey Terrace House",
     "address": "Jalan Indah 7/10, Taman Bukit Indah, 79100, Iskandar Puteri, Johor",
     "postcode": "79100",
@@ -62581,7 +63086,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3616",
+    "id": "3644",
     "title": "2 Storey Terrace House",
     "address": "No. 61, Jalan Mida 1, Taman Mida, 85000 Segamat, Johor",
     "postcode": "85000",
@@ -62598,7 +63103,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3617",
+    "id": "3645",
     "title": "1 Storey Terrace House",
     "address": "No. 7, Jalan Melur 1, Taman Sri Alam, 85100, Batu Anam, Johor",
     "postcode": "85100",
@@ -62615,7 +63120,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3618",
+    "id": "3646",
     "title": "2 Storey Terrace House",
     "address": "Jalan Sulaiman Ninam Shah 3, Taman Tun Sulaiman Ninam Shah, Jalan Junid, 84000 Muar, Johor",
     "postcode": "84000",
@@ -62632,7 +63137,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3619",
+    "id": "3647",
     "title": "1 Storey Terrace House",
     "address": "Jalan Melur 1, Taman Sri Alam, 85100, Batu Anam, Johor",
     "postcode": "85100",
@@ -62649,7 +63154,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3620",
+    "id": "3648",
     "title": "3 Storey Shop Office",
     "address": "No. 5, Jalan Yayasan Jaya 2, Taman Yayasan Jaya, 85000 Segamat, Johor",
     "postcode": "85000",
@@ -62666,7 +63171,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3621",
+    "id": "3649",
     "title": "1 Storey Terrace House",
     "address": "No. 52, Jalan Terkukur, Taman Sia Her Yam, 85000 Segamat, Johor",
     "postcode": "85000",
@@ -62683,7 +63188,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3622",
+    "id": "3650",
     "title": "1 Storey Detached House",
     "address": "No. 7, Jalan Cheng Poh, 85300 Labis, Johor",
     "postcode": "85300",
@@ -62700,7 +63205,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3623",
+    "id": "3651",
     "title": "Agricultural Land",
     "address": "Lot 1079, Kampung Selumpur Jalan Lebuhraya Kuantan, Kampung Selumpur, 85000 Segamat, Johor",
     "postcode": "85000",
@@ -62717,7 +63222,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3624",
+    "id": "3652",
     "title": "3 Storey Shop Office",
     "address": "No. 9, Jalan Yayasan Jaya 1, Taman Yayasan Jaya (Pusat Perdagangan Taman Yayasan Jaya), 85010 Segamat, Johor",
     "postcode": "85010",
@@ -62734,7 +63239,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3625",
+    "id": "3653",
     "title": "1 Storey Terrace House",
     "address": "No. 21, Jalan Murni 3, Taman Murni, 86000 Kluang, Johor",
     "postcode": "86000",
@@ -62751,7 +63256,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3626",
+    "id": "3654",
     "title": "1 Storey Terrace House",
     "address": "No. 36, Jalan Banang Height 9, Taman Banang Heights, 83000 Batu Pahat, Johor",
     "postcode": "83000",
@@ -62768,7 +63273,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3627",
+    "id": "3655",
     "title": "Apartment",
     "address": "Unit No. C-07-04, Blok C, Residensi Idaman, Jalan Idaman 9, Taman Nusa Idaman, 79100 Iskandar Puteri, Johor",
     "postcode": "79100",
@@ -62785,7 +63290,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3628",
+    "id": "3656",
     "title": "1 Storey Detached House",
     "address": "No. 4, Lorong Benar, Taman Kerjasama, 86000 Kluang, Johor",
     "postcode": "86000",
@@ -62802,7 +63307,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3629",
+    "id": "3657",
     "title": "Apartment",
     "address": "Blok P, Taman Seri Setanggi, 80250 Johor Bahru, Johor",
     "postcode": "80250",
@@ -62819,7 +63324,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3630",
+    "id": "3658",
     "title": "Apartment",
     "address": "Blok B, Pangsapuri Sri Akasia, Jalan Persisiran Titiwangsa Utama, Taman Tampoi Indah, 81200 Johor Bahru, Johor",
     "postcode": "81200",
@@ -62836,7 +63341,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3631",
+    "id": "3659",
     "title": "Service Apartment",
     "address": "Unit No. 21-08, Block A, Pangsapuri Kempas Indah, Jalan Kempas Indah, Taman Kempas Indah, 81300 Johor Bahru, Johor",
     "postcode": "81300",
@@ -62853,7 +63358,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3632",
+    "id": "3660",
     "title": "2 Storey Terrace House",
     "address": "No. 195, Jalan Scientex Jaya 8, Taman Scientex, 81400 Senai, Johor",
     "postcode": "81400",
@@ -62870,7 +63375,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3633",
+    "id": "3661",
     "title": "Apartment",
     "address": "Unit No. 02-05, Blok P, Taman Seri Setanggi, 80250 Johor Bahru, Johor",
     "postcode": "80250",
@@ -62887,7 +63392,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3634",
+    "id": "3662",
     "title": "1 Storey Terrace House",
     "address": "No. 122, Jalan Seri Impian 7/47, Bandar Seri Impian, 86000 Kluang, Johor",
     "postcode": "86000",
@@ -62904,7 +63409,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3635",
+    "id": "3663",
     "title": "2 Storey Terrace House",
     "address": "No. 32, Jalan Bukit Kempas 4/8, Taman Bukit Kempas, 81200 Johor Bahru, Johor",
     "postcode": "81200",
@@ -62921,7 +63426,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3636",
+    "id": "3664",
     "title": "3 Storey Terrace House",
     "address": "No. 1, Jalan Kempas Utama 1/9, Taman Kempas Utama, 81300 Johor Bahru, Johor",
     "postcode": "81300",
@@ -62938,7 +63443,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3637",
+    "id": "3665",
     "title": "1 Storey Terrace House",
     "address": "No. 32, Jalan Saujana Desa 2, Taman Saujana, 86000 Kluang, Johor",
     "postcode": "86000",
@@ -62955,7 +63460,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3638",
+    "id": "3666",
     "title": "2 Storey Cluster House",
     "address": "No. 31, Jalan Mutiara Bestari 22, Taman Mutiara Bestari, 81300 Skudai, Johor",
     "postcode": "81300",
@@ -62972,7 +63477,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3639",
+    "id": "3667",
     "title": "Apartment",
     "address": "Unit No. G1-4, Block 13A, Vista Seri Alam, Persiaran Seri Alam, Bandar Seri Alam, 81750 Masai, Johor",
     "postcode": "81750",
@@ -62989,7 +63494,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3640",
+    "id": "3668",
     "title": "2 Storey Terrace House",
     "address": "No. 37, Jalan PI 7/4, Taman Pulai Indah, 81110 Johor Bahru, Johor",
     "postcode": "81110",
@@ -63006,7 +63511,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3641",
+    "id": "3669",
     "title": "1 Storey Terrace House",
     "address": "No. 2, Jalan Dedaru 16, Taman Megah Ria, 81750 Masai, Johor",
     "postcode": "81750",
@@ -63023,7 +63528,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3642",
+    "id": "3670",
     "title": "2 Storey Terrace House",
     "address": "No. 56, Jalan Indah 2/4, Taman Kluang Indah, 86000 Kluang, Johor",
     "postcode": "86000",
@@ -63040,7 +63545,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3643",
+    "id": "3671",
     "title": "Apartment",
     "address": "Unit No. #08-11, Blok B, Pangsapuri Sri Akasia, Jalan Persisiran Titiwangsa Utama, Taman Tampoi Indah, 81200 Johor Bahru, Johor",
     "postcode": "81200",
@@ -63057,7 +63562,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3644",
+    "id": "3672",
     "title": "1 Storey Terrace House",
     "address": "Jalan Dedaru 16, Taman Megah Ria, 81750 Masai, Johor",
     "postcode": "81750",
@@ -63074,7 +63579,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3645",
+    "id": "3673",
     "title": "1 Storey Terrace House",
     "address": "No. 40, Jalan Indah 28/16, Taman Bukit Indah, 79100 Iskandar Puteri, Johor",
     "postcode": "79100",
@@ -63091,7 +63596,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3646",
+    "id": "3674",
     "title": "2 Storey Terrace House",
     "address": "No. 23, Jalan Bayu 7/8, Taman Nusa Bayu, 79250 Iskandar Puteri, Johor",
     "postcode": "79250",
@@ -63108,7 +63613,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3647",
+    "id": "3675",
     "title": "1 Storey Terrace House",
     "address": "No. 17, Jalan Kemajuan 15, Taman Universiti, 81300 Skudai, Johor",
     "postcode": "81300",
@@ -63125,7 +63630,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3648",
+    "id": "3676",
     "title": "2 Storey Terrace House",
     "address": "No. 14, Jalan Lembah 58, Bandar Seri Alam, 81750 Masai, Johor",
     "postcode": "81750",
@@ -63142,7 +63647,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3649",
+    "id": "3677",
     "title": "Service Apartment",
     "address": "Unit No. #03-03, Blok B, Pangsapuri Setia Tropika, Taman Setia Tropika, 81200 Johor Bahru, Johor",
     "postcode": "81200",
@@ -63159,7 +63664,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3650",
+    "id": "3678",
     "title": "2 Storey Terrace House",
     "address": "No. 13, Jalan Melati 8, Taman Sri Penawar, 81930 Bandar Penawar, Johor",
     "postcode": "81930",
@@ -63176,7 +63681,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3651",
+    "id": "3679",
     "title": "2 Storey Semi Detached House",
     "address": "No. 56, Jalan Pesona 14, Taman Pelangi Indah, 81800 Ulu Tiram, Johor",
     "postcode": "81800",
@@ -63193,7 +63698,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3652",
+    "id": "3680",
     "title": "2 Storey Semi Detached House",
     "address": "No. 2, Jalan Redang 1/5, Taman Redang, 81100 Johor Bahru, Johor",
     "postcode": "81100",
@@ -63210,7 +63715,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3653",
+    "id": "3681",
     "title": "Apartment",
     "address": "Unit No. DSA 4/5-01, Block 4, Desa Skudai Apartment, Jalan Sejahtera 15, Taman Desa Skudai, 81300 Skudai, Johor",
     "postcode": "81300",
@@ -63227,7 +63732,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3654",
+    "id": "3682",
     "title": "2 Storey Terrace House",
     "address": "Jalan PI 6/1, Taman Pulai Indah, 81110 Johor Bahru, Johor",
     "postcode": "81110",
@@ -63244,7 +63749,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3655",
+    "id": "3683",
     "title": "Service Apartment",
     "address": "Residensi Pandan, Jalan Pandan Ria 7, Pusat Perdagangan Pandan, 81100 Johor Bahru, Johor",
     "postcode": "81100",
@@ -63261,7 +63766,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3656",
+    "id": "3684",
     "title": "1.5 Storey Terrace House",
     "address": "No. 202, Jalan Rawa 1, Taman Perling, 81200 Johor Bahru, Johor",
     "postcode": "81200",
@@ -63278,7 +63783,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3657",
+    "id": "3685",
     "title": "Service Apartment",
     "address": "Block A, Pangsapuri Meridian Medini, Jalan Legoland, Bandar Medini Iskandar, 79250 Iskandar Puteri, Johor",
     "postcode": "79250",
@@ -63295,7 +63800,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3658",
+    "id": "3686",
     "title": "Service Apartment",
     "address": "Unit No. #13-03, Blok B, Residensi Seri Mega, Jalan Kempas 14, Taman Megah Ria, 81750 Masai, Johor",
     "postcode": "81750",
@@ -63312,7 +63817,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3659",
+    "id": "3687",
     "title": "Flat",
     "address": "Unit No. B-05-05, Jalan Impian Emas 25, Taman Impian Ehsan, 81300 Skudai, Johor",
     "postcode": "81300",
@@ -63329,7 +63834,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3660",
+    "id": "3688",
     "title": "2 Storey Terrace House",
     "address": "No. 24, Jalan Kemboja 8, Bandar Bestari Perdana, 81700 Pasir Gudang, Johor",
     "postcode": "81700",
@@ -63346,7 +63851,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3661",
+    "id": "3689",
     "title": "1 Storey Terrace House",
     "address": "No. 41, Jalan Panti, Taman Johor, 81200 Johor Bahru, Johor",
     "postcode": "81200",
@@ -63363,7 +63868,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3662",
+    "id": "3690",
     "title": "1 Storey Terrace House",
     "address": "No.846, Jalan Senai Utama 4/3, Taman Senai Utama, 81400 Senai, Johor",
     "postcode": "81400",
@@ -63380,7 +63885,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3663",
+    "id": "3691",
     "title": "1 Storey Terrace House",
     "address": "No. 49, Jalan Nangka, Taman Kota Jaya, 81900 Kota Tinggi, Johor",
     "postcode": "81900",
@@ -63397,7 +63902,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3664",
+    "id": "3692",
     "title": "1 Storey Terrace House",
     "address": "No. 86, Jalan Berjasa 3, Taman Timur, 81000 Kulai, Johor",
     "postcode": "81000",
@@ -63414,7 +63919,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3665",
+    "id": "3693",
     "title": "2 Storey Terrace House",
     "address": "No. 57, Jalan Pulasan 29, Taman Kota Masai, 81700, Pasir Gudang, Johor",
     "postcode": "81700",
@@ -63431,7 +63936,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3666",
+    "id": "3694",
     "title": "Apartment",
     "address": "Unit No. #11-14, Pangsapuri Epik, Jalan Suria Muafakat Utama, Taman Suria Muafakat, 81200, Johor Bahru, Johor",
     "postcode": "81200",
@@ -63448,7 +63953,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3667",
+    "id": "3695",
     "title": "Apartment",
     "address": "Unit No. 04-06, Block A2, Jalan Idaman Utama, Taman Larkin Idaman, 80350 Johor Bahru, Johor",
     "postcode": "80350",
@@ -63465,7 +63970,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3668",
+    "id": "3696",
     "title": "Apartment",
     "address": "Blok B2, Pangsapuri Jentayu, Jalan Pulai Harmoni 3, Bandar Baru Kangkar Pulai, 81110 Kangkar Pulai, Johor",
     "postcode": "81110",
@@ -63482,7 +63987,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3669",
+    "id": "3697",
     "title": "1 Storey Terrace House",
     "address": "Jalan Nangka, Taman Kota Jaya, 81900 Kota Tinggi, Johor",
     "postcode": "81900",
@@ -63499,7 +64004,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3670",
+    "id": "3698",
     "title": "Apartment",
     "address": "Unit No. C-31-03, Blok C, Pangsapuri Meridian Medini, Jalan Legoland, Bandar Medini Iskandar, 79250 Iskandar Puteri, Johor",
     "postcode": "79250",
@@ -63516,7 +64021,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3671",
+    "id": "3699",
     "title": "Apartment",
     "address": "Unit No. #06-12, Block 1, Idaman Senibong, Jalan Persiaran Senibong, Taman Bayu Senibong, 81750, Masai, Johor",
     "postcode": "81750",
@@ -63533,7 +64038,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3672",
+    "id": "3700",
     "title": "Service Apartment",
     "address": "Unit No. #07-12, Block A, Pangsapuri Meridian Medini, Jalan Legoland, Bandar Medini Iskandar, 79250 Iskandar Puteri, Johor",
     "postcode": "79250",
@@ -63550,7 +64055,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3673",
+    "id": "3701",
     "title": "3 Storey Terrace Shop Office",
     "address": "No. 7, Jalan Sejahtera Utama, Taman Sejahtera, 86900 Endau, Johor",
     "postcode": "86900",
@@ -63567,7 +64072,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3674",
+    "id": "3702",
     "title": "Service Apartment",
     "address": "Unit No. #22-04, Residensi Pandan, Jalan Pandan Ria 7, Pusat Perdagangan Pandan, 81100 Johor Bahru, Johor",
     "postcode": "81100",
@@ -63584,7 +64089,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3675",
+    "id": "3703",
     "title": "1 Storey Terrace House",
     "address": "Jalan Senai Utama 4/3, Taman Senai Utama, 81400 Senai, Johor",
     "postcode": "81400",
@@ -63601,7 +64106,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3676",
+    "id": "3704",
     "title": "1 Storey Terrace House",
     "address": "Jalan Berjasa 3, Taman Timur, 81000 Kulai, Johor",
     "postcode": "81000",
@@ -63618,7 +64123,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3677",
+    "id": "3705",
     "title": "2 Storey Terrace House",
     "address": "No. 67, Jalan Bayu 34, Bandar Seri Alam, 81750, Masai, Johor",
     "postcode": "81750",
@@ -63635,7 +64140,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3678",
+    "id": "3706",
     "title": "2 Storey Terrace House",
     "address": "No. 15, Jalan Kekabu 8, Taman Desa Cemerlang, 81800 Ulu Tiram, Johor",
     "postcode": "81800",
@@ -63652,7 +64157,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3679",
+    "id": "3707",
     "title": "3 Storey Terrace Shop Office",
     "address": "No. 8, Jalan Sejahtera Utama, Taman Sejahtera, 86900 Endau, Mersing, Johor",
     "postcode": "86900",
@@ -63669,7 +64174,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3680",
+    "id": "3708",
     "title": "1 Storey Terrace House",
     "address": "No. 20, Jalan 10/7, Taman Air Biru, 81700, Pasir Gudang, Johor",
     "postcode": "81700",
@@ -63686,7 +64191,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3681",
+    "id": "3709",
     "title": "4 Storey Shop Office",
     "address": "No. 407, Jalan Kenanga 29/10, Bandar Indahpura, 81000 Kulai, Johor",
     "postcode": "81000",
@@ -63703,7 +64208,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3682",
+    "id": "3710",
     "title": "2 Storey Terrace House",
     "address": "Jalan Nusaria 6/6, Taman Nusantara, 81550 Gelang Patah, Johor",
     "postcode": "81550",
@@ -63720,7 +64225,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3683",
+    "id": "3711",
     "title": "2 Storey Terrace House",
     "address": "Jalan Intan 5, Taman Cahaya Masai, 81700 Pasir Gudang, Johor",
     "postcode": "81700",
@@ -63737,7 +64242,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3684",
+    "id": "3712",
     "title": "1 Storey Terrace House",
     "address": "Jalan Bunga Dedap, Taman Aman, 81400 Senai, Johor",
     "postcode": "81400",
@@ -63754,7 +64259,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3685",
+    "id": "3713",
     "title": "1 Storey Terrace House",
     "address": "No. 2447, Jalan Belian 2, Bandar Putra, 81000 Kulai, Johor",
     "postcode": "81000",
@@ -63771,7 +64276,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3686",
+    "id": "3714",
     "title": "1 Storey Terrace House",
     "address": "No. 75, Jalan Penyiaran 26, Taman Universiti, 81300 Skudai, Johor",
     "postcode": "81300",
@@ -63788,7 +64293,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3687",
+    "id": "3715",
     "title": "Apartment",
     "address": "Unit No. #02-08, Pangsapuri Adamai, Lorong 2C, Jalan Abdul Samad, 80100 Johor Bahru, Johor",
     "postcode": "80100",
@@ -63805,7 +64310,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3688",
+    "id": "3716",
     "title": "Terrace House",
     "address": "Jalan Raja Udang 3, Bandar Putra, 81000 Kulai, Johor",
     "postcode": "81000",
@@ -63822,7 +64327,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3689",
+    "id": "3717",
     "title": "1 Storey Terrace Shop",
     "address": "No. 107, Jalan Pengerang, Kampung Baru Sungai Rengit, 81600 Pengerang, Johor",
     "postcode": "81600",
@@ -63839,7 +64344,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3690",
+    "id": "3718",
     "title": "1 Storey Terrace House",
     "address": "No. 63, Jalan Tasik Indah 7/5, Taman Tasik Indah, 86000 Kluang, Johor",
     "postcode": "86000",
@@ -63856,7 +64361,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3691",
+    "id": "3719",
     "title": "Flat",
     "address": "Unit No. F-02-05, Block F, Pangsapuri Sri Intan, Jalan Tasek, Bandar Seri Alam, 81750 Masai, Johor",
     "postcode": "81750",
@@ -63873,7 +64378,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3692",
+    "id": "3720",
     "title": "Town House",
     "address": "No. 6, Block A, Laman Impian Emas Satu, Taman Impian Emas, 81300 Skudai, Johor",
     "postcode": "81300",
@@ -63890,7 +64395,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3693",
+    "id": "3721",
     "title": "2 Storey Terrace House",
     "address": "No. 42, Jalan Nusaria 6/17, Taman Nusantara, 79200 Iskandar Puteri, Johor",
     "postcode": "79200",
@@ -63907,7 +64412,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3694",
+    "id": "3722",
     "title": "2 Storey Terrace House",
     "address": "Jalan Ledang 22, Taman Bukit Tiram, 81800 Ulu Tiram, Johor",
     "postcode": "81800",
@@ -63924,7 +64429,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3695",
+    "id": "3723",
     "title": "2 Storey Terrace House",
     "address": "No. 12, Jalan Sierra Perdana 2/2, Taman Sierra Perdana, 81750 Masai, Johor",
     "postcode": "81750",
@@ -63941,7 +64446,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3696",
+    "id": "3724",
     "title": "2 Storey Shop Office",
     "address": "No. 30, Jalan Saujana Perdana 2, Taman Saujana, 86000, Kluang, Johor",
     "postcode": "86000",
@@ -63958,7 +64463,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3697",
+    "id": "3725",
     "title": "2 Storey Terrace House",
     "address": "No. 19, Jalan 14/3, Taman Sri Kluang, 86000, Kluang, Johor",
     "postcode": "86000",
@@ -63975,7 +64480,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3698",
+    "id": "3726",
     "title": "2 Storey Terrace House",
     "address": "No. 1278, Jalan Pulai Jaya 42, Bandar Pulai Jaya, 81300 Skudai, Johor",
     "postcode": "81300",
@@ -63992,7 +64497,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3699",
+    "id": "3727",
     "title": "Apartment",
     "address": "Blok M, Pangsapuri Lily & Jasmine, Jalan Persisiran Titiwangsa Utama, Taman Tampoi Indah, 81200 Johor Bahru, Johor",
     "postcode": "81200",
@@ -64009,7 +64514,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3700",
+    "id": "3728",
     "title": "Shop Unit",
     "address": "Kompleks Perniagaan Medan Kota, Jalan Yusof / Jalan Tambatan, 81900 Kota Tinggi, Johor",
     "postcode": "81900",
@@ -64026,7 +64531,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3701",
+    "id": "3729",
     "title": "Service Apartment",
     "address": "Unit No. #18-10, Blok B, Pangsapuri Suriamas, Jalan Serantau, Taman Dato Onn, 80350 Johor Bahru, Johor",
     "postcode": "80350",
@@ -64043,7 +64548,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3702",
+    "id": "3730",
     "title": "2 Storey Terrace House",
     "address": "No. 13, Jalan Nusaria 6/6, Taman Nusantara, 81550 Gelang Patah, Johor",
     "postcode": "81550",
@@ -64060,7 +64565,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3703",
+    "id": "3731",
     "title": "2 Storey Terrace House",
     "address": "No. 16, Jalan Intan 5, Taman Cahaya Masai, 81700 Pasir Gudang, Johor",
     "postcode": "81700",
@@ -64077,7 +64582,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3704",
+    "id": "3732",
     "title": "1 Storey Terrace House",
     "address": "No. 134-8, Jalan Treh 1, Taman Sri Treh 1, Jalan Bukit Treh, 84000 Muar, Johor",
     "postcode": "84000",
@@ -64094,7 +64599,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3705",
+    "id": "3733",
     "title": "2 Storey Terrace House",
     "address": "No. 153, Jalan Seri 12, Taman Sri Bakri III, 84200 Muar, Johor",
     "postcode": "84200",
@@ -64111,7 +64616,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3706",
+    "id": "3734",
     "title": "2 Storey Cluster House",
     "address": "No. 48, Jalan Akasia 1/3, Taman Akasia, 86000 Kluang, Johor",
     "postcode": "86000",
@@ -64128,7 +64633,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3707",
+    "id": "3735",
     "title": "3 Storey Terrace House",
     "address": "No. 44, Jalan Pulai Mutiara 11/5, Taman Pulai Mutiara 2, 81300 Johor Bahru, Johor",
     "postcode": "81300",
@@ -64145,7 +64650,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3708",
+    "id": "3736",
     "title": "Apartment",
     "address": "Unit No. M-3-6, Blok M, Pangsapuri Lily & Jasmine, Jalan Persisiran Titiwangsa Utama, Taman Tampoi Indah, 81200 Johor Bahru, Johor",
     "postcode": "81200",
@@ -64162,7 +64667,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3709",
+    "id": "3737",
     "title": "Shop Unit",
     "address": "Unit No. FF-08, Kompleks Perniagaan Medan Kota, Jalan Yusof / Jalan Tambatan, 81900 Kota Tinggi, Johor",
     "postcode": "81900",
@@ -64179,7 +64684,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3710",
+    "id": "3738",
     "title": "1 Storey Terrace House",
     "address": "No. 23, Jalan Bunga Dedap, Taman Aman, 81400 Senai, Johor",
     "postcode": "81400",
@@ -64196,7 +64701,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3711",
+    "id": "3739",
     "title": "2 Storey Terrace House",
     "address": "No. 159, Jalan Raja Udang 3, Bandar Putra, 81000 Kulai, Johor",
     "postcode": "81000",
@@ -64213,7 +64718,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3712",
+    "id": "3740",
     "title": "Town House",
     "address": "No. 6 (Unit No. A-G-6), Block A, Laman Impian Emas Satu, Jalan Impian Emas 19, Taman Impian Emas, 81300 Skudai, Johor",
     "postcode": "81300",
@@ -64230,7 +64735,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3713",
+    "id": "3741",
     "title": "2 Storey Terrace House",
     "address": "Jalan Nusaria 6/17, Taman Nusantara, 79200 Iskandar Puteri, Johor",
     "postcode": "79200",
@@ -64247,7 +64752,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3714",
+    "id": "3742",
     "title": "2 Storey Shop Office",
     "address": "No. 30, Jalan Saujana Perdana 2, Taman Saujana, 86000 Kluang, Johor",
     "postcode": "86000",
@@ -64264,7 +64769,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3715",
+    "id": "3743",
     "title": "2 Storey Terrace House",
     "address": "No. 19, Jalan 14/3, Taman Sri Kluang, 86000 Kluang, Johor",
     "postcode": "86000",
@@ -64281,7 +64786,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3716",
+    "id": "3744",
     "title": "Apartment",
     "address": "Unit No. #16-05, Pangsapuri Epik, Jalan Suria Muafakat Utama, Taman Suria Muafakat, 80350 Johor Bahru, Johor",
     "postcode": "80350",
@@ -64298,7 +64803,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3717",
+    "id": "3745",
     "title": "Apartment",
     "address": "Unit No. 05-01, Block B, Pangsapuri Seri Mutiara (also know as Seri Mutiara Apartments), Jalan Persiaran Seri Alam, Bandar Seri Alam, 81750 Masai, Johor",
     "postcode": "81750",
@@ -64315,7 +64820,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3718",
+    "id": "3746",
     "title": "Apartment",
     "address": "Unit No. #03-06, Tingkat 3, Blok D, Jalan Cenderai 17, Bandar Baru Kota Puteri, 81750 Masai, Johor",
     "postcode": "81750",
@@ -64332,7 +64837,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3719",
+    "id": "3747",
     "title": "Agricultural Land",
     "address": "Lot 788, Adjacent to Taman Tasik, Kampong Jawa, 85000 Segamat, Johor",
     "postcode": "85000",
@@ -64349,7 +64854,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3720",
+    "id": "3748",
     "title": "Apartment",
     "address": "Unit No. S-05-12, Block S, Jalan Permas 7, Bandar Baru Permas Jaya, 81750, Masai, Johor",
     "postcode": "81750",
@@ -64366,7 +64871,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3721",
+    "id": "3749",
     "title": "Condominium",
     "address": "Block C, Pangsapuri Seri Mutiara, Jalan Persiran Seri Alam, Bandar Seri Alam, 81750 Masai, Johor",
     "postcode": "81750",
@@ -64383,7 +64888,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3722",
+    "id": "3750",
     "title": "1 Storey Terrace House",
     "address": "No. 15, Jalan Santalia 4, Taman Flora Heights, 81700 Pasir Gudang, Johor",
     "postcode": "81700",
@@ -64400,7 +64905,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3723",
+    "id": "3751",
     "title": "Apartment",
     "address": "Block A, Pangsapuri Ria, Jalan Utama 1, Taman D'Utama, 81200 Johor Bahru, Johor",
     "postcode": "81200",
@@ -64417,7 +64922,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3724",
+    "id": "3752",
     "title": "2 Storey Terrace House",
     "address": "Jalan Nusaria 5/13, Taman Nusantara, 81550 Iskandar Puteri, Johor",
     "postcode": "81550",
@@ -64434,7 +64939,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3725",
+    "id": "3753",
     "title": "Terrace House",
     "address": "Jalan Gemilang 6, Taman Seri Gemilang, 84000, Johor",
     "postcode": "84000",
@@ -64451,7 +64956,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3726",
+    "id": "3754",
     "title": "2 Storey Terrace House",
     "address": "No. 37, Jalan Hang Tuah 20, Taman Skudai Baru, 81300 Skudai, Johor",
     "postcode": "81300",
@@ -64468,7 +64973,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3727",
+    "id": "3755",
     "title": "2 Storey Semi Detached House",
     "address": "Jalan Molek 2/17, Taman Molek, 81100 Johor Bahru, Johor",
     "postcode": "81100",
@@ -64485,7 +64990,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3728",
+    "id": "3756",
     "title": "Apartment",
     "address": "Unit No. F-03A-02, Blok F, Jalan Dato Jaafar, Apartment Larkin Residence, 80350 Johor Bahru, Johor",
     "postcode": "80350",
@@ -64502,7 +65007,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3729",
+    "id": "3757",
     "title": "1 Storey Terrace House",
     "address": "Jalan Hang Jebat 4, Taman Skudai Baru, 81300 Skudai, Johor",
     "postcode": "81300",
@@ -64519,7 +65024,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3730",
+    "id": "3758",
     "title": "2 Storey Terrace House",
     "address": "No. 112, Jalan Tasik Indah 5/1, Taman Tasik Indah, 86000 Kluang, Johor",
     "postcode": "86000",
@@ -64536,7 +65041,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3731",
+    "id": "3759",
     "title": "Apartment",
     "address": "Unit No. E-09-02, Nusa Heights Apartment, Jalan Gelang Patah, Taman Nusa Puncak, 81550 Gelang Patah, Johor",
     "postcode": "81550",
@@ -64553,7 +65058,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3732",
+    "id": "3760",
     "title": "2 Storey Terrace House",
     "address": "No. 79, Jalan Pulasan 16, Taman Kota Masai, 81700 Pasir Gudang, Johor",
     "postcode": "81700",
@@ -64570,7 +65075,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3733",
+    "id": "3761",
     "title": "Apartment",
     "address": "Unit No. #11-05, Blok Menara D, Pangsapuri Sri Impian, Jalan Larkin Perdana 1, Larkin Perdana, 80350 Johor Bahru, Johor",
     "postcode": "80350",
@@ -64587,7 +65092,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3734",
+    "id": "3762",
     "title": "2 Storey Terrace House",
     "address": "No. 234, Jalan Seri Impian 6/12, Bandar Seri Impian, 86000 Kluang, Johor",
     "postcode": "86000",
@@ -64604,7 +65109,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3735",
+    "id": "3763",
     "title": "1 Storey Terrace House",
     "address": "No. 12, Jalan Sierra Perdana 1/6, Taman Sierra Perdana, 81750 Masai, Johor",
     "postcode": "81750",
@@ -64621,7 +65126,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3736",
+    "id": "3764",
     "title": "2 Storey Terrace House",
     "address": "No. 2, Jalan Tasik Indah 6/8, Taman Tasik Indah, 86000 Kluang, Johor",
     "postcode": "86000",
@@ -64638,7 +65143,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3737",
+    "id": "3765",
     "title": "2 Storey Terrace House",
     "address": "No. 60, Jalan Penaga 4, Taman Pulai Hijauan, 81100, Kangkar Pulai, Johor",
     "postcode": "81100",
@@ -64655,7 +65160,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3738",
+    "id": "3766",
     "title": "Apartment",
     "address": "Unit No. F#03A-02, Blok F, Jalan Dato Jaafar, Apartment Larkin Residence, 80350 Johor Bahru, Johor",
     "postcode": "80350",
@@ -64672,7 +65177,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3739",
+    "id": "3767",
     "title": "2 Storey Terrace House",
     "address": "Jalan Pulasan 16, Taman Kota Masai, 81700 Pasir Gudang, Johor",
     "postcode": "81700",
@@ -64689,7 +65194,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3740",
+    "id": "3768",
     "title": "1 Storey Semi Detached House",
     "address": "No. 236, Jalan Seri Impian 9/18, Bandar Seri Impian, 86000 Kluang, Johor",
     "postcode": "86000",
@@ -64706,7 +65211,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3741",
+    "id": "3769",
     "title": "2 Storey Terrace House",
     "address": "No. 33, Jalan Pulai Mutiara 5/6, Taman Pulai Mutiara, 81300 Johor Bahru, Johor",
     "postcode": "81300",
@@ -64723,7 +65228,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3742",
+    "id": "3770",
     "title": "2 Storey Terrace House",
     "address": "Jalan Lagenda 32, Taman Lagenda Putra, 81000 Kulai, Johor",
     "postcode": "81000",
@@ -64740,7 +65245,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3743",
+    "id": "3771",
     "title": "Apartment",
     "address": "Blok E, Pangsapuri Lily & Jasmine, Jalan Persisiran Titiwangsa Utama, Taman Tampoi Indah, 81200 Johor Bahru, Johor",
     "postcode": "81200",
@@ -64757,7 +65262,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3744",
+    "id": "3772",
     "title": "2 Storey Terrace House",
     "address": "Jalan Scientex 16, Taman Scientex, Kelapa Sawit, 81030 Kulai, Johor",
     "postcode": "81030",
@@ -64774,7 +65279,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3745",
+    "id": "3773",
     "title": "2 Storey Terrace House",
     "address": "No. 1337, Jalan Scientex 25, Taman Scientex, Kelapa Sawit, 81030 Kulai, Johor",
     "postcode": "81030",
@@ -64791,7 +65296,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3746",
+    "id": "3774",
     "title": "2 Storey Terrace House",
     "address": "Jalan Puteri 1/9, Taman Puteri Wangsa, 81800 Ulu Tiram, Johor",
     "postcode": "81800",
@@ -64808,7 +65313,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3747",
+    "id": "3775",
     "title": "1 Storey Terrace House",
     "address": "No. 5, Jalan Santalia 4, Taman Flora Height, 81700 Pasir Gudang, Johor",
     "postcode": "81700",
@@ -64825,7 +65330,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3748",
+    "id": "3776",
     "title": "Apartment",
     "address": "Unit No. K-4-02, Block K, Pangsapuri Lily & Jasmine, Jalan Persisiran Titiwangsa Utama, Taman Tampoi Indah, 81200 Johor Bahru, Johor",
     "postcode": "81200",
@@ -64842,7 +65347,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3749",
+    "id": "3777",
     "title": "Apartment",
     "address": "Unit No. F-4-8, Skudai Villa, Jalan Aman, Taman Skudai Baru, 81300 Skudai, Johor",
     "postcode": "81300",
@@ -64859,7 +65364,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3750",
+    "id": "3778",
     "title": "2 Storey Terrace House",
     "address": "No. 38, Jalan Melur 1/5, Bandar Bestari Perdana, 81700 Pasir Gudang, Johor",
     "postcode": "81700",
@@ -64876,7 +65381,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3751",
+    "id": "3779",
     "title": "Apartment",
     "address": "Unit No. #16-02, Tingkat 16, Blok E, Dwi Mahkota Condominium, Jalan Susur 1/1, Persiaran Tanjung, Taman Bukit Alif, 81200 Johor Bahru, Johor",
     "postcode": "81200",
@@ -64893,7 +65398,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3752",
+    "id": "3780",
     "title": "1 Storey Terrace House",
     "address": "Jalan Tiong 12, Bandar Putra, 81000 Kulai, Johor",
     "postcode": "81000",
@@ -64910,7 +65415,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3753",
+    "id": "3781",
     "title": "2 Storey Terrace House",
     "address": "No. 20, Jalan Makmur 20, Taman Damai Jaya, 81200 Johor Bahru, Johor",
     "postcode": "81200",
@@ -64927,7 +65432,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3754",
+    "id": "3782",
     "title": "2 Storey Terrace House",
     "address": "No. 6, Jalan Bayan 34, Taman Megah Ria, 81750 Masai, Johor",
     "postcode": "81750",
@@ -64944,7 +65449,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3755",
+    "id": "3783",
     "title": "2 Storey Terrace House",
     "address": "No. 2, Jalan Glenmarie 1/9, Glenmarie Johor, 81100 Johor Bahru, Johor",
     "postcode": "81100",
@@ -64961,7 +65466,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3756",
+    "id": "3784",
     "title": "1 Storey Terrace House",
     "address": "Jalan Bangau 13, Bandar Putra, 81000 Kulai, Johor",
     "postcode": "81000",
@@ -64978,7 +65483,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3757",
+    "id": "3785",
     "title": "2 Storey Terrace House",
     "address": "Jalan Melati 10, Taman Sri Penawar, 81930 Bandar Penawar, Johor",
     "postcode": "81930",
@@ -64995,7 +65500,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3758",
+    "id": "3786",
     "title": "Service Apartment",
     "address": "Block A, Pangsapuri Meridian Medini, Jalan Legoland, Bandar Medini Iskandar, 79250 Iskandar Puteri, Johor",
     "postcode": "79250",
@@ -65012,7 +65517,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3759",
+    "id": "3787",
     "title": "2 Storey Terrace House",
     "address": "No. 6, Jalan Ceria 11, Taman Nusa Damai, 81700 Pasir Gudang, Johor",
     "postcode": "81700",
@@ -65029,7 +65534,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3760",
+    "id": "3788",
     "title": "Service Apartment",
     "address": "Unit No. #06-14, Block A, Pangsapuri Meridian Medini, Jalan Legoland, Bandar Medini Iskandar, 79250 Iskandar Puteri, Johor",
     "postcode": "79250",
@@ -65046,7 +65551,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3761",
+    "id": "3789",
     "title": "Apartment",
     "address": "Unit No. 15-02, Blok B, Pangsapuri Seri Mutiara, Jalan Persiaran Seri Alam, Bandar Seri Alam, 81750 Masai, Johor",
     "postcode": "81750",
@@ -65063,7 +65568,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3762",
+    "id": "3790",
     "title": "Apartment",
     "address": "Unit No. E-4-02, Blok E, Pangsapuri Lily & Jasmine, Jalan Persisiran Titiwangsa Utama, Taman Tampoi Indah, 81200 Johor Bahru, Johor",
     "postcode": "81200",
@@ -65080,7 +65585,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3763",
+    "id": "3791",
     "title": "2 Storey Terrace House",
     "address": "No. 6, Jalan Melati 10, Taman Sri Penawar, 81930 Bandar Penawar, Johor",
     "postcode": "81930",
@@ -65097,7 +65602,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3764",
+    "id": "3792",
     "title": "2 Storey Terrace House",
     "address": "No. 873, Jalan Lagenda 32, Taman Lagenda Putra, 81000 Kulai, Johor",
     "postcode": "81000",
@@ -65114,7 +65619,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3765",
+    "id": "3793",
     "title": "2 Storey Terrace House",
     "address": "No. 545, Jalan Scientex 16, Taman Scientex, Kelapa Sawit, 81030 Kulai, Johor",
     "postcode": "81030",
@@ -65131,7 +65636,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3766",
+    "id": "3794",
     "title": "2 Storey Terrace House",
     "address": "No. 20, Jalan Makmur 20, Taman Damai Jaya, 81300 Johor Bahru, Johor",
     "postcode": "81300",
@@ -65148,7 +65653,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3767",
+    "id": "3795",
     "title": "1 Storey Terrace House",
     "address": "No. 15410, Jalan Bangau 13, Bandar Putra, 81000 Kulai, Johor",
     "postcode": "15410",
@@ -65165,7 +65670,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3768",
+    "id": "3796",
     "title": "Apartment",
     "address": "Unit No. 15-02, Blok B, Pangsapuri Seri Mutiara, Persiaran Seri Alam, Bandar Seri Alam, 81750 Masai, Johor",
     "postcode": "81750",
@@ -65182,7 +65687,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3769",
+    "id": "3797",
     "title": "Vacant Land",
     "address": "Lot PTB 1401, Jalan Megat, Bandar Penggaram, 83000 Batu Pahat, Johor",
     "postcode": "83000",
@@ -65199,7 +65704,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3770",
+    "id": "3798",
     "title": "Residential Land",
     "address": "Lot PTB 1402, Jalan Megat, Bandar Penggaram, 83000 Batu Pahat, Johor",
     "postcode": "83000",
@@ -65216,7 +65721,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3771",
+    "id": "3799",
     "title": "Vacant Land",
     "address": "Lot PTB 1400, Jalan Megat, Bandar Penggaram, 83000 Batu Pahat, Johor",
     "postcode": "83000",
@@ -65233,7 +65738,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3772",
+    "id": "3800",
     "title": "Shop Unit",
     "address": "No. 5-5A, Jalan Kirana 1, Taman Kirana, 86100 Ayer Hitam, Johor",
     "postcode": "86100",
@@ -65250,7 +65755,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3773",
+    "id": "3801",
     "title": "2 Storey Terrace House",
     "address": "No. 557, Jalan Manis 29, Taman Manis, 81030 Kelapa Sawit, Johor",
     "postcode": "81030",
@@ -65267,7 +65772,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3774",
+    "id": "3802",
     "title": "2 Storey Terrace House",
     "address": "No. 19, Jalan Uda Utama 5/17, Bandar Uda Utama, 81300 Skudai, Johor",
     "postcode": "81300",
@@ -65284,7 +65789,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3775",
+    "id": "3803",
     "title": "1 Storey Terrace House",
     "address": "No. 47, Jalan Lumpit 42, Taman Teratai, 81300 Skudai, Johor",
     "postcode": "81300",
@@ -65301,7 +65806,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3776",
+    "id": "3804",
     "title": "1 Storey Terrace House",
     "address": "No. 26, Jalan Molek 2/19, Taman Molek, 81100 Johor Bahru, Johor",
     "postcode": "81100",
@@ -65318,7 +65823,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3777",
+    "id": "3805",
     "title": "2 Storey Terrace House",
     "address": "Jalan Pulai Duta 3/5, Taman Pulai Duta, 81300 Johor Bahru, Johor",
     "postcode": "81300",
@@ -65335,7 +65840,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3778",
+    "id": "3806",
     "title": "Flat",
     "address": "Unit No. 03-34, Blok A, Jalan Camar 14, Taman Perling, 81200 Johor Bahru, Johor",
     "postcode": "81200",
@@ -65352,7 +65857,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3779",
+    "id": "3807",
     "title": "Flat",
     "address": "Unit No. #13-15, Block A, Pangsa Puteri, Jalan Bayu Puteri 1/2, Taman Bayu Puteri, 80050 Johor Bahru, Johor",
     "postcode": "80050",
@@ -65369,7 +65874,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3780",
+    "id": "3808",
     "title": "Terrace House",
     "address": "Jalan Harmoni 9, Taman Nusa Damai, 81700 Pasir Gudang, Johor",
     "postcode": "81700",
@@ -65386,7 +65891,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3781",
+    "id": "3809",
     "title": "2 Storey Terrace House",
     "address": "No. 102, Jalan Cermai 16, Taman Kota Masai, 81700 Pasir Gudang, Johor",
     "postcode": "81700",
@@ -65403,7 +65908,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3782",
+    "id": "3810",
     "title": "2 Storey Terrace House",
     "address": "No. 58, Jalan Wau Barat 4, Bandar Layangkasa, 81700 Pasir Gudang, Johor",
     "postcode": "81700",
@@ -65420,7 +65925,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3783",
+    "id": "3811",
     "title": "2 Storey Terrace House",
     "address": "No. 43, Jalan Puncak Warisan 2/1, Taman Puncak Warisan, 81900 Kota Tinggi, Johor",
     "postcode": "81900",
@@ -65437,7 +65942,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3784",
+    "id": "3812",
     "title": "2 Storey Terrace House",
     "address": "No. 155, Jalan Kemboja 1, Bandar Bestari Perdana, 81700 Pasir Gudang, Johor",
     "postcode": "81700",
@@ -65454,7 +65959,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3785",
+    "id": "3813",
     "title": "2 Storey Terrace House",
     "address": "No. 20, Jalan Pulasan 5, Taman Pulai Hijauan, 81110 Johor Bahru, Johor",
     "postcode": "81110",
@@ -65471,7 +65976,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3786",
+    "id": "3814",
     "title": "2 Storey Terrace House",
     "address": "No. 12423, Jalan Tekukur 7, Bandar Putra, 81000 Kulai, Johor",
     "postcode": "12423",
@@ -65488,7 +65993,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3787",
+    "id": "3815",
     "title": "2 Storey Terrace House",
     "address": "No. 74, Jalan Pulai Duta 3/5, Taman Pulai Duta, 81300 Johor Bahru, Johor",
     "postcode": "81300",
@@ -65505,7 +66010,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3788",
+    "id": "3816",
     "title": "2 Storey Terrace House",
     "address": "Jalan Pulasan 5, Taman Pulai Hijauan, 81110 Johor Bahru, Johor",
     "postcode": "81110",
@@ -65522,7 +66027,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3789",
+    "id": "3817",
     "title": "1 Storey Terrace House",
     "address": "No. 48, Jalan Harmoni 9, Taman Nusa Damai, 81700 Pasir Gudang, Johor",
     "postcode": "81700",
@@ -65539,7 +66044,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3790",
+    "id": "3818",
     "title": "Terrace House",
     "address": "No. 24, Jalan Dahlia, Parit Raja, 86400 Batu Pahat, Johor",
     "postcode": "86400",
@@ -65556,7 +66061,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3791",
+    "id": "3819",
     "title": "Apartment",
     "address": "Blok A, Pangsapuri Pulai View, Jalan Skudai, 81200 Johor Bahru, Johor",
     "postcode": "81200",
@@ -65573,7 +66078,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3792",
+    "id": "3820",
     "title": "1 Storey Bungalow",
     "address": "No. 65, Jalan Seri Impian 5/1, Bandar Seri Impian, 86000 Kluang, Johor",
     "postcode": "86000",
@@ -65590,7 +66095,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3793",
+    "id": "3821",
     "title": "1 Storey Terrace House",
     "address": "No. 22, Jalan Padi Mahsuri 6/1, Bandar Baru Uda, 81200 Johor Bahru, Johor",
     "postcode": "81200",
@@ -65607,7 +66112,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3794",
+    "id": "3822",
     "title": "Apartment",
     "address": "Unit No. 05-09, Blok B, Pangsapuri Mutiara Idaman, Jalan Idaman Utama, Taman Larkin Idaman, 80350 Johor Bahru, Johor",
     "postcode": "80350",
@@ -65624,7 +66129,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3795",
+    "id": "3823",
     "title": "Apartment",
     "address": "Unit No. A-01-03, Pangsapuri Sri Awana, Jalan Silat Lincah, Bandar Selesa Jaya, 81300 Skudai, Johor",
     "postcode": "81300",
@@ -65641,7 +66146,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3796",
+    "id": "3824",
     "title": "Condominium",
     "address": "Unit No. 01-02, Block C, Pangsapuri Seri Mutiara, Bandar Seri Alam, 81750 Masai, Johor",
     "postcode": "81750",
@@ -65658,7 +66163,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3797",
+    "id": "3825",
     "title": "2 Storey Terrace House",
     "address": "No. 174, Jalan Scientex Jaya 8, Taman Scientex, 81400 Senai, Johor",
     "postcode": "81400",
@@ -65675,7 +66180,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3798",
+    "id": "3826",
     "title": "Condominium",
     "address": "Unit No. 10-01, Block C, Pangsapuri Seri Mutiara, Persiaran Seri Alam, Bandar Seri Alam, 81750 Masai, Johor",
     "postcode": "81750",
@@ -65692,7 +66197,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3799",
+    "id": "3827",
     "title": "2 Storey Terrace House",
     "address": "No. 41, Jalan Hang Tuah 4/4, Taman Muhibbah, 86000 Kluang, Johor",
     "postcode": "86000",
@@ -65709,7 +66214,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3800",
+    "id": "3828",
     "title": "1 Storey Terrace House",
     "address": "No. 17, Jalan Canggung 12, Taman Pasir Putih, 81700 Pasir Gudang, Johor",
     "postcode": "81700",
@@ -65726,7 +66231,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3801",
+    "id": "3829",
     "title": "Service Apartment",
     "address": "Unit No. 16-06, Blok A, Pangsapuri Larkin Idaman, Jalan Idaman 1, Taman Larkin Idaman, 80350 Johor Bahru, Johor",
     "postcode": "80350",
@@ -65743,7 +66248,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3802",
+    "id": "3830",
     "title": "2 Storey Terrace Shop",
     "address": "No. 3J, Jalan Abdullah, 81900 Kota Tinggi, Johor",
     "postcode": "81900",
@@ -65760,7 +66265,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3803",
+    "id": "3831",
     "title": "2 Storey Terrace House",
     "address": "No. 22, Jalan Dian 1, Taman Munsyi Ibrahim, 81200 Johor Bahru, Johor",
     "postcode": "81200",
@@ -65777,7 +66282,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3804",
+    "id": "3832",
     "title": "Apartment",
     "address": "Unit No. 03-17, Block B, Pangsapuri Sri Akasia, Jalan Persisiran Titiwangsa Utama, Taman Tampoi Indah, 81200 Johor Bahru, Johor",
     "postcode": "81200",
@@ -65794,7 +66299,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3805",
+    "id": "3833",
     "title": "Terrace House",
     "address": "Jalan Ikhtiari 1, Taman Ikhtiari, 84900 Tangkak, Johor",
     "postcode": "84900",
@@ -65811,7 +66316,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3806",
+    "id": "3834",
     "title": "Apartment",
     "address": "Unit No. A-01-03, Pangsapuri Sri Awana, Jalan Silat Lincah, Bandar Selesa Jaya, 81300 Skudai, Johor",
     "postcode": "81300",
@@ -65828,7 +66333,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3807",
+    "id": "3835",
     "title": "2 Storey Terrace House",
     "address": "Jalan Scientex Jaya 8, Taman Scientex, 81400 Senai, Johor",
     "postcode": "81400",
@@ -65845,7 +66350,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3808",
+    "id": "3836",
     "title": "1 Storey Terrace House",
     "address": "Jalan Canggung 12, Taman Pasir Putih, 81700 Pasir Gudang, Johor",
     "postcode": "81700",
@@ -65862,7 +66367,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3809",
+    "id": "3837",
     "title": "Apartment",
     "address": "Unit No. #02-06, Blok A, Pangsapuri Pulai View, Jalan Skudai, 81200 Johor Bahru, Johor",
     "postcode": "81200",
@@ -65879,7 +66384,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3810",
+    "id": "3838",
     "title": "2 Storey Terrace House",
     "address": "No. 3613, Jalan Sri Putri 11, Taman Putri, 81000 Kulai, Johor",
     "postcode": "81000",
@@ -65896,7 +66401,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3811",
+    "id": "3839",
     "title": "Condominium",
     "address": "Unit No. 03-03, Block C, Pangsapuri Seri Mutiara, Jalan Persiaran Seri Alam, Bandar Seri Alam, 81750 Masai, Johor",
     "postcode": "81750",
@@ -65913,7 +66418,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3812",
+    "id": "3840",
     "title": "2 Storey Terrace House",
     "address": "No. 15, Jalan Kiambang 3, Taman Kiambang, 83000 Batu Pahat, Johor",
     "postcode": "83000",
@@ -65930,7 +66435,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3813",
+    "id": "3841",
     "title": "1 Storey Terrace House",
     "address": "No. 7, Jalan Gading 2, Taman Gading, 83300 Sri Gading, Batu Pahat, Johor",
     "postcode": "83300",
@@ -65947,7 +66452,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3814",
+    "id": "3842",
     "title": "Apartment",
     "address": "Unit No. B-15-02, Blok B, Bistari Impian Apartment, Jalan Serantau, Taman Dato Onn, 80350 Johor Bahru, Johor",
     "postcode": "80350",
@@ -65964,7 +66469,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3815",
+    "id": "3843",
     "title": "Flat",
     "address": "Unit No. 04-02, Blok 49, Taman Ungku Tun Aminah, 81300, Skudai, Johor",
     "postcode": "81300",
@@ -65981,7 +66486,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3816",
+    "id": "3844",
     "title": "1 Storey Terrace House",
     "address": "Jalan Orkid 3, Taman Tangkak Jaya 3, 84900 Tangkak, Johor",
     "postcode": "84900",
@@ -65998,7 +66503,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3817",
+    "id": "3845",
     "title": "Condominium",
     "address": "Unit No. #02-02, Jalan Sri Laguna 1, Bukit Laguna, 81200 Johor Bahru, Johor",
     "postcode": "81200",
@@ -66015,7 +66520,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3818",
+    "id": "3846",
     "title": "Condominium",
     "address": "Unit No. #02-05 (also known as L02-03A), Jalan Sri Laguna 1, Bukit Laguna, 81200 Johor Bahru, Johor",
     "postcode": "81200",
@@ -66032,7 +66537,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3819",
+    "id": "3847",
     "title": "Condominium",
     "address": "Unit No. #03-01, Jalan Sri Laguna 1, Bukit Laguna, 81200 Johor Bahru, Johor",
     "postcode": "81200",
@@ -66049,7 +66554,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3820",
+    "id": "3848",
     "title": "Condominium",
     "address": "Unit No. #02-03, Jalan Sri Laguna 1, Bukit Laguna, 81200 Johor Bahru, Johor",
     "postcode": "81200",
@@ -66066,7 +66571,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3821",
+    "id": "3849",
     "title": "Service Apartment",
     "address": "Blok 8B, Amberside, Persiaran Danga Perdana, Country Garden Danga Bay, 80200 Johor Bahru, Johor",
     "postcode": "80200",
@@ -66083,7 +66588,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3822",
+    "id": "3850",
     "title": "2 Storey Terrace House",
     "address": "Jalan Tiram 1/24, Bandar Tiram, 81800 Ulu Tiram, Johor",
     "postcode": "81800",
@@ -66100,7 +66605,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3823",
+    "id": "3851",
     "title": "Apartment",
     "address": "Unit No. 05-02, Block A, Pangsapuri Sri Kenari, Jalan Titiwangsa Utama, Taman Tampoi Indah, 81200 Johor Bahru, Johor",
     "postcode": "81200",
@@ -66117,7 +66622,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3824",
+    "id": "3852",
     "title": "Condominium",
     "address": "Unit No. 21-05, Block A, Pangsapuri Seri Mutiara, Bandar Seri Alam, 81750 Masai, Johor",
     "postcode": "81750",
@@ -66134,7 +66639,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3825",
+    "id": "3853",
     "title": "2 Storey Terrace House",
     "address": "No. 8, Jalan Perjiranan 12, Bandar Dato Onn, 81100 Johor Bahru, Johor",
     "postcode": "81100",
@@ -66151,7 +66656,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3826",
+    "id": "3854",
     "title": "1 Storey Terrace House",
     "address": "No. 65, Jalan Bintang Utama 2, Taman Bintang Utama, 81400 Senai, Johor",
     "postcode": "81400",
@@ -66168,7 +66673,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3827",
+    "id": "3855",
     "title": "2 Storey Terrace House",
     "address": "No. 23, Jalan Tasek 3, Bandar Seri Alam, 81750 Masai, Johor",
     "postcode": "81750",
@@ -66185,7 +66690,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3828",
+    "id": "3856",
     "title": "2 Storey Terrace House",
     "address": "No. 16, Jalan Kemboja 17, Bandar Bestari Perdana, 81700 Pasir Gudang, Johor",
     "postcode": "81700",
@@ -66202,7 +66707,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3829",
+    "id": "3857",
     "title": "1 Storey Terrace House",
     "address": "No. 4, Jalan Saujana Bistari 9, Taman Saujana, 86000 Kluang, Johor",
     "postcode": "86000",
@@ -66219,7 +66724,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3830",
+    "id": "3858",
     "title": "2 Storey Semi Detached House",
     "address": "Jalan Sultanah Aminah, Taman Iskandar, 80050, Johor Bahru, Johor",
     "postcode": "80050",
@@ -66236,7 +66741,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3831",
+    "id": "3859",
     "title": "Service Apartment",
     "address": "Unit No. 23-09, Residensi & Hotel Marina (Pinetree Marina Resort), Persiaran Tanjung, Puteri Harbour, 79000 Iskandar Puteri, Johor",
     "postcode": "79000",
@@ -66253,7 +66758,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3832",
+    "id": "3860",
     "title": "Apartment",
     "address": "Blok A, Jalan Dato Jaafar, Apartment Larkin Residence, 80350 Johor Bahru, Johor",
     "postcode": "80350",
@@ -66270,7 +66775,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3833",
+    "id": "3861",
     "title": "Apartment",
     "address": "Blok A, Pangsapuri Seri Mutiara, Bandar Seri Alam, 81750 Masai, Johor",
     "postcode": "81750",
@@ -66287,7 +66792,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3834",
+    "id": "3862",
     "title": "2 Storey Cluster House",
     "address": "Jalan Mewah Utama 1/2, Bandar Putra, 81000 Kulai, Johor",
     "postcode": "81000",
@@ -66304,7 +66809,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3835",
+    "id": "3863",
     "title": "1 Storey Terrace House",
     "address": "No. 132, Jalan Seri Impian 7/47, Bandar Seri Impian, 86000 Kluang, Johor",
     "postcode": "86000",
@@ -66321,7 +66826,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3836",
+    "id": "3864",
     "title": "Apartment",
     "address": "Unit No. 08-02, Blok B, Pangsapuri Sri Akasia, Jalan Persisiran Titiwangsa Utama, Taman Tampoi Indah, 81200 Johor Bahru, Johor",
     "postcode": "81200",
@@ -66338,7 +66843,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3837",
+    "id": "3865",
     "title": "1 Storey Terrace House",
     "address": "No. 68, Jalan PI 7/9, Taman Pulai Indah, 81100 Johor Bahru, Johor",
     "postcode": "81100",
@@ -66355,7 +66860,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3838",
+    "id": "3866",
     "title": "2 Storey Terrace House",
     "address": "No. 9549, Jalan Kasawari 2, Bandar Putra, 81000 Kulai, Johor",
     "postcode": "81000",
@@ -66372,7 +66877,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3839",
+    "id": "3867",
     "title": "2 Storey Terrace House",
     "address": "No. 6, Jalan PI 8/5, Taman Pulai Indah, 81110, Johor Bahru, Johor",
     "postcode": "81110",
@@ -66389,7 +66894,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3840",
+    "id": "3868",
     "title": "Apartment",
     "address": "Unit No. B1-06-07, Block B1, Pangsapuri Molek Pine 4, No. 5, Jalan Molek 1/27, Taman Molek, 81100, Johor Bahru, Johor",
     "postcode": "81100",
@@ -66406,7 +66911,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3841",
+    "id": "3869",
     "title": "Apartment",
     "address": "Blok B, Pangsapuri Sri Akasia, Jalan Persisiran Titiwangsa Utama, Taman Tampoi Indah, 81200 Johor Bahru, Johor",
     "postcode": "81200",
@@ -66423,7 +66928,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3842",
+    "id": "3870",
     "title": "1 Storey Terrace House",
     "address": "Jalan PI 7/9, Taman Pulai Indah, 81100 Johor Bahru, Johor",
     "postcode": "81100",
@@ -66440,7 +66945,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3843",
+    "id": "3871",
     "title": "Apartment",
     "address": "Block E, Pangsapuri Dwi Mahkota, Susur 1/1, Jalan Persiaran Tanjung, Taman Bukit Alif, 81200 Johor Bahru, Johor",
     "postcode": "81200",
@@ -66457,7 +66962,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3844",
+    "id": "3872",
     "title": "2 Storey Terrace House",
     "address": "No. 7, Jalan Wau Barat 11, Bandar Layangkasa, 81700 Pasir Gudang, Johor",
     "postcode": "81700",
@@ -66474,7 +66979,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3845",
+    "id": "3873",
     "title": "Apartment",
     "address": "Unit No. A#G-03, Blok A, Jalan Dato Jaafar, Apartment Larkin Residence, 80350 Johor Bahru, Johor",
     "postcode": "80350",
@@ -66491,7 +66996,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3846",
+    "id": "3874",
     "title": "Apartment",
     "address": "Unit No. 12-03, Blok A, Pangsapuri Seri Mutiara, Bandar Seri Alam, 81750 Masai, Johor",
     "postcode": "81750",
@@ -66508,7 +67013,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3847",
+    "id": "3875",
     "title": "2 Storey Cluster House",
     "address": "No. 109, Jalan Mewah Utama 1/2, Bandar Putra, 81000 Kulai, Johor",
     "postcode": "81000",
@@ -66525,7 +67030,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3848",
+    "id": "3876",
     "title": "Apartment",
     "address": "Unit No. #13-09, Block E, Pangsapuri Dwi Mahkota, Susur 1/1, Jalan Persiaran Tanjung, Taman Bukit Alif, 81200 Johor Bahru, Johor",
     "postcode": "81200",
@@ -66542,7 +67047,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3849",
+    "id": "3877",
     "title": "2 Storey Terrace House",
     "address": "No. 1524, Jalan Seri Impian 6/26, Bandar Seri Impian, 86000 Kluang, Johor",
     "postcode": "86000",
@@ -66559,7 +67064,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3850",
+    "id": "3878",
     "title": "2 Storey Terrace House",
     "address": "No. 37, Jalan PI 2/8, Taman Pulai Indah, 81110 Johor Bahru, Johor",
     "postcode": "81110",
@@ -66576,7 +67081,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3851",
+    "id": "3879",
     "title": "2 Storey Terrace House",
     "address": "No. 55, Jalan Serindit 29, Taman Scientex, 81700 Pasir Gudang, Johor",
     "postcode": "81700",
@@ -66593,7 +67098,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3852",
+    "id": "3880",
     "title": "Service Apartment",
     "address": "Unit No. G-02, Blok 7, Jalan Masai Baru, Prima Regency, 81750 Masai, Johor",
     "postcode": "81750",
@@ -66610,7 +67115,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3853",
+    "id": "3881",
     "title": "2 Storey Terrace House",
     "address": "No. 55, Jalan Putera Indah 12/8, Taman Putera Indah, 83010 Batu Pahat, Johor",
     "postcode": "83010",
@@ -66627,7 +67132,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3854",
+    "id": "3882",
     "title": "2 Storey Semi Detached House",
     "address": "No. 54, Jalan Jelatek 3, Taman Mewah, 85000 Segamat, Johor",
     "postcode": "85000",
@@ -66644,7 +67149,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3855",
+    "id": "3883",
     "title": "2 Storey Shop House",
     "address": "No. 42, Jalan Putra 1/4, 85000 Bandar Putra, Segamat, Johor",
     "postcode": "85000",
@@ -66661,7 +67166,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3856",
+    "id": "3884",
     "title": "3 Storey Shop House",
     "address": "Unit No. 27-A, Jalan Genuang, 85000 Segamat, Johor",
     "postcode": "85000",
@@ -66678,7 +67183,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3857",
+    "id": "3885",
     "title": "4 Storey Shop Office",
     "address": "No. 91, Jalan Genuang, 85000 Segamat, Johor",
     "postcode": "85000",
@@ -66695,7 +67200,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3858",
+    "id": "3886",
     "title": "Apartment",
     "address": "Unit No. 25-06, Blok C, Pangsapuri Seri Mutiara, Bandar Seri Alam, 81750 Masai, Johor",
     "postcode": "81750",
@@ -66712,7 +67217,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3859",
+    "id": "3887",
     "title": "Condominium",
     "address": "Unit No. 16-E3, Blok E, Kondominium Straits View, Jalan Permas Selatan, Bandar Baru Permas Jaya, 81750 Masai, Johor",
     "postcode": "81750",
@@ -66729,7 +67234,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3860",
+    "id": "3888",
     "title": "Service Apartment",
     "address": "Unit No. 19-05, Blok B, Pangsapuri Jentayu, Jalan Jentayu, 81200 Johor Bahru, Johor",
     "postcode": "81200",
@@ -66746,7 +67251,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3861",
+    "id": "3889",
     "title": "2 Storey Semi Detached House",
     "address": "No. 3, Jalan Jati 13, Taman Desaru Utama, 81930, Bandar Penawar, Johor",
     "postcode": "81930",
@@ -66763,7 +67268,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3862",
+    "id": "3890",
     "title": "Service Apartment",
     "address": "Blok C, KIP Villa Indah, Jalan Titiwangsa 1, Taman Tampoi Indah, 81200 Johor Bahru, Johor",
     "postcode": "81200",
@@ -66780,7 +67285,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3863",
+    "id": "3891",
     "title": "1 Storey Terrace House",
     "address": "No. 57, Jalan Melor 5, Rumah Murah Ulu Tiram, 81800 Ulu Tiram, Johor",
     "postcode": "81800",
@@ -66797,7 +67302,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3864",
+    "id": "3892",
     "title": "1 Storey Terrace House",
     "address": "No. 256, Jalan Puteri 4/2, Bandar Baru Tangkak, 84900 Tangkak, Johor",
     "postcode": "84900",
@@ -66814,7 +67319,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3865",
+    "id": "3893",
     "title": "1 Storey Terrace House",
     "address": "No. 75, Jalan Bestari 45/2, Taman Bestari Indah 1, 81800 Ulu Tiram, Johor",
     "postcode": "81800",
@@ -66831,7 +67336,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3866",
+    "id": "3894",
     "title": "Service Apartment",
     "address": "Unit No. C-14-01, Blok C, Nusa Perdana Service Apartment, Jalan Persiaran Nusa Perdana, Taman Nusa Perintis, 81550 Gelang Patah, Johor",
     "postcode": "81550",
@@ -66848,7 +67353,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3867",
+    "id": "3895",
     "title": "2 Storey Terrace House",
     "address": "No. 50, Jalan Aliff Harmoni 6/4, Taman Damansara Aliff, 81200 Johor Bahru, Johor",
     "postcode": "81200",
@@ -66865,7 +67370,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3868",
+    "id": "3896",
     "title": "2 Storey Terrace House",
     "address": "Jalan Idaman 8/3, Taman Nusa Idaman, 79100 Iskandar Puteri, Johor",
     "postcode": "79100",
@@ -66882,7 +67387,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3869",
+    "id": "3897",
     "title": "1 Storey Terrace House",
     "address": "Jalan Mutiara 3, Taman Mutiara, 81000 Kulai, Johor",
     "postcode": "81000",
@@ -66899,7 +67404,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3870",
+    "id": "3898",
     "title": "1 Storey Terrace House",
     "address": "Jalan Puteri 4/2, Bandar Baru Tangkak, 84900 Tangkak, Johor",
     "postcode": "84900",
@@ -66916,7 +67421,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3871",
+    "id": "3899",
     "title": "Service Apartment",
     "address": "Unit No. 09-08, Menara B, Residensi Southkey Mozek, Persiaran Southkey Utama, Kota Southkey, 80150 Johor Bahru, Johor",
     "postcode": "80150",
@@ -66933,7 +67438,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3872",
+    "id": "3900",
     "title": "2 Storey Terrace House",
     "address": "No. 39, Jalan Anggor, Taman Kota Jaya, 81900 Kota Tinggi, Johor",
     "postcode": "81900",
@@ -66950,7 +67455,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3873",
+    "id": "3901",
     "title": "Service Apartment",
     "address": "Unit No. A-24-7, Inspira Bestari, Jalan Bestari 15/2, Taman Nusa Bestari, 81300 Skudai, Johor",
     "postcode": "81300",
@@ -66967,7 +67472,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3874",
+    "id": "3902",
     "title": "Service Apartment",
     "address": "Unit No. #10-12, Blok C, KIP Villa Indah, Jalan Titiwangsa 1, Taman Tampoi Indah, 81200 Johor Bahru, Johor",
     "postcode": "81200",
@@ -66984,7 +67489,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3875",
+    "id": "3903",
     "title": "1 Storey Terrace House",
     "address": "No. 57, Jalan Melor 5, Rumah Murah Ulu Tiram (also known as Kampung Oren), 81800 Ulu Tiram, Johor",
     "postcode": "81800",
@@ -67001,7 +67506,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3876",
+    "id": "3904",
     "title": "2 Storey Terrace House",
     "address": "No. 22, Jalan Idaman 8/3, Taman Nusa Idaman, 79100 Iskandar Puteri, Johor",
     "postcode": "79100",
@@ -67018,7 +67523,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3877",
+    "id": "3905",
     "title": "2 Storey Bungalow",
     "address": "No. 10, Jalan Padi Huma 6, Bandar Baru Uda, 81200, Johor Bahru, Johor",
     "postcode": "81200",
@@ -67035,7 +67540,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3878",
+    "id": "3906",
     "title": "1 Storey Detached House",
     "address": "No. 6, Jalan Jelatik 1, Bandar Petri Jaya, 81900 Kota Tinggi, Johor",
     "postcode": "81900",
@@ -67052,7 +67557,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3879",
+    "id": "3907",
     "title": "Service Apartment",
     "address": "Unit No #21-06, Block D, Residensi PRIMA Tebrau, Jalan Tebrau, Kampung Dato Sulaiman Menteri, 81100, Johor Bahru, Johor",
     "postcode": "81100",
@@ -67069,7 +67574,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3880",
+    "id": "3908",
     "title": "1.5 Storey Terrace House",
     "address": "No. 23, Jalan PI 5/6, Taman Pulai Indah, Kangar Pulai, 81110, Johor",
     "postcode": "81110",
@@ -67086,7 +67591,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3881",
+    "id": "3909",
     "title": "2 Storey Terrace House",
     "address": "No. 50, Jalan Pulai Mutiara 1/12, Taman Pulai Mutiara, 81300 Skudai, Johor",
     "postcode": "81300",
@@ -67103,7 +67608,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3882",
+    "id": "3910",
     "title": "1 Storey Terrace House",
     "address": "No. 26, Jalan Lembing 12, Taman Puteri Wangsa, 81800 Ulu Tiram, Johor",
     "postcode": "81800",
@@ -67120,7 +67625,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3883",
+    "id": "3911",
     "title": "1 Storey Terrace House",
     "address": "No. 11, Jalan Impian Ria 15, Taman Impian Jaya, 81400 Senai, Johor",
     "postcode": "81400",
@@ -67137,7 +67642,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3884",
+    "id": "3912",
     "title": "Apartment",
     "address": "Unit No. 04-07, Block B, Jalan Suria 47, Bandar Seri Alam, 81750 Masai, Johor",
     "postcode": "81750",
@@ -67154,7 +67659,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3885",
+    "id": "3913",
     "title": "2 Storey Terrace House",
     "address": "No. 8, Jalan Banang 3, Taman Bukit Tiram, 81800 Ulu Tiram, Johor",
     "postcode": "81800",
@@ -67171,7 +67676,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3886",
+    "id": "3914",
     "title": "2 Storey Terrace House",
     "address": "No. 23., Jalan Desa 9/4, Taman Desa, 86000 Kluang, Johor",
     "postcode": "86000",
@@ -67188,7 +67693,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3887",
+    "id": "3915",
     "title": "Condominium",
     "address": "Laguna Heights, Jalan Sri Laguna 1, Bukit Laguna, 81200 Johor Bahru, Johor",
     "postcode": "81200",
@@ -67205,7 +67710,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3888",
+    "id": "3916",
     "title": "2 Storey Terrace House",
     "address": "No. 45, Jalan Pulai 7, Taman Desaru Utama, 81930 Bandar Penawar, Johor",
     "postcode": "81930",
@@ -67222,7 +67727,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3889",
+    "id": "3917",
     "title": "2 Storey Terrace House",
     "address": "No. 7, Jalan Wau Barat 13, Bandar Layangkasa, 81700, Pasir Gudang, Johor",
     "postcode": "81700",
@@ -67239,7 +67744,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3890",
+    "id": "3918",
     "title": "2 Storey Terrace House",
     "address": "No. 69, Jalan Kencana 1B/6, Taman Pura Kencana, 83300 Sri Gading, Johor",
     "postcode": "83300",
@@ -67256,7 +67761,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3891",
+    "id": "3919",
     "title": "Condominium",
     "address": "Unit No. #05-03, Laguna Heights, Jalan Sri Laguna 1, Bukit Laguna, 81200 Johor Bahru, Johor",
     "postcode": "81200",
@@ -67273,7 +67778,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3892",
+    "id": "3920",
     "title": "Apartment",
     "address": "Block B, Jalan Suria 47, Bandar Seri Alam, 81750 Masai, Johor",
     "postcode": "81750",
@@ -67290,7 +67795,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3893",
+    "id": "3921",
     "title": "Apartment",
     "address": "Skudai Villa Apartment, Jalan Aman, Taman Skudai Baru, 81300 Skudai, Johor",
     "postcode": "81300",
@@ -67307,7 +67812,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3894",
+    "id": "3922",
     "title": "Terrace House",
     "address": "Jalan Saujana Desa 3, Taman Saujana, 86000 Kluang, Johor",
     "postcode": "86000",
@@ -67324,7 +67829,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3895",
+    "id": "3923",
     "title": "Terrace House",
     "address": "Taman Bukit Siput, Segamat, Johor",
     "postcode": "",
@@ -67341,7 +67846,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3896",
+    "id": "3924",
     "title": "1 Storey Terrace House",
     "address": "No. 15, Jalan Perwira Jaya 3, Taman Perwira Jaya, 86000 Kluang, Johor",
     "postcode": "86000",
@@ -67358,7 +67863,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3897",
+    "id": "3925",
     "title": "2.5 Storey Terrace House",
     "address": "Jalan Pulai Mutiara 2/8, Taman Pulai Mutiara, 81300 Johor Bahru, Johor",
     "postcode": "81300",
@@ -67375,7 +67880,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3898",
+    "id": "3926",
     "title": "2 Storey Semi Detached House",
     "address": "No. 11, Jalan Jati 10, Taman Desaru Utama, 81930 Bandar Penawar, Johor",
     "postcode": "81930",
@@ -67392,7 +67897,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3899",
+    "id": "3927",
     "title": "2 Storey Semi Detached House",
     "address": "No. 877, Jalan Senai Utama 4/3, Taman Senai Utama, 81400 Senai, Johor",
     "postcode": "81400",
@@ -67409,7 +67914,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3900",
+    "id": "3928",
     "title": "1 Storey Terrace House",
     "address": "No. 76, Jalan Bukit Jaya 2, Taman Bukit Siput, 85020 Segamat, Johor",
     "postcode": "85020",
@@ -67426,7 +67931,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3901",
+    "id": "3929",
     "title": "2 Storey Semi Detached House",
     "address": "No. 11, Jalan Jati 10, Taman Desaru Utama, 81930 Bandar Penawar, Johor",
     "postcode": "81930",
@@ -67443,7 +67948,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3902",
+    "id": "3930",
     "title": "Apartment",
     "address": "Unit No. 12-12, Block B, Pangsapuri Seroja, Persiaran Seroja Indah, Taman Seroja, 81200 Johor Bahru, Johor",
     "postcode": "81200",
@@ -67460,7 +67965,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3903",
+    "id": "3931",
     "title": "Apartment",
     "address": "Unit No. B-04-09, Skudai Villa Apartment, Jalan Aman, Taman Skudai Baru, 81300 Skudai, Johor",
     "postcode": "81300",
@@ -67477,7 +67982,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3904",
+    "id": "3932",
     "title": "1 Storey Terrace House",
     "address": "Jalan Bukit Jaya 2, Taman Bukit Siput, 85020 Segamat, Johor",
     "postcode": "85020",
@@ -67494,7 +67999,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3905",
+    "id": "3933",
     "title": "2.5 Storey Terrace House",
     "address": "No. 15, Jalan Pulai Mutiara 2/8, Taman Pulai Mutiara, 81300 Johor Bahru, Johor",
     "postcode": "81300",
@@ -67511,7 +68016,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3906",
+    "id": "3934",
     "title": "Service Apartment",
     "address": "Unit No. B-07-12, Blok B, Apartment Dwi Danga, Jalan Tengah, Kampung Sungai Danga, 81200 Johor Bahru, Johor",
     "postcode": "81200",
@@ -67528,7 +68033,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3907",
+    "id": "3935",
     "title": "2 Storey Terrace House",
     "address": "No. 38, Jalan Kemboja 9, Bandar Bestari Perdana, 81700 Pasir Gudang, Johor",
     "postcode": "81700",
@@ -67545,7 +68050,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3908",
+    "id": "3936",
     "title": "2 Storey Terrace Shop House",
     "address": "Jalan Jaya, Bandar Kota Tinggi, 81900 Kota Tinggi, Johor",
     "postcode": "81900",
@@ -67562,7 +68067,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3909",
+    "id": "3937",
     "title": "2 Storey Terrace House",
     "address": "No. 16, Jalan Setia Tropika 3/7, Taman Setia Tropika, 81200 Johor Bahru, Johor",
     "postcode": "81200",
@@ -67579,7 +68084,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3910",
+    "id": "3938",
     "title": "Service Apartment",
     "address": "Unit No. 13-10, Blok A, Jalan Jentayu, Pangsapuri Jentayu, 81200 Johor Bahru, Johor",
     "postcode": "81200",
@@ -67596,7 +68101,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3911",
+    "id": "3939",
     "title": "2 Storey Terrace House",
     "address": "No. 13, Jalan Impian 1/2, Taman Kota Impian, 81900 Kota Tinggi, Johor",
     "postcode": "81900",
@@ -67613,7 +68118,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3912",
+    "id": "3940",
     "title": "1 Storey Terrace House",
     "address": "No. 38, Jalan Bestari 21/1, Taman Bestari Indah, 81800 Ulu Tiram, Johor",
     "postcode": "81800",
@@ -67630,7 +68135,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3913",
+    "id": "3941",
     "title": "2 Storey Terrace House",
     "address": "Jalan Scientex Jaya 11, Taman Scientex, 81400 Senai, Johor",
     "postcode": "81400",
@@ -67647,7 +68152,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3914",
+    "id": "3942",
     "title": "2 Storey Semi Detached House",
     "address": "No. 27, Jalan Sutera Indah 7, Taman Sutera Indah, 86000 Kluang, Johor",
     "postcode": "86000",
@@ -67664,7 +68169,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3915",
+    "id": "3943",
     "title": "Apartment",
     "address": "Unit No. 09-08, Block A, Pangsapuri Seri Mutiara, Jalan Persiaran Seri Alam, Bandar Seri Alam, 81750 Masai, Johor",
     "postcode": "81750",
@@ -67681,7 +68186,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3916",
+    "id": "3944",
     "title": "1 Storey Terrace House",
     "address": "Jalan NB2 8/4, Taman Nusa Bestari 2, 79150 Iskandar Puteri, Johor",
     "postcode": "79150",
@@ -67698,7 +68203,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3917",
+    "id": "3945",
     "title": "1 Storey Terrace House",
     "address": "Jalan PI 7/7, Taman Pulai Indah, 81110 Johor Bahru, Johor",
     "postcode": "81110",
@@ -67715,7 +68220,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3918",
+    "id": "3946",
     "title": "2 Storey Terrace House",
     "address": "No. 23, Jalan Orkid 7, Taman Sri Penawar, 81930 Bandar Penawar, Johor",
     "postcode": "81930",
@@ -67732,7 +68237,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3919",
+    "id": "3947",
     "title": "Apartment",
     "address": "Unit No. 16-05, Blok A, Pangsapuri Seri Mutiara, Bandar Seri Mutiara, 81750 Masai, Johor",
     "postcode": "81750",
@@ -67749,7 +68254,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3920",
+    "id": "3948",
     "title": "2 Storey Terrace House",
     "address": "Jalan 1/5B, Taman Sri Kluang, 86000, Kluang, Johor",
     "postcode": "86000",
@@ -67766,7 +68271,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3921",
+    "id": "3949",
     "title": "2 Storey Terrace House",
     "address": "Jalan Seri Impian 6/44, Bandar Seri Impian, 86000 Kluang, Johor",
     "postcode": "86000",
@@ -67783,7 +68288,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3922",
+    "id": "3950",
     "title": "2 Storey Terrace House",
     "address": "No. 69, Jalan Sejambak 13, Taman Bukit Dahlia, 81700 Pasir Gudang, Johor",
     "postcode": "81700",
@@ -67800,7 +68305,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3923",
+    "id": "3951",
     "title": "2 Storey Terrace House",
     "address": "No. 84, Jalan Indah 19/9, Taman Bukit Indah, 81200, Johor Bahru, Johor",
     "postcode": "81200",
@@ -67817,7 +68322,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3924",
+    "id": "3952",
     "title": "2 Storey Semi Detached House",
     "address": "No. 78, Jalan Songkit 2, Taman Sentosa, 80150 Johor Bahru, Johor",
     "postcode": "80150",
@@ -67834,7 +68339,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3925",
+    "id": "3953",
     "title": "1 Storey Terrace House",
     "address": "No. 5, Jalan PI 7/7, Taman Pulai Indah, 81110 Johor Bahru, Johor",
     "postcode": "81110",
@@ -67851,7 +68356,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3926",
+    "id": "3954",
     "title": "2 Storey Terrace House",
     "address": "No. 1223, Jalan Seri Impian 6/44, Bandar Seri Impian, 86000 Kluang, Johor",
     "postcode": "86000",
@@ -67868,7 +68373,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3927",
+    "id": "3955",
     "title": "Midori Hijauan Apartment",
     "address": "Unit No. #06-02, Block C, Pangsapuri Midori Hijauan (also known as Midori Green), Jalan Mutiara Emas 8, Taman Mount Austin, 81100 Johor Bahru, Johor",
     "postcode": "81100",
@@ -67885,7 +68390,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3928",
+    "id": "3956",
     "title": "1 Storey Terrace House",
     "address": "No. 96, Jalan Kundang, Taman Kota Jaya, 81900 Kota Tinggi, Johor",
     "postcode": "81900",
@@ -67902,7 +68407,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3929",
+    "id": "3957",
     "title": "2 Storey Terrace House",
     "address": "No. 2514, Jalan Sri Putri 6/17, Taman Putri Kulai, 81000 Kulai, Johor",
     "postcode": "81000",
@@ -67919,7 +68424,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3930",
+    "id": "3958",
     "title": "Service Apartment",
     "address": "Unit No. #24-02, Block A2, Laman Glasier Country Garden Sentral, Persiaran Aliff Harmoni Utama, 81200 Johor Bahru, Johor",
     "postcode": "81200",
@@ -67936,7 +68441,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3931",
+    "id": "3959",
     "title": "2 Storey Terrace House",
     "address": "No. 11, Jalan Seroja 6, Taman Sri Penawar, 81930, Bandar Penawar, Johor",
     "postcode": "81930",
@@ -67953,7 +68458,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3932",
+    "id": "3960",
     "title": "Serviced Apartment",
     "address": "Unit No. C-19-03, Villa Krystal, Jalan Silat Lincah, Bandar Selesa Jaya, 81300 Skudai, Johor",
     "postcode": "81300",
@@ -67970,7 +68475,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3933",
+    "id": "3961",
     "title": "2 Storey Terrace House",
     "address": "No. 1, Jalan Prima 1/3, Taman Nusantara Prima, 79200 Iskandar Puteri, Johor",
     "postcode": "79200",
@@ -67987,7 +68492,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3934",
+    "id": "3962",
     "title": "2 Storey Terrace House",
     "address": "No. 136, Jalan Impian 2/5, Taman Kota Impian, 81900 Kota Tinggi, Johor",
     "postcode": "81900",
@@ -68004,7 +68509,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3935",
+    "id": "3963",
     "title": "1 Storey Terrace House",
     "address": "No. 27, Jalan Persiaran Dahlia 1, Taman Dahlia, 81200, Johor Bahru, Johor",
     "postcode": "81200",
@@ -68021,7 +68526,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3936",
+    "id": "3964",
     "title": "Service Apartment",
     "address": "Unit No. 13-07, Blok A, Pangsapuri Oasis 1, Jalan Setia 12/7, Taman Setia Indah, 81100 Johor Bahru, Johor",
     "postcode": "81100",
@@ -68038,7 +68543,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3937",
+    "id": "3965",
     "title": "2 Storey Terrace House",
     "address": "No. 34, Jalan Pulai 5, Taman Desaru Utama, 81930 Bandar Penawar, Johor",
     "postcode": "81930",
@@ -68055,7 +68560,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3938",
+    "id": "3966",
     "title": "Apartment",
     "address": "Unit No. #04-02, Blok B, Pangsapuri Seri Bayan, Jalan Bayan 11, Bandar Baru Kota Puteri, 81750 Masai, Johor",
     "postcode": "81750",
@@ -68072,7 +68577,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3939",
+    "id": "3967",
     "title": "Service Apartment",
     "address": "Blok A, Pangsapuri Jentayu, 81200 Johor Bahru, Johor",
     "postcode": "81200",
@@ -68089,7 +68594,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3940",
+    "id": "3968",
     "title": "2 Storey Terrace House",
     "address": "Jalan Utama 3, Taman Mutiara Rini, 81300 Skudai, Johor",
     "postcode": "81300",
@@ -68106,7 +68611,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3941",
+    "id": "3969",
     "title": "2 Storey Detached House",
     "address": "Jalan Tanjong Puteri 2, Tanjong Puteri Resort, 81700 Pasir Gudang, Johor",
     "postcode": "81700",
@@ -68123,7 +68628,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3942",
+    "id": "3970",
     "title": "Service Apartment",
     "address": "Blok A, Residensi Seri Mega, Jalan Kempas 14, Taman Megah Ria, 81750 Masai, Johor",
     "postcode": "81750",
@@ -68140,7 +68645,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3943",
+    "id": "3971",
     "title": "2 Storey Terrace House",
     "address": "Jalan Bestari 8/1, Taman Nusa Bestari, 79100 Iskandar Puteri, Johor",
     "postcode": "79100",
@@ -68157,7 +68662,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3944",
+    "id": "3972",
     "title": "2 Storey Terrace House",
     "address": "Jalan Camar 11, Taman Scientex, 81700 Pasir Gudang, Johor",
     "postcode": "81700",
@@ -68174,7 +68679,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3945",
+    "id": "3973",
     "title": "2 Storey Terrace House",
     "address": "No. 29, Jalan Alamanda 4, Bandar Bestari Perdana, 81700, Pasir Gudang, Johor",
     "postcode": "81700",
@@ -68191,7 +68696,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3946",
+    "id": "3974",
     "title": "Service Apartment",
     "address": "Unit No. #05-05, Menara D2, Pangsapuri Puncak Kempas Utama, Jalan Kempas Utama 2/6, Taman Kempas Utama, 81300 Johor Bahru, Johor",
     "postcode": "81300",
@@ -68208,7 +68713,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3947",
+    "id": "3975",
     "title": "Apartment",
     "address": "Unit No. 09-08, Block 2, Idaman Senibong Apartment, Jalan Persiaran Senibong, Taman Bayu Senibong, 81750, Masai, Johor",
     "postcode": "81750",
@@ -68225,7 +68730,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3948",
+    "id": "3976",
     "title": "Apartment",
     "address": "Block 2, Idaman Senibong Apartment, Jalan Persiaran Senibong, Taman Bayu Senibong, 81750, Masai, Johor",
     "postcode": "81750",
@@ -68242,7 +68747,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3949",
+    "id": "3977",
     "title": "1 Storey Terrace House",
     "address": "No. 16, Jalan Gangsa, Kampung Kenangan Dato Onn, 83000 Batu Pahat, Johor",
     "postcode": "83000",
@@ -68259,7 +68764,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3950",
+    "id": "3978",
     "title": "1 Storey Terrace House",
     "address": "No. 47, Jalan Makmur 2, Taman Endau Makmur, 86900 Endau, Johor",
     "postcode": "86900",
@@ -68276,7 +68781,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3951",
+    "id": "3979",
     "title": "1 Storey Terrace House",
     "address": "No. 12, Jalan Kemuliaan 11, Taman Universiti, 81300 Skudai, Johor",
     "postcode": "81300",
@@ -68293,7 +68798,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3952",
+    "id": "3980",
     "title": "2 Storey Cluster House",
     "address": "No. 145, Jalan Scientex Maju 7, Taman Scientex Kulai 2, 81000 Kulai, Johor",
     "postcode": "81000",
@@ -68310,7 +68815,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3953",
+    "id": "3981",
     "title": "1 Storey Terrace House",
     "address": "Jalan Pulai Emas 1/23, Taman Pulai Emas, 81110 Kangkar Pulai, Johor",
     "postcode": "81110",
@@ -68327,7 +68832,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3954",
+    "id": "3982",
     "title": "Apartment",
     "address": "Block B, Pangsapuri Mutiara Idaman, Jalan Idaman Utama, Taman Larkin Idaman, 80350 Johor Bahru, Johor",
     "postcode": "80350",
@@ -68344,7 +68849,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3955",
+    "id": "3983",
     "title": "2 Storey Terrace House",
     "address": "Jalan Perjiranan 15/8, Bandar Dato' Onn, 81100 Johor Bahru, Johor",
     "postcode": "81100",
@@ -68361,7 +68866,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3956",
+    "id": "3984",
     "title": "2 Storey Terrace House",
     "address": "Jalan Kemboja 9, Taman Sri Penawar, 81930 Bandar Penawar, Johor",
     "postcode": "81930",
@@ -68378,7 +68883,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3957",
+    "id": "3985",
     "title": "Terrace House",
     "address": "Jalan Alam Sitrin 14, Bandar Seri Alam, 81750 Masai, Johor",
     "postcode": "81750",
@@ -68395,7 +68900,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3958",
+    "id": "3986",
     "title": "Apartment",
     "address": "Block B5, Vista Seri Alam Persiaran Seri Alam, Bandar Seri Alam, 81750 Masai, Johor",
     "postcode": "81750",
@@ -68412,7 +68917,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3959",
+    "id": "3987",
     "title": "Apartment",
     "address": "Unit No. C-3A-14, Apartment Villa Bestari, Jalan NB2 10/2, Taman Nusa Bestari 2, 79150, Iskandar Puteri, Johor",
     "postcode": "79150",
@@ -68429,7 +68934,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3960",
+    "id": "3988",
     "title": "2 Storey Terrace House",
     "address": "No. 4, Jalan Delima 21, Taman Delima II, 86000 Kluang, Johor",
     "postcode": "86000",
@@ -68446,7 +68951,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3961",
+    "id": "3989",
     "title": "2 Storey Terrace House",
     "address": "No. 93, Jalan Kemboja 19, Bandar Bestari Perdana, 81700 Pasir Gudang, Johor",
     "postcode": "81700",
@@ -68463,7 +68968,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3962",
+    "id": "3990",
     "title": "Apartment",
     "address": "Blok B, Pangsapuri Seri Mutiara, Bandar Seri Alam, 81750 Masai, Johor",
     "postcode": "81750",
@@ -68480,7 +68985,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3963",
+    "id": "3991",
     "title": "Apartment",
     "address": "Block Y, Jalan Cantik 7, Taman Pelangi Indah, 81800 Ulu Tiram, Johor",
     "postcode": "81800",
@@ -68497,7 +69002,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3964",
+    "id": "3992",
     "title": "Flat",
     "address": "Block B, Jalan Camar 14, Taman Perling, 81200 Johor Bahru, Johor",
     "postcode": "81200",
@@ -68514,7 +69019,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3965",
+    "id": "3993",
     "title": "1 Storey Terrace House",
     "address": "Jalan Saga, Taman Damai Jaya 2, 85400 Chaah, Segamat, Johor",
     "postcode": "85400",
@@ -68531,7 +69036,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3966",
+    "id": "3994",
     "title": "1 Storey Terrace House",
     "address": "Jalan Seri Bayu 11, Taman Seri Bayu, Yong Peng, Batu Pahat, Johor",
     "postcode": "",
@@ -68548,7 +69053,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3967",
+    "id": "3995",
     "title": "Terrace House",
     "address": "Jalan 71, Taman Kluang Barat, 86000 Kluang, Johor",
     "postcode": "86000",
@@ -68565,7 +69070,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3968",
+    "id": "3996",
     "title": "Terrace House",
     "address": "Jalan Austin Duta 5/5, Taman Austin Duta, 81100 Johor Bahru, Johor",
     "postcode": "81100",
@@ -68582,7 +69087,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3969",
+    "id": "3997",
     "title": "1 Storey Terrace House",
     "address": "No. 32, Jalan Sepat, Taman Tasek Kampung Jawa, 85000 Segamat, Johor",
     "postcode": "85000",
@@ -68599,7 +69104,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3970",
+    "id": "3998",
     "title": "1 Storey Terrace House",
     "address": "No. 509, Jalan Seri Impian 1/12, Taman Seri Impian, 86000 Kluang, Johor",
     "postcode": "86000",
@@ -68616,7 +69121,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3971",
+    "id": "3999",
     "title": "Service Apartment",
     "address": "Unit No. #12-05, Blok A1, Laman Glasier Country Garden Sentral, Persiaran Aliff Harmoni Utama, Taman Damansara Aliff, 81200 Johor Bahru, Johor",
     "postcode": "81200",
@@ -68633,7 +69138,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3972",
+    "id": "4000",
     "title": "Condominium",
     "address": "Unit No. #09-W1, Tingkat 9, Blok B, Kondominium Straits View, Jalan Permas Selatan, Bandar Baru Permas Jaya, 81750 Masai, Johor",
     "postcode": "81750",
@@ -68650,7 +69155,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3973",
+    "id": "4001",
     "title": "2 Storey Terrace House",
     "address": "No. 57, Jalan Laman Setia 4/10, Taman Laman Setia, 81550 Gelang Patah, Johor",
     "postcode": "81550",
@@ -68667,7 +69172,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3974",
+    "id": "4002",
     "title": "2 Storey Semi Detached House",
     "address": "No. 31, Jalan Pendas 1, Leisure Farm, 81560 Gelang Patah, Johor",
     "postcode": "81560",
@@ -68684,7 +69189,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3975",
+    "id": "4003",
     "title": "1 Storey Terrace House",
     "address": "No. 8, Jalan Pawana 7, Taman Pawana, Kampung Tengah, 85000 Segamat, Johor",
     "postcode": "85000",
@@ -68701,7 +69206,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3976",
+    "id": "4004",
     "title": "2 Storey Terrace House",
     "address": "No. 15, Jalan Prima 5/2, Taman Nusantara Prima, 79200 Iskandar Puteri, Johor",
     "postcode": "79200",
@@ -68718,7 +69223,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3977",
+    "id": "4005",
     "title": "2 Storey Terrace Shop Office",
     "address": "Jalan Yayasan 1/5, Taman Yayasan, Buoloh Kasap, 85010 Segamat, Johor",
     "postcode": "85010",
@@ -68735,7 +69240,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3978",
+    "id": "4006",
     "title": "2 Storey Terrace House",
     "address": "No. 17, Jalan Kemboja 10, Taman Bestari Perdana, 81700 Pasir Gudang, Johor",
     "postcode": "81700",
@@ -68752,7 +69257,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3979",
+    "id": "4007",
     "title": "2 Storey Terrace House",
     "address": "No. 7, Jalan Tembikai 24, Taman Kota Masai, 81700 Pasir Gudang, Johor",
     "postcode": "81700",
@@ -68769,7 +69274,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3980",
+    "id": "4008",
     "title": "2 Storey Terrace House",
     "address": "No. 17, Jalan Pulasan 12, Taman Kota Masai, 81700 Pasir Gudang, Johor",
     "postcode": "81700",
@@ -68786,7 +69291,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3981",
+    "id": "4009",
     "title": "2 Storey Terrace House",
     "address": "No. 19, Jalan Bayu 35, Bandar Seri Alam, 81750 Masai, Johor",
     "postcode": "81750",
@@ -68803,7 +69308,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3982",
+    "id": "4010",
     "title": "1 Storey Terrace House",
     "address": "Jalan Cempaka 2, Taman Tangkak Jaya, 84900 Tangkak , Johor",
     "postcode": "84900",
@@ -68820,7 +69325,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3983",
+    "id": "4011",
     "title": "1 Storey Terrace House",
     "address": "No. 14, Jalan Mahsuri, Taman Era, 86200 Simpang Renggam, Johor",
     "postcode": "86200",
@@ -68837,7 +69342,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3984",
+    "id": "4012",
     "title": "Agricultural Land",
     "address": "Lot 7954, Lorong Murni, Jalan Parit Kasim, Kampung Parit Kasim, 87400 Parit Raja, Johor",
     "postcode": "87400",
@@ -68854,7 +69359,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3985",
+    "id": "4013",
     "title": "1 Storey Detached House",
     "address": "No. 23, Jalan Kacang, Yap Tau Sah, 86000 Kluang, Johor",
     "postcode": "86000",
@@ -68871,7 +69376,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3986",
+    "id": "4014",
     "title": "Service Apartment",
     "address": "Unit No. C-12-3, Tingkat 12, Block C, Jalan Persiaran Nusa Perdana, Taman Nusa Perintis, 79100 Iskandar Puteri, Johor",
     "postcode": "79100",
@@ -68888,7 +69393,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3987",
+    "id": "4015",
     "title": "Apartment",
     "address": "Unit No. #13A-09, Blok A, Bayu Puteri 3, Jalan Bayu Puteri 2, Taman Bayu Puteri, 80150 Johor Bahru, Johor",
     "postcode": "80150",
@@ -68905,7 +69410,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3988",
+    "id": "4016",
     "title": "Service Apartment",
     "address": "Villa Krystal, Jalan Silat Lincah, Bandar Selesa Jaya, 81300 Skudai, Johor",
     "postcode": "81300",
@@ -68922,7 +69427,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3989",
+    "id": "4017",
     "title": "Service Apartment",
     "address": "Menara B, Pangsapuri Palma (Centra Residences), Jalan Palma Perak 1, Desa Palma, 81100 Johor Bahru, Johor",
     "postcode": "81100",
@@ -68939,7 +69444,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3990",
+    "id": "4018",
     "title": "2 Storey Terrace House",
     "address": "No. 19, Jalan Seri Impian 7/40, Bandar Seri Impian, 86000 Kluang, Johor",
     "postcode": "86000",
@@ -68956,7 +69461,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3991",
+    "id": "4019",
     "title": "1 Storey Terrace House",
     "address": "Jalan Pelangi 6, Taman Pelangi, 85200 Jementah, Johor",
     "postcode": "85200",
@@ -68973,7 +69478,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3992",
+    "id": "4020",
     "title": "2 Storey Terrace House",
     "address": "No. 29, Jalan Camar 10, Taman Scientex, 81750 Pasir Gudang, Johor",
     "postcode": "81750",
@@ -68990,7 +69495,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3993",
+    "id": "4021",
     "title": "2 Storey Terrace House",
     "address": "No. 3, Jalan Mutiara Emas 9/8, Taman Mount Austin, 81100 Johor Bahru, Johor",
     "postcode": "81100",
@@ -69007,7 +69512,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3994",
+    "id": "4022",
     "title": "1 Storey Terrace House",
     "address": "No. 114, Jalan Makmur 6, Taman Makmur, 81000 Kulai, Johor",
     "postcode": "81000",
@@ -69024,7 +69529,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3995",
+    "id": "4023",
     "title": "Apartment",
     "address": "Unit No. #18-12, Tingkat 18, Block M3, Jalan Mewah Ria 2/10, Taman Bukit Mewah, 81200 Johor Bahru, Johor",
     "postcode": "81200",
@@ -69041,7 +69546,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3996",
+    "id": "4024",
     "title": "Apartment",
     "address": "Unit No. #16-09, Pangsapuri Kebun Teh (Zennith Suites), Jalan Kebun Teh 2, Pusat Perdagangan Kebun Teh, 80250 Johor Bahru, Johor",
     "postcode": "80250",
@@ -69058,7 +69563,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3997",
+    "id": "4025",
     "title": "1 Storey Terrace House",
     "address": "No. 11, Jalan Hang Lekiu 5, Taman Skudai Baru, 81300 Skudai, Johor",
     "postcode": "81300",
@@ -69075,7 +69580,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3998",
+    "id": "4026",
     "title": "Apartment",
     "address": "Block B, Pangsapuri Perling, Jalan Undan 8, Taman Perling, 81200 Johor Bahru, Johor",
     "postcode": "81200",
@@ -69092,7 +69597,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "3999",
+    "id": "4027",
     "title": "Apartment",
     "address": "Unit No. #08-03, Level 8, Pangsapuri Sri Pahlawan A, Taman Bukit Saujana, 80100 Johor Bahru, Johor",
     "postcode": "80100",
@@ -69109,7 +69614,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4000",
+    "id": "4028",
     "title": "1 Storey Semi Detached House",
     "address": "Jalan Sri Ehsan 3, Taman Sri Ehsan, 86000 Kluang, Johor",
     "postcode": "86000",
@@ -69126,7 +69631,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4001",
+    "id": "4029",
     "title": "Service Apartment",
     "address": "Royal Strand Block 12A, Jalan Persiaran Danga Perdana, Danga Bay, 80200 Johor Bahru, Johor",
     "postcode": "80200",
@@ -69143,7 +69648,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4002",
+    "id": "4030",
     "title": "2 Storey Semi Detached House",
     "address": "Jalan Ponderosa 1/1, Taman Ponderosa, 81100 Johor Bahru, Johor",
     "postcode": "81100",
@@ -69160,7 +69665,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4003",
+    "id": "4031",
     "title": "3 Storey Cluster House",
     "address": "No. 27, Jalan Mutiara 2/9, Taman Mutiara Mas, 81300 Skudai, Johor",
     "postcode": "81300",
@@ -69177,7 +69682,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4004",
+    "id": "4032",
     "title": "Service Apartment",
     "address": "Blok B, Apartment Dwi Danga, Jalan Tengah, Kampung Sungai Danga, 81200, Johor Bahru, Johor",
     "postcode": "81200",
@@ -69194,7 +69699,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4005",
+    "id": "4033",
     "title": "Service Apartment",
     "address": "Blok B, Apartment Dwi Danga (also known as Twin Danga Residence), Jalan Tengah, Kampung Sungai Danga, 81200 Johor Bahru, Johor",
     "postcode": "81200",
@@ -69211,7 +69716,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4006",
+    "id": "4034",
     "title": "1 Storey Terrace House",
     "address": "No. 6, Jalan Penyiaran 39, Taman Universiti, 81300 Skudai, Johor",
     "postcode": "81300",
@@ -69228,7 +69733,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4007",
+    "id": "4035",
     "title": "2 Storey Terrace House",
     "address": "No. 21, Jalan PI 4/9, Taman Pulai Indah, Kangkar Pulai, 81110 Johor Bahru, Johor",
     "postcode": "81110",
@@ -69245,7 +69750,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4008",
+    "id": "4036",
     "title": "Service Apartment",
     "address": "No. #02-17, Block C, Pangsapuri Kempas Indah, Jalan Kempas Indah, Taman Kempas Indah, 81300 Johor Bahru, Johor",
     "postcode": "81300",
@@ -69262,7 +69767,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4009",
+    "id": "4037",
     "title": "Service Apartment",
     "address": "Unit No. 17-10, No. 17, Block C, Kip Villa Indah (Also Known as Ki), Jalan Titiwangsa 1, Taman Tampoi Indah, 81200 Johor Bahru, Johor",
     "postcode": "81200",
@@ -69279,7 +69784,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4010",
+    "id": "4038",
     "title": "Apartment",
     "address": "Unit No. 11-06, Block C, Pangsapuri Seri Mutiara (also known as Seri Mutiara Apartments), Jalan Persiaran Seri Alam, Bandar Seri Alam, 81750 Masai, Johor",
     "postcode": "81750",
@@ -69296,7 +69801,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4011",
+    "id": "4039",
     "title": "2 Storey Semi Detached House",
     "address": "No. 57, Jalan Jati 10, Taman Desaru Utama, 81930 Bandar Penawar, Johor",
     "postcode": "81930",
@@ -69313,7 +69818,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4012",
+    "id": "4040",
     "title": "2 Storey Cluster House",
     "address": "No. 30, Jalan PI 5/3, Taman Pulai Indah, 81110 Kangkar Pulai, Johor",
     "postcode": "81110",
@@ -69330,7 +69835,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4013",
+    "id": "4041",
     "title": "Condominium",
     "address": "Unit No. 07-02, Block C, Pangsapuri Seri Mutiara, Jalan Persiaran Seri Alam, Bandar Seri Alam, 81750 Masai, Johor",
     "postcode": "81750",
@@ -69347,7 +69852,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4014",
+    "id": "4042",
     "title": "2 Storey Terrace House",
     "address": "No. 65, Jalan Indah 9/3, Taman Bukit Indah, 81200 Johor Bahru (Now Known as 79100 Iskandar Puteri), Johor",
     "postcode": "81200",
@@ -69364,7 +69869,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4015",
+    "id": "4043",
     "title": "Terrace House",
     "address": "Jalan Pipit 6, Bandar Putra, 81000 Kulai, Johor",
     "postcode": "81000",
@@ -69381,7 +69886,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4016",
+    "id": "4044",
     "title": "2 Storey Terrace House",
     "address": "Jalan Lading 29, Taman Puteri Wangsa, 81800 Ulu Tiram, Johor",
     "postcode": "81800",
@@ -69398,7 +69903,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4017",
+    "id": "4045",
     "title": "Apartment",
     "address": "Block M6, Pangsapuri Melawis, Jalan Pendidikan 1, Taman Universiti, 81300 Skudai, Johor",
     "postcode": "81300",
@@ -69415,7 +69920,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4018",
+    "id": "4046",
     "title": "2 Storey Terrace House",
     "address": "No. 6, Jalan Abadi 1, Taman Mutiara Rini, 81300 Skudai, Johor",
     "postcode": "81300",
@@ -69432,7 +69937,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4019",
+    "id": "4047",
     "title": "Service Apartment",
     "address": "Unit No. #13-03, Block A, Tropez Residence, Jalan Persiaran Danga Perdana, 80200 Johor Bahru, Johor",
     "postcode": "80200",
@@ -69449,7 +69954,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4020",
+    "id": "4048",
     "title": "Apartment",
     "address": "Unit No. 23A-06, Block C, Pangsapuri Seri Mutiara, Jalan Persiaran Seri Alam, Bandar Seri Alam, 81750 Masai, Johor",
     "postcode": "81750",
@@ -69466,7 +69971,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4021",
+    "id": "4049",
     "title": "Service Apartment",
     "address": "Blok D, Apartment Suriamas, Jalan Serantau, Taman Dato Onn, 80350 Johor Bahru, Johor",
     "postcode": "80350",
@@ -69483,7 +69988,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4022",
+    "id": "4050",
     "title": "2 Storey Terrace House",
     "address": "No. 145, Jalan Kemboja 1, Bandar Bestari Perdana, 81700 Pasir Gudang, Johor",
     "postcode": "81700",
@@ -69500,7 +70005,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4023",
+    "id": "4051",
     "title": "1 Storey Terrace House",
     "address": "Jalan Kalong, Taman Kobena, 81200 Johor Bahru, Johor",
     "postcode": "81200",
@@ -69517,7 +70022,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4024",
+    "id": "4052",
     "title": "Apartment",
     "address": "Unit No. 16-08, Block C, Pangsapuri Seri Mutiara, Bandar Seri Alam, 81750 Masai, Johor",
     "postcode": "81750",
@@ -69534,7 +70039,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4025",
+    "id": "4053",
     "title": "1 Storey Terrace House",
     "address": "No. 506, Jalan Selendang 19, Taman Mewah, 81000 Kulai, Johor",
     "postcode": "81000",
@@ -69551,7 +70056,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4026",
+    "id": "4054",
     "title": "2 Storey Terrace House",
     "address": "No. 11, Jalan Meranti 7, Taman Sri Pulai, 81300 Skudai, Johor",
     "postcode": "81300",
@@ -69568,7 +70073,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4027",
+    "id": "4055",
     "title": "1 Storey Terrace House",
     "address": "No. 26, Jalan NB2 2/8, Taman Nusa Bestari 2, 79150 Iskandar Puteri, Johor",
     "postcode": "79150",
@@ -69585,7 +70090,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4028",
+    "id": "4056",
     "title": "2 Storey Terrace House",
     "address": "No. 20, Jalan Tropika 2/6, Taman Kota Masai, 81700 Pasir Gudang, Johor",
     "postcode": "81700",
@@ -69602,7 +70107,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4029",
+    "id": "4057",
     "title": "1 Storey Terrace House",
     "address": "No. 133, Jalan Setia 6/14, Taman Setia Indah, 81100 Johor Bahru, Johor",
     "postcode": "81100",
@@ -69619,7 +70124,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4030",
+    "id": "4058",
     "title": "Service Apartment",
     "address": "Unit No. A-01-19, Block A, Villa Krystal Apartment (Formerly known as Rainbow Heights Service Apartment), Jalan Silat Lincah, Bandar Selesa Jaya, 81300 Skudai, Johor",
     "postcode": "81300",
@@ -69636,7 +70141,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4031",
+    "id": "4059",
     "title": "2 Storey Terrace House",
     "address": "No. 6, Jalan Duku 6, Taman Kota Jaya, 81900 Kota Tinggi, Johor",
     "postcode": "81900",
@@ -69653,7 +70158,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4032",
+    "id": "4060",
     "title": "Condominium",
     "address": "Jalan Sri Laguna 1, Bukit Laguna, 81200 Johor Bahru, Johor",
     "postcode": "81200",
@@ -69670,7 +70175,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4033",
+    "id": "4061",
     "title": "2 Storey Terrace House",
     "address": "Jalan Lading 29, Taman Puteri Wangsa, 81800 Ulu Tiram, Johor",
     "postcode": "81800",
@@ -69687,7 +70192,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4034",
+    "id": "4062",
     "title": "Apartment",
     "address": "Block M6, Pangsapuri Melawis, Jalan Pendidikan 1, Taman Universiti, 81300 Skudai, Johor",
     "postcode": "81300",
@@ -69704,7 +70209,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4035",
+    "id": "4063",
     "title": "1 Storey Terrace House",
     "address": "Jalan Setia 6/14, Taman Setia Indah, 81100 Johor Bahru, Johor",
     "postcode": "81100",
@@ -69721,7 +70226,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4036",
+    "id": "4064",
     "title": "Apartment",
     "address": "Park Avenue Apartment, Jalan Mawar 3, Taman Tampoi Indah II, 81200 Johor Bahru, Johor",
     "postcode": "81200",
@@ -69738,7 +70243,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4037",
+    "id": "4065",
     "title": "1 Storey Terrace House",
     "address": "No. 6, Jalan Batin, Bandar Penggaram, 83000 Batu Pahat, Johor",
     "postcode": "83000",
@@ -69755,7 +70260,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4038",
+    "id": "4066",
     "title": "Service Apartment",
     "address": "Block B, Villa Krystal Apartment (Formerly known as Rainbow Heights Service Apartment), Jalan Silat Lincah, Bandar Selesa Jaya, 81300 Skudai, Johor",
     "postcode": "81300",
@@ -69772,7 +70277,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4039",
+    "id": "4067",
     "title": "Condominium",
     "address": "Blok A, Pangsapuri Seri Mutiara, Jalan Persiaran Seri Alam, Bandar Seri Alam, 81750 Masai, Johor",
     "postcode": "81750",
@@ -69789,7 +70294,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4040",
+    "id": "4068",
     "title": "Agricultural Land",
     "address": "Mukim Of Pantai Timur, 81620 Pengerang, Johor",
     "postcode": "81620",
@@ -69806,7 +70311,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4041",
+    "id": "4069",
     "title": "Shop House",
     "address": "No. 18, 18-01, 18-02, Jalan Kota 2/1, Taman Cahaya Kota Puteri, 81750 Masai, Johor",
     "postcode": "81750",
@@ -69823,7 +70328,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4042",
+    "id": "4070",
     "title": "Apartment",
     "address": "Blok 2, Impian Senibong, Jalan Persiaran Senibong, Taman Bayu Senibong, 81750 Masai, Johor",
     "postcode": "81750",
@@ -69840,7 +70345,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4043",
+    "id": "4071",
     "title": "Apartment",
     "address": "Block C, Bistari Impian Apartment, Jalan Serantau, Taman Dato Onn, 80350 Johor Bahru, Johor",
     "postcode": "80350",
@@ -69857,7 +70362,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4044",
+    "id": "4072",
     "title": "2 Storey Terrace House",
     "address": "Jalan Serindit 29, Taman Scientex, 81700 Pasir Gudang, Johor",
     "postcode": "81700",
@@ -69874,7 +70379,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4045",
+    "id": "4073",
     "title": "1 Storey Terrace House",
     "address": "Jalan Berlian 5, Taman Daiman Jaya, 81900 Kota Tinggi, Johor",
     "postcode": "81900",
@@ -69891,7 +70396,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4046",
+    "id": "4074",
     "title": "Service Apartment",
     "address": "Villa Krystal, Jalan Silat Lincah, Bandar Selesa Jaya, 81300 Skudai, Johor",
     "postcode": "81300",
@@ -69908,7 +70413,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4047",
+    "id": "4075",
     "title": "2 Storey Terrace House",
     "address": "Jalan Impiana 18, Taman Impiana, 81030 Kulai, Johor",
     "postcode": "81030",
@@ -69925,7 +70430,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4048",
+    "id": "4076",
     "title": "Apartment",
     "address": "Unit No. 05-02, Tingkat 5, Block A, Mon Bisca Apartment, Jalan Permas 6/18, Bandar Baru Permas Jaya, 81750 Masai, Johor",
     "postcode": "81750",
@@ -69942,7 +70447,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4049",
+    "id": "4077",
     "title": "2 Storey Cluster House",
     "address": "No. 26, Jalan Palma 5, Taman Pulai Hijauan, 81110 Kangkar Pulai, Johor",
     "postcode": "81110",
@@ -69959,7 +70464,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4050",
+    "id": "4078",
     "title": "2 Storey Terrace House",
     "address": "No. 6, Jalan Murai 9, Taman Scientex, 81700 Pasir Gudang, Johor",
     "postcode": "81700",
@@ -69976,7 +70481,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4051",
+    "id": "4079",
     "title": "2 Storey Terrace House",
     "address": "No. 5, Jalan Indah 7/6, Taman Bukit Indah, 79100 Iskandar Puteri, Johor",
     "postcode": "79100",
@@ -69993,7 +70498,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4052",
+    "id": "4080",
     "title": "Condominium",
     "address": "Jalan Sri Laguna 1, Bukit Laguna, 81200 Johor Bahru, Johor",
     "postcode": "81200",
@@ -70010,7 +70515,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4053",
+    "id": "4081",
     "title": "1 Storey Semi Detached House",
     "address": "Jalan Sinar 2, Taman Sinar, 86200 Simpang Renggam, Johor",
     "postcode": "86200",
@@ -70027,7 +70532,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4054",
+    "id": "4082",
     "title": "1 Storey Semi Detached House",
     "address": "No. 37, Jalan Melati Ria 2, Taman Melati, Jalan Abdul Rahman, 84000 Muar, Johor",
     "postcode": "84000",
@@ -70044,7 +70549,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4055",
+    "id": "4083",
     "title": "Condominium",
     "address": "Blok B, Pangsapuri Seri Mutiara, Jalan Persiaran Seri Alam, Bandar Seri Alam, 81750 Masai, Johor",
     "postcode": "81750",
@@ -70061,7 +70566,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4056",
+    "id": "4084",
     "title": "1 Storey Terrace House",
     "address": "Jalan Ronggeng 17, Taman Skudai Baru, 81300 Skudai, Johor",
     "postcode": "81300",
@@ -70078,7 +70583,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4057",
+    "id": "4085",
     "title": "Service Apartment",
     "address": "Blok A, Pangsapuri Amara Larkin, Jalan Larkin, Amara Larkin, 80350 Johor Bahru, Johor",
     "postcode": "80350",
@@ -70095,7 +70600,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4058",
+    "id": "4086",
     "title": "2 Storey Terrace House",
     "address": "Jalan Kemboja 8, Taman Sri Penawar, 81930 Bandar Penawar, Johor",
     "postcode": "81930",
@@ -70112,7 +70617,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4059",
+    "id": "4087",
     "title": "1 Storey Semi Detached House",
     "address": "No. 23, Jalan Selesa Harmoni, Taman Selesa Harmoni, 84400 Sungai Mati, Tangkak, Johor",
     "postcode": "84400",
@@ -70129,7 +70634,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4060",
+    "id": "4088",
     "title": "1 Storey Semi Detached House",
     "address": "No. 23, Jalan Murni, Taman Sungai Balang Murni, Jalan Semerah, 83610 Sungai Balang, Muar, Johor",
     "postcode": "83610",
@@ -70146,7 +70651,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4061",
+    "id": "4089",
     "title": "[5 min to Tampasak Point & The Palm Square Commercial Centre Kinarut] 2 Storey Terrace House [6 min to 99 Speedmart Kinarut Ceria Hub]",
     "address": "Lot No. 30, Taman Ideal Mook, 89600 Papar, Sabah",
     "postcode": "89600",
@@ -70163,7 +70668,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4062",
+    "id": "4090",
     "title": "Apartment",
     "address": "Unit No. AC/J/01/05, Level 1, Block J, Residensi Acacia Phase 3, Menggatal, 88450 Kota Kinabalu, Sabah",
     "postcode": "88450",
@@ -70180,7 +70685,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4063",
+    "id": "4091",
     "title": "2 Storey Terrace House",
     "address": "TB 11574 (Lot 78C), Taman Semarak Bal II, Phase C, Lorong Semarak 2C, Jalan Kuhara, 91000 Tawau, Sabah",
     "postcode": "11574",
@@ -70197,7 +70702,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4064",
+    "id": "4092",
     "title": "Condominium",
     "address": "Lot No. 11-09, Level 11, Damar Residence, Off Jalan Pengalat Lok Kawi, 89600 Papar, Sabah",
     "postcode": "89600",
@@ -70214,7 +70719,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4065",
+    "id": "4093",
     "title": "2 Storey Terrace House",
     "address": "Lot No. 220, Taman Jati, Phase 3, Batu 7, Jalan Airport, 90000 Sandakan, Sabah",
     "postcode": "90000",
@@ -70231,7 +70736,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4066",
+    "id": "4094",
     "title": "Apartment",
     "address": "Lot No. G-2-8, Block G, Residensi PR1MA Kota Marudu, Phase 1, Jalan WK, 89108 Kota Marudu, Sabah",
     "postcode": "89108",
@@ -70248,7 +70753,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4067",
+    "id": "4095",
     "title": "1 Storey Terrace House",
     "address": "Lot No. B-D-7, Block D, PR1MA @ Woodford Estate, 89800 Beaufort, Sabah",
     "postcode": "89800",
@@ -70265,7 +70770,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4068",
+    "id": "4096",
     "title": "Apartment",
     "address": "Unit No. E9-3, Third Floor,Type A, Block E, Cyber City Apartments, Penampang, Sabah",
     "postcode": "",
@@ -70282,7 +70787,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4069",
+    "id": "4097",
     "title": "2 Storey Terrace House",
     "address": "No Lot. 7, Block M1, Taman Nuri, (Lot 3), Jalan Labuk, 90000 Sandakan, Sabah",
     "postcode": "90000",
@@ -70299,7 +70804,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4070",
+    "id": "4098",
     "title": "Apartment",
     "address": "Unit No. D-01-08, Apartment Villa Sri Indah, Phase 1, Off Mile 10, Jalan Apas, 91000 Tawau, Sabah",
     "postcode": "91000",
@@ -70316,7 +70821,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4071",
+    "id": "4099",
     "title": "Apartment",
     "address": "Unit No. O-6-2, 2nd Floor, Block O, Phase A, Melinsung Summer Bay Resort Apartment, 89600, Papar, Sabah",
     "postcode": "89600",
@@ -70333,7 +70838,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4072",
+    "id": "4100",
     "title": "Apartment",
     "address": "Lot No. 15 (Unit No. G-2F-15), Second Floor, Block G, Apartment Tuaran Impian, Jalan Tuaran, Telipok 89208 Tuaran, Sabah",
     "postcode": "89208",
@@ -70350,7 +70855,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4073",
+    "id": "4101",
     "title": "Condominium",
     "address": "Unit No. D-03A-03, Block D, Level 03A, Kingfisher Putatan Condominium, Phase 2B, 88200, Putatan, Sabah",
     "postcode": "88200",
@@ -70367,7 +70872,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4074",
+    "id": "4102",
     "title": "2 Storey Terrace House",
     "address": "Lot No. 1C, Phase 1, LA Gloxinia Garden, Kinarut South, 89600 Papar, Sabah",
     "postcode": "89600",
@@ -70384,7 +70889,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4075",
+    "id": "4103",
     "title": "2 Storey Terrace House",
     "address": "Lot No. 143, Phase 1, Kampung Landong Ayang, Kudat, Sabah",
     "postcode": "",
@@ -70401,7 +70906,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4076",
+    "id": "4104",
     "title": "2 Storey Terrace House",
     "address": "House No. 25 (Lot No. BD/A013), Taman Bukit Damaisari, 88450 Kota Kinabalu, Sabah",
     "postcode": "88450",
@@ -70418,7 +70923,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4077",
+    "id": "4105",
     "title": "Condominium",
     "address": "Unit No. L2A09, Level 2, Block A, Ryegates 3, Off Jalan Stampin Tengah, 93350 Kuching, Sarawak",
     "postcode": "93350",
@@ -70435,7 +70940,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4078",
+    "id": "4106",
     "title": "4 Storey Terrace Shop House",
     "address": "Lot 3266, Off Jalan Tun Ahmad Zaidi Adruce, 93250 Kuching, Sarawak",
     "postcode": "93250",
@@ -70452,7 +70957,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4079",
+    "id": "4107",
     "title": "2 Storey Semi Detached House",
     "address": "No. 602 (Lot 10838), Lorong Hup Kee 10, Indah Heights, Off Jalan Datuk Bandar Mustapha, 93350 Kuching, Sarawak",
     "postcode": "10838",
@@ -70469,7 +70974,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4080",
+    "id": "4108",
     "title": "Town House",
     "address": "Unit No. A11-02-08, First Floor, Block A11, Taman Malihah II, Off Jalan Matang, 93050 Kuching, Sarawak",
     "postcode": "93050",
@@ -70486,7 +70991,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4081",
+    "id": "4109",
     "title": "Apartment",
     "address": "Level 13, South Wing, Metrocity Square, Off Jalan Matang, 93050 Kuching, Sarawak",
     "postcode": "93050",
@@ -70503,7 +71008,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4082",
+    "id": "4110",
     "title": "2 Storey Terrace House",
     "address": "Sublot 10 (Lot 6387), Taman Depo Link, Off Jalan Depo Link, 93050 Kuching, Sarawak",
     "postcode": "93050",
@@ -70520,7 +71025,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4083",
+    "id": "4111",
     "title": "1 Storey Terrace House",
     "address": "No. 240, Sublot 173, Lot 1750, Lorong Demak Sepakat Jaya 6B1D, RPR Sepakat Jaya, Demak Laut, Kuching, Sarawak",
     "postcode": "",
@@ -70537,7 +71042,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4084",
+    "id": "4112",
     "title": "Terrace House",
     "address": "Lorong 3, Kampung Haji Baki, Off Jalan Batu Kitang, 93250 Kuching, Sarawak",
     "postcode": "93250",
@@ -70554,7 +71059,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4085",
+    "id": "4113",
     "title": "3 Storey Shop House",
     "address": "Lot 1458, Jalan Dato, Lutong-Kuala Baram Road, 98000 Miri, Sarawak",
     "postcode": "98000",
@@ -70571,7 +71076,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4086",
+    "id": "4114",
     "title": "Terrace House",
     "address": "Lot No. 1421, Lorong 3, Kampung Haji Baki, Off Jalan Batu Kitang, 93250 Kuching, Sarawak",
     "postcode": "93250",
@@ -70588,7 +71093,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4087",
+    "id": "4115",
     "title": "2 Storey Terrace House",
     "address": "Lot 7624, Lorong Desa Pujut 1F/5-2, Desa Pujut 2, 98000 Miri, Sarawak",
     "postcode": "98000",
@@ -70605,7 +71110,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4088",
+    "id": "4116",
     "title": "1 Storey Terrace Dwelling House",
     "address": "Lot 7467, Lorong 3, Jalan Dato Permaisuri 3C, Desa Indah 1, Bandar Baru Permyjaya, 98000 Miri, Sarawak",
     "postcode": "98000",
@@ -70622,7 +71127,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4089",
+    "id": "4117",
     "title": "2 Storey Semi Detached Industrial Building",
     "address": "No. 358, Regal Corporate Park, Bandar Baru Samariang, off Jalan Sultan Tengah, 93050 Kuching, Sarawak",
     "postcode": "93050",
@@ -70639,7 +71144,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4090",
+    "id": "4118",
     "title": "Terrace House",
     "address": "Lorong Desa Wira 11, Taman Desa Wira, Off Jalan Batu Kawa, 93250 Kuching, Sarawak",
     "postcode": "93250",
@@ -70656,7 +71161,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4091",
+    "id": "4119",
     "title": "Terrace House",
     "address": "BDC Lorong A1, Taman BDC, Off Jalan Stutong, 93350 Kuching, Sarawak",
     "postcode": "93350",
@@ -70673,7 +71178,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4092",
+    "id": "4120",
     "title": "1 Storey Terrace Dwelling House",
     "address": "Lot 3498, Lorong Desa Senadin 2C-10, Desa Senadin, Off Jalan Lutong-Kuala Baram, 98000 Miri, Sarawak",
     "postcode": "98000",
@@ -70690,7 +71195,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4093",
+    "id": "4121",
     "title": "2 Storey Terrace House",
     "address": "No. 85 (Survey Lot 1993), Lorong 3, Tabuan Tranquility Phase 2, Jalan Tabuan Tranquility, 93350 Kuching, Sarawak",
     "postcode": "93350",
@@ -70707,7 +71212,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4094",
+    "id": "4122",
     "title": "Apartment",
     "address": "Lot No. 14707-C3-4, Amber Vue Lite View Park 4, Jalan Lite View Park Utama, 98000 Miri, Sarawak",
     "postcode": "14707",
@@ -70724,7 +71229,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4095",
+    "id": "4123",
     "title": "Apartment",
     "address": "Parcel No. 14880-A3-13, Type Block A (Inter), Amber Max, S/L 14880-A3-13, Lot 14679, Lamber Land District, 98000, Miri, Sarawak",
     "postcode": "14880",
@@ -70741,7 +71246,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4096",
+    "id": "4124",
     "title": "3 Storey Shop House",
     "address": "No. 19 (Sublot 18), Contempo Commercial Centre, Off Kuching-Samarahan Expressway, 94300 Kota Samarahan, Sarawak",
     "postcode": "94300",
@@ -70758,7 +71263,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4097",
+    "id": "4125",
     "title": "Terrace House",
     "address": "Lot 1848, Lorong Desa Wira 11, Taman Desa Wira, Off Jalan Batu Kawa, 93250 Kuching, Sarawak",
     "postcode": "93250",
@@ -70775,7 +71280,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4098",
+    "id": "4126",
     "title": "Terrace House",
     "address": "Lot 4517, BDC Lorong A1, Taman BDC, Off Jalan Stutong, 93350 Kuching, Sarawak",
     "postcode": "93350",
@@ -70792,7 +71297,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4099",
+    "id": "4127",
     "title": "Apartment",
     "address": "Unit No. 3B (Parcel #264-3-7), Storey No. 3, Sejinjang Tower, Santubong Suites, Jalan Sultan Tengah, 93050 Kuching, Sarawak",
     "postcode": "93050",
@@ -70809,7 +71314,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4100",
+    "id": "4128",
     "title": "1 Storey Terrace House",
     "address": "Lot 7804, Desa Pujut 2, Bandar Baru Permyjaya, 98100 Miri, Sarawak",
     "postcode": "98100",
@@ -70826,7 +71331,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4101",
+    "id": "4129",
     "title": "2 Storey Terrace House",
     "address": "House No. 383 (Survey Lot 6859, Sublot No. 56, Also known as 2E56), Lorong Bukit Berangan Ria, Taman Bukit Berangan Ria, Off Jalan Datuk Mohammad Musa, 94300 Kota Samarahan, Sarawak",
     "postcode": "94300",
@@ -70843,7 +71348,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4102",
+    "id": "4130",
     "title": "2 Storey Terrace Shop House",
     "address": "Sublot 29 (Survey Lot 101), 32nd Mile, Jalan Ensengei / Jalan Kuching-Serian (Pan Borneo Highway), 94700 Serian, Sarawak",
     "postcode": "94700",
@@ -70860,7 +71365,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4103",
+    "id": "4131",
     "title": "Apartment",
     "address": "Parcel No. B6-3#6, Type B, Level 3, Block 6, P'Residence, Jalan D'Public, 93250 Kuching, Sarawak",
     "postcode": "93250",
@@ -70877,7 +71382,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4104",
+    "id": "4132",
     "title": "1 Storey Terrace House",
     "address": "Lot 6890, Lorong Murni 2D-3, Desa Murni, Bandar Baru Permyjaya, Tudan, 98000 Miri, Sarawak",
     "postcode": "98000",
@@ -70894,7 +71399,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4105",
+    "id": "4133",
     "title": "2 Storey Terrace House",
     "address": "No. 342 (Survey Lot 2642), Lorong Setia Raja 14A, Tabuan Tranquillity, Off Jalan Setia Raja, 93350 Kuching, Sarawak",
     "postcode": "93350",
@@ -70911,7 +71416,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4106",
+    "id": "4134",
     "title": "2 Storey Terrace Dwelling House",
     "address": "No. 7551-12, Block 12 (Rawa), Lorong 4-8, Off Jalan Dato Permaisuri 3, Taman Ceria, Bandar Baru Permyjaya, Tudan, 98000 Miri, Sarawak",
     "postcode": "98000",
@@ -70928,7 +71433,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4107",
+    "id": "4135",
     "title": "Dwelling House",
     "address": "Lot 109, Lorong 2A, Kampung Semariang Batu, Petra Jaya, 93050 Kuching, Sarawak",
     "postcode": "93050",
@@ -70945,7 +71450,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4108",
+    "id": "4136",
     "title": "2 Storey Terrace House",
     "address": "Lot No. 1575, Block 106, Taman Mawar Phase 3, Off KM 8.2, Jalan Utara, 90000 Sandakan, Sabah",
     "postcode": "90000",
@@ -70962,7 +71467,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4109",
+    "id": "4137",
     "title": "2 Storey Terrace Dwelling House",
     "address": "Lorong Permai Jaya 13, 96000 Sibu, Sarawak",
     "postcode": "96000",
@@ -70979,7 +71484,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4110",
+    "id": "4138",
     "title": "2 Storey Terrace House",
     "address": "Lorong 4, Jalan Sentebu, 96100 Sarikei, Sarawak",
     "postcode": "96100",
@@ -70996,7 +71501,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4111",
+    "id": "4139",
     "title": "Dwelling House",
     "address": "No. 5E, Lorong Rantau Panjang Jaya 12, 96000 Sibu, Sarawak",
     "postcode": "96000",
@@ -71013,7 +71518,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4112",
+    "id": "4140",
     "title": "Agricultural Land",
     "address": "Provisional Lease No. 026171451, Within Locality of Kampung Labak, Kinarut, Papar, Sabah",
     "postcode": "",
@@ -71030,7 +71535,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4113",
+    "id": "4141",
     "title": "2 Storey Terrace Dwelling House",
     "address": "No. 3C, Lorong Permai Jaya 13, 96000 Sibu, Sarawak",
     "postcode": "96000",
@@ -71047,7 +71552,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4114",
+    "id": "4142",
     "title": "2 Storey Semi Detached House",
     "address": "Palm Heights Phase 4, KM 3.2, Jalan Dam, 91100 Lahad Datu, Sabah",
     "postcode": "91100",
@@ -71064,7 +71569,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4115",
+    "id": "4143",
     "title": "2 Storey Terrace House",
     "address": "Lot No. 201, Block 39, Taman Pengalat Besar, Phase 5, Off Jalan Pengalat Lok Kawi, 89600 Papar, Sabah",
     "postcode": "89600",
@@ -71081,7 +71586,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4116",
+    "id": "4144",
     "title": "Condominium",
     "address": "Parcel No. C-19-03A, Block C, Level No. 19 (Type A2), Kingfisher Inanam Condominium Phase 2, 88450 Kota Kinabalu, Sabah",
     "postcode": "88450",
@@ -71098,7 +71603,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4117",
+    "id": "4145",
     "title": "2 Storey Terrace House",
     "address": "MDLD 7898, Lot 463, Palm Heights Phase 1, KM 3.2, Dam Road, 91100 Lahad Datu, Sabah",
     "postcode": "91100",
@@ -71115,7 +71620,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4118",
+    "id": "4146",
     "title": "Apartment",
     "address": "Lot No. 15 (MDT No. G-1F-15), First Floor, Block G, Lorong Tuaran Impian 6, Apartment Tuaran Impian, KM 24, Jalan Tuaran, Telipok, 89200 Tuaran, Sabah",
     "postcode": "89200",
@@ -71132,7 +71637,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4119",
+    "id": "4147",
     "title": "2 Storey Terrace House",
     "address": "Lot No. T287 (DBKK House No. 53), Lorong Sierrra 2/1B, Bandar Sierra Phase 1A & 1B, Off KM 20, Jalan Tuaran, 88450 Kota Kinabalu, Sabah",
     "postcode": "88450",
@@ -71149,7 +71654,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4120",
+    "id": "4148",
     "title": "2 Storey Terrace House",
     "address": "Lot No. 60, Block H, Taman Aman Jaya, Off Mile 7, Airport Road, 90000 Sandakan, Sabah",
     "postcode": "90000",
@@ -71166,7 +71671,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4121",
+    "id": "4149",
     "title": "Apartment",
     "address": "Unit No. V12-2 (DBKK No. V-2-12), 2nd Floor, Block V, University Apartments, Off Jalan UMS, 88450 Kota Kinabalu, Sabah",
     "postcode": "88450",
@@ -71183,7 +71688,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4122",
+    "id": "4150",
     "title": "Commercial Retail Lot",
     "address": "Lot B224, 2nd Floor, Wisma Merdeka Phase II, 88000 Kota Kinabalu, Sabah",
     "postcode": "88000",
@@ -71200,7 +71705,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4123",
+    "id": "4151",
     "title": "Apartment",
     "address": "Lot 5, Block L, 3rd Floor, Taman Sejati, Off Mile 7, Jalan Airport, 90000 Sandakan, Sabah",
     "postcode": "90000",
@@ -71217,7 +71722,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4124",
+    "id": "4152",
     "title": "Apartment",
     "address": "Unit No. 3B, Storey No. 3, Sejinjang Tower, Santubong Suites, Jalan Sultan Tengah, 93050 Kuching, Sarawak",
     "postcode": "93050",
@@ -71234,7 +71739,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4125",
+    "id": "4153",
     "title": "1 Storey Terrace House",
     "address": "No. 57 (Lot 4449), Lorong Desa Permai 5, Taman Desa Permai, Off Jalan Datuk Mohd. Musa, 94300 Kota Samarahan, Sarawak",
     "postcode": "94300",
@@ -71251,7 +71756,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4126",
+    "id": "4154",
     "title": "2 Storey Semi Detached House",
     "address": "House No. 466 (Lot 1944), Lorong 2, Off Jalan Datuk Amar Kalong Ningkam, 93250 Kuching, Sarawak",
     "postcode": "93250",
@@ -71268,7 +71773,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4127",
+    "id": "4155",
     "title": "2 Storey Semi Detached House",
     "address": "Lot No. A22, Taman Pelangi, Phase 2, Mile 2, Off Jalan Bubul, Kampung Bubul, 91300 Semporna, Sabah",
     "postcode": "91300",
@@ -71285,7 +71790,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4128",
+    "id": "4156",
     "title": "2 Storey Semi Detached House",
     "address": "House No. 466 (Lot 1944), Lorong 2, Batu 3 1/2, Jalan Penrissen, 93250 Kuching, Sarawak",
     "postcode": "93250",
@@ -71302,7 +71807,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4129",
+    "id": "4157",
     "title": "1 Storey Terrace House",
     "address": "No. 23 (Lot 11955), Lorong 2A1, Stutong Low Cost Phase 1 (RPR Stutong / Stutong Affordable Social Housing Scheme), Jalan Stampin Baru, Off Jalan Stutong Baru, 93350 Kuching, Sarawak",
     "postcode": "11955",
@@ -71319,7 +71824,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4130",
+    "id": "4158",
     "title": "1 Storey Terrace House",
     "address": "Lot 8051, Block 6, Seduan Land District, Sibu, Sarawak",
     "postcode": "",
@@ -71336,7 +71841,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4131",
+    "id": "4159",
     "title": "Semi Detached House",
     "address": "Taman Landmark, Mile 4 1/2, Jalan Penampang Lama, 88200, Sabah",
     "postcode": "88200",
@@ -71353,7 +71858,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4132",
+    "id": "4160",
     "title": "3 Storey Terrace Shop House",
     "address": "Lot 1461, Lutong Commercial Centre, 98100 Lutong, Miri, Sarawak",
     "postcode": "98100",
@@ -71370,7 +71875,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4133",
+    "id": "4161",
     "title": "Apartment",
     "address": "Unit No. D2, Block MF, 3rd Floor, Nuri Apartment, Taman Ketiau, Putatan, Sabah",
     "postcode": "",
@@ -71387,7 +71892,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4134",
+    "id": "4162",
     "title": "2 Storey Detached House",
     "address": "Lot No. 1, Taman Bunga Raya, Off Jalan Putatan, 88200 Putatan, Sabah",
     "postcode": "88200",
@@ -71404,7 +71909,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4135",
+    "id": "4163",
     "title": "2.5 Storey Terrace House",
     "address": "Lot 8 (M8), Blok M, Lorong Kenari 5, Taman Likas Jaya, Likas, Off Jalan Tuaran, 88400 Kota Kinabalu, Sabah",
     "postcode": "88400",
@@ -71421,7 +71926,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4136",
+    "id": "4164",
     "title": "1 Storey Terrace House",
     "address": "No. 41 (Lot 3027), Lorong 3, Taman Pandan Jaya, Lorong Ma Min B, Jalan Matang/Batu Kawa, 93050 Kuching, Sarawak",
     "postcode": "93050",
@@ -71438,7 +71943,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4137",
+    "id": "4165",
     "title": "Apartment",
     "address": "Unit No. B-3F-3, 3rd Floor, Block B, Jalan Tuaran Impian 1, Tuaran Impian Apartment, 89200 Tuaran, Sabah",
     "postcode": "89200",
@@ -71455,7 +71960,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4138",
+    "id": "4166",
     "title": "1 Storey Terrace House",
     "address": "Lot 1718, Lorong High Park 2D1D, Country View Estate, Off 11 1/2 Mile, Jalan Kuching-Serian, 93250 Kuching, Sarawak",
     "postcode": "93250",
@@ -71472,7 +71977,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4139",
+    "id": "4167",
     "title": "Semi Detached House",
     "address": "Jalan Nelumbo, Pujut 5D, Off Jalan Pujut-Lutong, 98000 Miri, Sarawak",
     "postcode": "98000",
@@ -71489,7 +71994,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4140",
+    "id": "4168",
     "title": "Terrace House",
     "address": "Jalan Dato Permaisuri 1A, RPR Permyjaya, Bandar Baru Permyjaya, Tudan, 98100 Miri, Sarawak",
     "postcode": "98100",
@@ -71506,7 +72011,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4141",
+    "id": "4169",
     "title": "Terrace House",
     "address": "Type A, Block B, Taman Seri Kiansom, Jalan Kiansom, Inanam, 88450 Kota Kinabalu, Sabah",
     "postcode": "88450",
@@ -71523,7 +72028,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4142",
+    "id": "4170",
     "title": "1 Storey Terrace House",
     "address": "Lot 6157, Lorong Bukit Berangan Baru 7, Taman Bukit Berangan Baru, Off Jalan Datuk Mohammad Musa, 94300, Samarahan, Sarawak",
     "postcode": "94300",
@@ -71540,7 +72045,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4143",
+    "id": "4171",
     "title": "2 Storey Terrace House",
     "address": "Lot No. 30 (DBKK House No. 18), Lorong Inanam Jaya 3, Taman Inanam Jaya, Off Jalan Kiansom, 88450 Kota Kinabalu, Sabah",
     "postcode": "88450",
@@ -71557,7 +72062,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4144",
+    "id": "4172",
     "title": "Terrace House",
     "address": "Jalan Tunku (Lorong B), RPR Astana, Off Jalan Astana, 93050 Kuching, Sarawak",
     "postcode": "93050",
@@ -71574,7 +72079,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4145",
+    "id": "4173",
     "title": "2 Storey Semi Detached House",
     "address": "Lorong Permai Jaya 1, Taman Soon Hup, Off Jalan Sibu Ulu Oya, 96000 Sibu, Sarawak",
     "postcode": "96000",
@@ -71591,7 +72096,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4146",
+    "id": "4174",
     "title": "2 Storey Semi Detached House",
     "address": "No. 52A, Lorong Permai Jaya 1, Taman Soon Hup, Off Jalan Sibu Ulu Oya, 96000 Sibu, Sarawak",
     "postcode": "96000",
@@ -71608,7 +72113,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4147",
+    "id": "4175",
     "title": "2 Storey Dwelling House",
     "address": "Lot 603, Block 3, Lutong Road, Miri, Sarawak",
     "postcode": "",
@@ -71625,7 +72130,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4148",
+    "id": "4176",
     "title": "2 Storey Semi Detached House",
     "address": "Lot 2877, Block 10, Jalan Sibu Ulu Oya, Seduan, Sibu, Sarawak",
     "postcode": "",
@@ -71642,7 +72147,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4149",
+    "id": "4177",
     "title": "Semi Detached House",
     "address": "Lorong 2-5, Off Jalan Dato Permaisuri 2, RPR Permyjaya, Bandar Baru Permyjaya, Tudan, 98000 Miri, Sarawak",
     "postcode": "98000",
@@ -71659,7 +72164,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4150",
+    "id": "4178",
     "title": "Apartment",
     "address": "Unit No. MB-C08, Block MB, Second Floor, Taman Ketiau, Putatan, Sabah",
     "postcode": "",
@@ -71676,7 +72181,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4151",
+    "id": "4179",
     "title": "1 Storey Terrace Dwelling House",
     "address": "Lot 4452, Lorong 3, Off Jalan Dato Permaisuri 1A, RPR Permyjaya, Bandar Baru Permyjaya, Tudan, 98000 Miri, Sarawak",
     "postcode": "98000",
@@ -71693,7 +72198,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4152",
+    "id": "4180",
     "title": "Apartment",
     "address": "Third Floor, Block AJ, MJC Batu Kawa New Township, Kuching, Sarawak",
     "postcode": "",
@@ -71710,7 +72215,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4153",
+    "id": "4181",
     "title": "1 Storey Terrace House",
     "address": "No.10B (Lot 4856), Lorong Bunga Selasih 3, Taman Mutiara Matang, Off Jalan Tan Sri Ikhwan Zaini, 93050 Kuching, Sarawak",
     "postcode": "93050",
@@ -71727,7 +72232,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4154",
+    "id": "4182",
     "title": "Terrace House",
     "address": "Lorong Desa Senadin 2C-3, Desa Senadin, Off Jalan Lutong-Kuala Baram, 98000 Miri, Sarawak",
     "postcode": "98000",
@@ -71744,7 +72249,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4155",
+    "id": "4183",
     "title": "1 Storey Terrace House",
     "address": "Lot 10223, Jalan Kiambang 6, Off Jalan Tudan Lutong, 98100 Miri, Sarawak",
     "postcode": "10223",
@@ -71761,7 +72266,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4156",
+    "id": "4184",
     "title": "Semi Detached House",
     "address": "Lorong Lapangan Terbang 5H6, Polarwood Estate, Off Jalan Lapangan Terbang, Sarawak",
     "postcode": "",
@@ -71778,7 +72283,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4157",
+    "id": "4185",
     "title": "Semi Detached House",
     "address": "Jalan Poh Yew, Off Jalan Upper Lanang, 96000 Sibu, Sarawak",
     "postcode": "96000",
@@ -71795,7 +72300,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4158",
+    "id": "4186",
     "title": "2 Storey Terrace House",
     "address": "Lot 5, House No. 10, Block D, Lorong Seri Kiansom 3, Taman Seri Kiansom, 88450 Kota Kinabalu, Sabah",
     "postcode": "88450",
@@ -71812,7 +72317,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4159",
+    "id": "4187",
     "title": "1 Storey Detached Dwelling House",
     "address": "Lot No. 2311, Jalan RBA 2, Taman RBA, Lutong Baru, 98000 Miri, Sarawak",
     "postcode": "98000",
@@ -71829,7 +72334,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4160",
+    "id": "4188",
     "title": "2 Storey Semi Detached House",
     "address": "Lot 860, Jalan Batang, Lutong Baru Off Jalan Lutong-Kuala Baram, 98000 Miri, Sarawak",
     "postcode": "98000",
@@ -71846,7 +72351,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4161",
+    "id": "4189",
     "title": "Flat",
     "address": "Parcel No. 2068-4-2, Level 4, Lorong Samarindah 14, Taman Samarindah, 94300 Samarahan, Sarawak",
     "postcode": "94300",
@@ -71863,7 +72368,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4162",
+    "id": "4190",
     "title": "1 Storey Terrace House",
     "address": "Lorong 1B, Taman Green Field, Off Jalan Kuching-Serian, Siburan, 94200 Serian, Sarawak",
     "postcode": "94200",
@@ -71880,7 +72385,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4163",
+    "id": "4191",
     "title": "1 Storey Terrace House",
     "address": "Lot 1114, Block 4, Jalan Tumuk, Off 8 1/4 Mile, Jalan Matang, Kuching, Sarawak",
     "postcode": "",
@@ -71897,7 +72402,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4164",
+    "id": "4192",
     "title": "1 Storey Terrace House",
     "address": "No. 4C, Lorong Kemuyang Timur 5I/B2, Taman Canary, Off Jalan Kemuyang, 96000, Sibu, Sarawak",
     "postcode": "96000",
@@ -71914,7 +72419,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4165",
+    "id": "4193",
     "title": "2 Storey Terrace House",
     "address": "No. 243, Lorong 8, Jalan Sentebu, Taman Susur Jambu, Off Jalan Rentap, 96100 Sarikei, Sarawak",
     "postcode": "96100",
@@ -71931,7 +72436,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4166",
+    "id": "4194",
     "title": "2 Storey Terrace Dwelling House",
     "address": "Lot 2977, Lorong Desa Senadin 2C-3B, Desa Senadin, Off Jalan Lutong - Kuala Baram, 98000 Miri, Sarawak",
     "postcode": "98000",
@@ -71948,7 +72453,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4167",
+    "id": "4195",
     "title": "1 Storey Semi Detached House",
     "address": "Lot 1929, Jalan Berlian, Vista Perdana, Bandar Baru Permyjaya, Tudan, 98000 Miri, Sarawak",
     "postcode": "98000",
@@ -71965,7 +72470,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4168",
+    "id": "4196",
     "title": "Flat",
     "address": "Unit No. A03-03 (A303), Second Floor, Block A, Taman Orchidwood Apartment, Off 8 1/2 Mile, Jalan Matang, 93050 Kuching, Sarawak",
     "postcode": "93050",
@@ -71982,7 +72487,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4169",
+    "id": "4197",
     "title": "Shop Unit",
     "address": "Unit No. F80, First Floor, Kuantan Parade, Jalan Haji Abdul Rahman, 25000 Kuantan, Pahang",
     "postcode": "25000",
@@ -71999,7 +72504,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4170",
+    "id": "4198",
     "title": "Service Apartment",
     "address": "Unit No. E2-06-09 (Hotel Room No. 20602), Jalan ION D'Elemen 1, ION D'elemen, 69000 Genting Highlands, Pahang",
     "postcode": "20602",
@@ -72016,7 +72521,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4171",
+    "id": "4199",
     "title": "1 Storey Terrace House",
     "address": "No. 39, Lorong Gambang Jaya 2, Taman Rakyat Gambang, 26300 Kuantan, Pahang",
     "postcode": "26300",
@@ -72033,7 +72538,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4172",
+    "id": "4200",
     "title": "Service Apartment",
     "address": "Unit No. M3-49-01, Grand Ion Majestic, Jalan Grand Ion Majestic, 69000 Genting Highlands, Pahang",
     "postcode": "69000",
@@ -72050,7 +72555,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4173",
+    "id": "4201",
     "title": "1 Storey Semi Detached House",
     "address": "No. 7, Lorong IM 12/5, Taman Astana Permai, Bandar Indera Mahkota, 25200 Kuantan, Pahang",
     "postcode": "25200",
@@ -72067,7 +72572,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4174",
+    "id": "4202",
     "title": "1 Storey Terrace House",
     "address": "No. 4, Lorong TJI/8, Taman Jengka Indah, 26400 Bandar Tun Abdul Razak Jengka, Pahang",
     "postcode": "26400",
@@ -72084,7 +72589,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4175",
+    "id": "4203",
     "title": "1 Storey Semi Detached House",
     "address": "No. 154, Lorong Permai 5, Taman Awah Permai, 28030 Temerloh, Pahang",
     "postcode": "28030",
@@ -72101,7 +72606,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4176",
+    "id": "4204",
     "title": "2 Storey Terrace House",
     "address": "No. 18, Jalan TJ 9/7, Taman Temerloh Jaya, 28000 Temerloh, Pahang",
     "postcode": "28000",
@@ -72118,7 +72623,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4177",
+    "id": "4205",
     "title": "1 Storey Terrace House",
     "address": "No. 16, Jalan Mentakab Indah 9, Taman Mentakab Indah, 28400 Mentakab, Pahang",
     "postcode": "28400",
@@ -72135,7 +72640,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4178",
+    "id": "4206",
     "title": "1 Storey Terrace House",
     "address": "No. 20, Lorong SDS 4, Perumahan Seri Damai Sejahtera, 25150 Kuantan, Pahang",
     "postcode": "25150",
@@ -72152,7 +72657,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4179",
+    "id": "4207",
     "title": "2 Storey Shop Office",
     "address": "Unit No. B-24, Lorong Sungai Isap Jaya 1, Perkampungan Sungai Isap Jaya, 25150 Kuantan, Pahang",
     "postcode": "25150",
@@ -72169,7 +72674,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4180",
+    "id": "4208",
     "title": "1 Storey Terrace House",
     "address": "No S-56(83), Taman Bukit Damai Jaya, 27200, Kuala Lipis, Pahang",
     "postcode": "27200",
@@ -72186,7 +72691,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4181",
+    "id": "4209",
     "title": "1.5 Storey Terrace House",
     "address": "No. 12, Lorong Sungai Karang Damai 29, Perkampungan Sungai Karang Damai, 26100 Kuantan, Pahang",
     "postcode": "26100",
@@ -72203,7 +72708,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4182",
+    "id": "4210",
     "title": "1 Storey Terrace House",
     "address": "No. 248, Jalan Tas 1, Perumahan Tas, 25150 Kuantan, Pahang",
     "postcode": "25150",
@@ -72220,7 +72725,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4183",
+    "id": "4211",
     "title": "1 Storey Semi Detached House",
     "address": "No 2, Lorong Chendor Perdana 1/12, Perumahan Chendor Utama, 26080, Kuantan, Pahang",
     "postcode": "26080",
@@ -72237,7 +72742,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4184",
+    "id": "4212",
     "title": "1 Storey Terrace House",
     "address": "No. 19, Lorong Dato' Abdul Rashid Salleh 1, Taman Dato' Rashid, Lebuhraya Kuantan-Kemaman, 25300 Kuantan, Pahang",
     "postcode": "25300",
@@ -72254,7 +72759,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4185",
+    "id": "4213",
     "title": "1 Storey Terrace House",
     "address": "No. 12, Lorong Rendang Permai 1, Taman Rendang Permai, 26600 Pekan, Pahang",
     "postcode": "26600",
@@ -72271,7 +72776,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4186",
+    "id": "4214",
     "title": "1 Storey Terrace House",
     "address": "No. 12, Lorong Seri Damai Aman 54, Perumahan Seri Damai Aman, 25150 Kuantan, Pahang",
     "postcode": "25150",
@@ -72288,7 +72793,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4187",
+    "id": "4215",
     "title": "1 Storey Terrace House",
     "address": "No. 7, Lorong Seri Damai Baru 5, Perumahan Seri Damai Baru, 25150 Kuantan, Pahang",
     "postcode": "25150",
@@ -72305,7 +72810,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4188",
+    "id": "4216",
     "title": "1 Storey Semi Detached House",
     "address": "No. 17, Jalan Pamah Kasih Indah 1, Taman Pamah Kasih Indah, 28000 Temerloh, Pahang",
     "postcode": "28000",
@@ -72322,7 +72827,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4189",
+    "id": "4217",
     "title": "1 Storey Terrace House",
     "address": "No. 18, Jalan Seri Lebak 1, Taman Seri Lebak, 28000 Temerloh, Pahang",
     "postcode": "28000",
@@ -72339,7 +72844,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4190",
+    "id": "4218",
     "title": "2 Storey Terrace House",
     "address": "Jalan Pine 3, Taman Pine, 27000 Jerantut, Pahang",
     "postcode": "27000",
@@ -72356,7 +72861,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4191",
+    "id": "4219",
     "title": "1 Storey Terrace House",
     "address": "No. 17, Lorong Nusa Puteri 13, Taman Nusa Puteri, 26800 Rompin, Pahang",
     "postcode": "26800",
@@ -72373,7 +72878,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4192",
+    "id": "4220",
     "title": "2 Storey Terrace House",
     "address": "No. 45, Jalan Pine 3, Taman Pine, 27000 Jerantut, Pahang",
     "postcode": "27000",
@@ -72390,7 +72895,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4193",
+    "id": "4221",
     "title": "1 Storey Terrace House",
     "address": "Lorong Muhibbah 4, Taman Muhibbah, 27000 Jerantuit, Pahang",
     "postcode": "27000",
@@ -72407,7 +72912,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4194",
+    "id": "4222",
     "title": "1 Storey Terrace House",
     "address": "Lorong DI 3, Taman Desa Indah, 27000 Jerantut, Pahang",
     "postcode": "27000",
@@ -72424,7 +72929,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4195",
+    "id": "4223",
     "title": "1 Storey Terrace House",
     "address": "No. 33, Lorong DI 3, Taman Desa Indah, 27000 Jerantut, Pahang",
     "postcode": "27000",
@@ -72441,7 +72946,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4196",
+    "id": "4224",
     "title": "2 Storey Semi Detached House",
     "address": "No. 10, Jalan Jasmin Indah 1, Taman Jasmin Indah, 28300 Triang, Pahang",
     "postcode": "28300",
@@ -72458,7 +72963,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4197",
+    "id": "4225",
     "title": "1 Storey Terrace House",
     "address": "No. 51, Lorong Seri Inderapura 36, Taman Seri Inderapura, KM 15, Off Jalan Kuantan-Pekan, 25150 Kuantan, Pahang",
     "postcode": "25150",
@@ -72475,7 +72980,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4198",
+    "id": "4226",
     "title": "2.5 Storey Semi Detached House",
     "address": "Lorong Pelindung 77, Jalan Tengku Muhammad, Taman Pelindung, 25050 Kuantan, Pahang",
     "postcode": "25050",
@@ -72492,7 +72997,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4199",
+    "id": "4227",
     "title": "Studio Apartment",
     "address": "Jalan IM 9/2, Indera Mahkota 9, Valley Suite Apartment, 25200 Kuantan, Pahang",
     "postcode": "25200",
@@ -72509,7 +73014,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4200",
+    "id": "4228",
     "title": "Studio Apartment",
     "address": "Unit No. B-L5-18, Valley Suite Apartment, Jalan IM 9/2, Bandar Indera Mahkota, 25200, Kuantan, Pahang",
     "postcode": "25200",
@@ -72526,7 +73031,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4201",
+    "id": "4229",
     "title": "1 Storey Terrace House",
     "address": "Lorong Shahzan IM 14, Taman Shahzan, Indera Mahkota, 25200 Kuantan, Pahang",
     "postcode": "25200",
@@ -72543,7 +73048,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4202",
+    "id": "4230",
     "title": "1 Storey Semi Detached House",
     "address": "No. 16, Lorong Pelindung Jaya 9, Perumahan Pelindung Jaya, 26100 Kuantan, Pahang",
     "postcode": "26100",
@@ -72560,7 +73065,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4203",
+    "id": "4231",
     "title": "1 Storey Semi Detached House",
     "address": "Lorong Cherating Perdana 8, Perumahan Cherating Perdana, 26080 Kuantan, Pahang",
     "postcode": "26080",
@@ -72577,7 +73082,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4204",
+    "id": "4232",
     "title": "2.5 Storey Detached House",
     "address": "Lorong Pelindung 101, Off Jalan Beserah, 25300 Kuantan, Pahang",
     "postcode": "25300",
@@ -72594,7 +73099,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4205",
+    "id": "4233",
     "title": "1 Storey Terrace House",
     "address": "No. 17, Lorong S.D.S 15, Perumahan Seri Damai Sejahtera, 25150 Kuantan, Pahang",
     "postcode": "25150",
@@ -72611,7 +73116,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4206",
+    "id": "4234",
     "title": "1 Storey Terrace House",
     "address": "No. 16, Lorong Kampung Padang Jaya 17, Perumahan Kampung Padang Jaya, 25200 Kuantan, Pahang",
     "postcode": "25200",
@@ -72628,7 +73133,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4207",
+    "id": "4235",
     "title": "2.5 Storey Detached House",
     "address": "No. 40, Lorong Pelindung 101, Off Jalan Beserah, 25300 Kuantan, Pahang",
     "postcode": "25300",
@@ -72645,7 +73150,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4208",
+    "id": "4236",
     "title": "1 Storey Semi Detached House",
     "address": "No. 30, Lorong Cherating Perdana 8, Perumahan Cherating Perdana, 26080 Kuantan, Pahang",
     "postcode": "26080",
@@ -72662,7 +73167,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4209",
+    "id": "4237",
     "title": "1 Storey Terrace House",
     "address": "No. 12, Lorong Shahzan IM 14, Taman Shahzan, Indera Mahkota, 25200 Kuantan, Pahang",
     "postcode": "25200",
@@ -72679,7 +73184,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4210",
+    "id": "4238",
     "title": "4 Storey Terrace Shop Office",
     "address": "Lot No. 46, Seksyen 22, Off Jalan Teluk Sisek, 25050 Kuantan, Pahang",
     "postcode": "25050",
@@ -72696,7 +73201,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4211",
+    "id": "4239",
     "title": "2 Storey Semi Detached House",
     "address": "Jalan TJ 6/14, Taman Temerloh Jaya, 28000 Temerloh, Pahang",
     "postcode": "28000",
@@ -72713,7 +73218,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4212",
+    "id": "4240",
     "title": "2 Storey Semi Detached House",
     "address": "Jalan Bahagia 34, Bahagia Residence, 28000 Temerloh, Pahang",
     "postcode": "28000",
@@ -72730,7 +73235,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4213",
+    "id": "4241",
     "title": "2 Storey Semi Detached House",
     "address": "No. 10, Jalan TJ 6/14, Taman Temerloh Jaya, 28000 Temerloh, Pahang",
     "postcode": "28000",
@@ -72747,7 +73252,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4214",
+    "id": "4242",
     "title": "1 Storey Terrace House",
     "address": "Jalan Wijaya 2, Taman Wijaya, 28600 Karak, Pahang",
     "postcode": "28600",
@@ -72764,7 +73269,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4215",
+    "id": "4243",
     "title": "1 Storey Terrace House",
     "address": "No. 32, Jalan Wijaya 2, Taman Wijaya, 28600 Karak, Pahang",
     "postcode": "28600",
@@ -72781,7 +73286,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4216",
+    "id": "4244",
     "title": "2 Storey Semi Detached House",
     "address": "No. 1, Lorong Saga Indah 2, Taman Saga Indah, 28400 Mentakab, Pahang",
     "postcode": "28400",
@@ -72798,7 +73303,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4217",
+    "id": "4245",
     "title": "2 Storey Shop House",
     "address": "No. 93, Jalan Jelutong, Taman Rimba, 28400 Mentakab, Pahang",
     "postcode": "28400",
@@ -72815,7 +73320,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4218",
+    "id": "4246",
     "title": "2 Storey Shop House",
     "address": "No. 95, Jalan Jelutong, Taman Rimba, 28400 Mentakab, Pahang",
     "postcode": "28400",
@@ -72832,7 +73337,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4219",
+    "id": "4247",
     "title": "1 Storey Detached House",
     "address": "Lorong Berjaya Permai 8, Sungai Soi, 25150 Kuantan, Pahang",
     "postcode": "25150",
@@ -72849,7 +73354,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4220",
+    "id": "4248",
     "title": "1 Storey Terrace House",
     "address": "No. 10, Lorong Pelindung 98, Taman Seri Pelindung 1, Jalan Beserah, 25300 Kuantan, Pahang",
     "postcode": "25300",
@@ -72866,7 +73371,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4221",
+    "id": "4249",
     "title": "1 Storey Semi Detached House",
     "address": "No. 26, Lorong IS 12, Perumahan Indera Sempurna, Kuantan, Pahang",
     "postcode": "",
@@ -72883,7 +73388,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4222",
+    "id": "4250",
     "title": "1 Storey Semi Detached House",
     "address": "No. 26, Lorong IS 12, Perkampungan Indera Sempurna, Jalan Kuantan-Pekan, 25150 Kuantan, Pahang",
     "postcode": "25150",
@@ -72900,7 +73405,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4223",
+    "id": "4251",
     "title": "1 Storey Terrace House",
     "address": "Lorong Seri Setali 17, Taman Setali, 25300 Kuantan, Pahang",
     "postcode": "25300",
@@ -72917,7 +73422,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4224",
+    "id": "4252",
     "title": "1 Storey Terrace House",
     "address": "No. 10, Lorong Pelindung 98, Taman Pelindung 2, Jalan Beserah, 25300 Kuantan, Pahang",
     "postcode": "25300",
@@ -72934,7 +73439,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4225",
+    "id": "4253",
     "title": "Apartment",
     "address": "Pangsapuri Aster, Ringlet, 39200 Cameron Highlands, Pahang",
     "postcode": "39200",
@@ -72951,7 +73456,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4226",
+    "id": "4254",
     "title": "1 Storey Terrace House",
     "address": "Jalan Melur Impian 6, Taman Melur Impian, 28300 Triang, Pahang",
     "postcode": "28300",
@@ -72968,7 +73473,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4227",
+    "id": "4255",
     "title": "1 Storey Terrace House",
     "address": "No. 37, Jalan Melur Impian 6, Taman Melur Impian, 28300 Triang, Pahang",
     "postcode": "28300",
@@ -72985,7 +73490,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4228",
+    "id": "4256",
     "title": "1 Storey Semi Detached House",
     "address": "Lorong Permatang Badak Maju 15, Perumahan Permatang Badak Maju, 25150 Kuantan, Pahang",
     "postcode": "25150",
@@ -73002,7 +73507,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4229",
+    "id": "4257",
     "title": "3 Storey Shop Office",
     "address": "No. 62, Jalan Mok Hee Kiang, 28400 Mentakab, Pahang",
     "postcode": "28400",
@@ -73019,7 +73524,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4230",
+    "id": "4258",
     "title": "3 Storey Shop Office",
     "address": "No. 66, Jalan Mok Hee Kiang, 28400 Mentakab, Pahang",
     "postcode": "28400",
@@ -73036,7 +73541,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4231",
+    "id": "4259",
     "title": "3 Storey Shop Office",
     "address": "No. 64, Jalan Mok Hee Kiang, 28400 Mentakab, Pahang",
     "postcode": "28400",
@@ -73053,7 +73558,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4232",
+    "id": "4260",
     "title": "Apartment",
     "address": "Unit No. D-1-1, Pangsapuri Aster, Ringlet, 39200 Cameron Highlands, Pahang",
     "postcode": "39200",
@@ -73070,7 +73575,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4233",
+    "id": "4261",
     "title": "Apartment",
     "address": "Unit No. D-1-1, Block D, Pangsapuri Aster, Ringlet, 39200 Ringlet, Cameron Highlands, Pahang",
     "postcode": "39200",
@@ -73087,7 +73592,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4234",
+    "id": "4262",
     "title": "2 Storey Semi Detached House",
     "address": "Jalan IM 10/7, Perumahan Bukit Istana, Indera Mahkota 10, 25200 Kuantan, Pahang",
     "postcode": "25200",
@@ -73104,7 +73609,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4235",
+    "id": "4263",
     "title": "Terrace House",
     "address": "Lorong Permatang Badak Perdana 21, Perumahan Permatang Badak Perdana, 25150 Kuantan, Pahang",
     "postcode": "25150",
@@ -73121,7 +73626,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4236",
+    "id": "4264",
     "title": "Terrace House",
     "address": "Lorong IPJ 36, Perumahan Inderapura Jaya, 25150 Kuantan, Pahang",
     "postcode": "25150",
@@ -73138,7 +73643,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4237",
+    "id": "4265",
     "title": "Terrace House",
     "address": "Lorong Seri Inderapura 24, KM 15, Jalan Kuantan-Pekan, 25150 Kuantan, Pahang",
     "postcode": "25150",
@@ -73155,7 +73660,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4238",
+    "id": "4266",
     "title": "1 Storey Terrace House",
     "address": "No. 4, Lorong IS 46, Indera Sempurna, 25150 Kuantan, Pahang",
     "postcode": "25150",
@@ -73172,7 +73677,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4239",
+    "id": "4267",
     "title": "2 Storey Semi Detached House",
     "address": "No. 53, Lorong IM 10/15, Bukit Istana, Bandar Indera Mahkota, 25200 Kuantan, Pahang",
     "postcode": "25200",
@@ -73189,7 +73694,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4240",
+    "id": "4268",
     "title": "Semi Detached House",
     "address": "No. 8, Jalan Jerna Indah 3, Taman Jerna Indah, 28200 Bandar Bera, Pahang",
     "postcode": "28200",
@@ -73206,7 +73711,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4241",
+    "id": "4269",
     "title": "Service Apartment",
     "address": "Block A, Windmill Upon Hills, Jalan Permai 2, 69000 Genting Highlands, Pahang",
     "postcode": "69000",
@@ -73223,7 +73728,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4242",
+    "id": "4270",
     "title": "Terrace House",
     "address": "No. 45, Jalan KS 5, Kota SAS, 25200 Kuantan, Pahang",
     "postcode": "25200",
@@ -73240,7 +73745,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4243",
+    "id": "4271",
     "title": "1 Storey Detached House",
     "address": "No. 40, Lorong Desa Aspa 9, Aspa Cottage, 26150 Kuantan, Pahang",
     "postcode": "26150",
@@ -73257,7 +73762,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4244",
+    "id": "4272",
     "title": "1 Storey Semi Detached House",
     "address": "No. 373, Taman Sepekan Jaya, 26600 Pekan, Pahang",
     "postcode": "26600",
@@ -73274,7 +73779,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4245",
+    "id": "4273",
     "title": "Shop Lot",
     "address": "Jalan SSP 3, Sang Setia Park, 28400, Pahang",
     "postcode": "28400",
@@ -73291,7 +73796,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4246",
+    "id": "4274",
     "title": "Shop Lot",
     "address": "Jalan SSP 1/1, Sang Setia Park, 28400 Mentakab, Pahang",
     "postcode": "28400",
@@ -73308,7 +73813,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4247",
+    "id": "4275",
     "title": "1 Storey Terrace House",
     "address": "No. 10, Lorong Baluk Perdana 4/3, Perumahan Baluk Perdana, 26100 Kuantan, Pahang",
     "postcode": "26100",
@@ -73325,7 +73830,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4248",
+    "id": "4276",
     "title": "1 Storey Terrace House",
     "address": "No. 205, Jalan Sungai Karang Darat, Taman Aneka Jaya, 26100 Kuantan, Pahang",
     "postcode": "26100",
@@ -73342,7 +73847,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4249",
+    "id": "4277",
     "title": "2 Storey Bungalow House",
     "address": "Lorong TJM 7, Taman Jengka Mahkota, 26400 Bandar Tun Abdul Razak Jengka, Pahang",
     "postcode": "26400",
@@ -73359,7 +73864,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4250",
+    "id": "4278",
     "title": "4 Storey Shop Office",
     "address": "Unit No. A-25, Jalan Seri Damai Perdana 2, Batu 6, Jalan Gambang, 25150 Kuantan, Pahang",
     "postcode": "25150",
@@ -73376,7 +73881,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4251",
+    "id": "4279",
     "title": "2 Storey Shop Office",
     "address": "Jalan Star City 4, Star City, 28400 Mentakab, Pahang",
     "postcode": "28400",
@@ -73393,7 +73898,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4252",
+    "id": "4280",
     "title": "1 Storey Terrace House",
     "address": "No. 12A, Lorong DU 3A, Taman Damak Utama, 27030 Jerantut, Pahang",
     "postcode": "27030",
@@ -73410,7 +73915,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4253",
+    "id": "4281",
     "title": "2 Storey Terrace House",
     "address": "No. 3, Lorong IP 2, Taman Impian Permai, 27000 Jerantut, Pahang",
     "postcode": "27000",
@@ -73427,7 +73932,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4254",
+    "id": "4282",
     "title": "1.5 Storey Terrace House",
     "address": "Lorong BKP 64, Perumahan Bandar Kuantan Putri, 26060 Kuantan, Pahang",
     "postcode": "26060",
@@ -73444,7 +73949,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4255",
+    "id": "4283",
     "title": "1 Storey Terrace House",
     "address": "No. 9, Lorong Bendera 3D, Taman Bukit Bendera, 28400 Mentakab, Pahang",
     "postcode": "28400",
@@ -73461,7 +73966,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4256",
+    "id": "4284",
     "title": "1 Storey Semi Detached House",
     "address": "No. 25, Lorong Sri Makmur 2, Taman Sri Makmur, 27000 Jerantut, Pahang",
     "postcode": "27000",
@@ -73478,7 +73983,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4257",
+    "id": "4285",
     "title": "4 Storey Terrace Shop Office",
     "address": "Lot No. 43, Seksyen 22, Off Jalan Teluk Sisek, 25050 Kuantan, Pahang",
     "postcode": "25050",
@@ -73495,7 +74000,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4258",
+    "id": "4286",
     "title": "4 Storey Terrace Shop Office",
     "address": "Lot No. 49, Seksyen 22, Off Jalan Teluk Sisek, 25050 Kuantan, Pahang",
     "postcode": "25050",
@@ -73512,7 +74017,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4259",
+    "id": "4287",
     "title": "Building Plot",
     "address": "PT 2229, Jalan Tras, 27600 Raub, Pahang",
     "postcode": "27600",
@@ -73529,7 +74034,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4260",
+    "id": "4288",
     "title": "Building Plot",
     "address": "PT 2228, Jalan Tras, 27600 Raub, Pahang",
     "postcode": "27600",
@@ -73546,7 +74051,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4261",
+    "id": "4289",
     "title": "1 Storey Terrace House",
     "address": "No. 14, Jalan Sri Layang 4/2, Taman Sri Layang, 28400 Mentakab, Pahang",
     "postcode": "28400",
@@ -73563,7 +74068,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4262",
+    "id": "4290",
     "title": "1 Storey Terrace House",
     "address": "No. 10, Jalan Tas 9, Perumahan Tas, 25150 Kuantan, Pahang",
     "postcode": "25150",
@@ -73580,7 +74085,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4263",
+    "id": "4291",
     "title": "1 Storey Terrace House",
     "address": "Lorong BKP 4, Bandar Kuantan Putri, 26060 Kuantan, Pahang",
     "postcode": "26060",
@@ -73597,7 +74102,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4264",
+    "id": "4292",
     "title": "Agricultural Land",
     "address": "Lorong Desa Aspa 9, Aspa Cottage, Jalan Jerangau-Jabor, 26100 Kuantan, Pahang",
     "postcode": "26100",
@@ -73614,7 +74119,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4265",
+    "id": "4293",
     "title": "1 Storey Terrace House",
     "address": "No. 7, Lorong Air Putih 6, Taman Harapan, 25300 Kuantan, Pahang",
     "postcode": "25300",
@@ -73631,7 +74136,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4266",
+    "id": "4294",
     "title": "1 Storey Semi Detached House",
     "address": "Lorong GD 28, Perumahan Gambang Damai, 26300 Kuantan, Pahang",
     "postcode": "26300",
@@ -73648,7 +74153,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4267",
+    "id": "4295",
     "title": "2 Storey Terrace House",
     "address": "Lorong Pandan Damai 2/206, Perumahan Pandan Damai, 25150 Kuantan, Pahang",
     "postcode": "25150",
@@ -73665,7 +74170,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4268",
+    "id": "4296",
     "title": "Apartment",
     "address": "Unit No. 211, 2nd Floor, Block B, Palm Court Apartment, Jalan Dato' Lim Hoe Lek, 25200 Kuantan, Pahang",
     "postcode": "25200",
@@ -73682,7 +74187,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4269",
+    "id": "4297",
     "title": "1 Storey Terrace House",
     "address": "No. 13, Lorong Baluk Baru 1/14, Perumahan Baluk Baru, 26100 Kuantan, Pahang",
     "postcode": "26100",
@@ -73699,7 +74204,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4270",
+    "id": "4298",
     "title": "1 Storey Terrace House",
     "address": "No. 35, Jalan Seri Layang Heights 2, Taman Seri Layang Heights, 28400 Mentakab, Pahang",
     "postcode": "28400",
@@ -73716,7 +74221,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4271",
+    "id": "4299",
     "title": "1 Storey Terrace House",
     "address": "Lorong Seri Mahkota Permai 36, Taman Tunas Mahkota, 25150 Kuantan, Pahang",
     "postcode": "25150",
@@ -73733,7 +74238,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4272",
+    "id": "4300",
     "title": "1 Storey Terrace House",
     "address": "Jalan KS 6/16, Kota Sultan Ahmad Shah, 25200 Kuantan, Pahang",
     "postcode": "25200",
@@ -73750,7 +74255,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4273",
+    "id": "4301",
     "title": "2 Storey Terrace House",
     "address": "No. 58, Lorong Bukit Bay Route 20, Taman Bayroute Permai, 25200 Kuantan, Pahang",
     "postcode": "25200",
@@ -73767,7 +74272,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4274",
+    "id": "4302",
     "title": "Semi Detached House",
     "address": "No. 21, Lorong Rompin Permai 2, Taman Rompin Permai, 26800 Kuala Rompin, Pahang",
     "postcode": "26800",
@@ -73784,7 +74289,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4275",
+    "id": "4303",
     "title": "Apartment",
     "address": "IM 9/2, Indera Mahkota 9, Valley Suite Apartment, 25200, Pahang",
     "postcode": "25200",
@@ -73801,7 +74306,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4276",
+    "id": "4304",
     "title": "2 Storey Terrace House",
     "address": "No. 40, Jalan IM 6, Indera Mahkota 6, 25200 Kuantan, Pahang",
     "postcode": "25200",
@@ -73818,7 +74323,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4277",
+    "id": "4305",
     "title": "1 Storey Terrace House",
     "address": "No.13, Lorong IM 14/38, Perumahan Indera Mahkota 14, 25200 Kuantan, Pahang",
     "postcode": "25200",
@@ -73835,7 +74340,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4278",
+    "id": "4306",
     "title": "2 Storey Terrace House",
     "address": "Lorong Pandan Perdana 1/26, Perumahan Pandan Perdana 1, 25150 Kuantan, Pahang",
     "postcode": "25150",
@@ -73852,7 +74357,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4279",
+    "id": "4307",
     "title": "1 Storey Semi Detached House",
     "address": "No. 25, Lorong Tas Ria 39, Taman Mega Tas, 25150 Kuantan, Pahang",
     "postcode": "25150",
@@ -73869,7 +74374,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4280",
+    "id": "4308",
     "title": "1 Storey Terrace House",
     "address": "No. 38, Lorong Gambang Damai 1/8, Perumahan Gambang Damai 1, 26300 Kuantan, Pahang",
     "postcode": "26300",
@@ -73886,7 +74391,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4281",
+    "id": "4309",
     "title": "1 Storey Terrace House",
     "address": "No. 17, Lorong IS 53, Perkampungan Indera Sempurna, KM 14, Jalan Kuantan-Pekan, 25150 Kuantan, Pahang",
     "postcode": "25150",
@@ -73903,7 +74408,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4282",
+    "id": "4310",
     "title": "1 Storey Terrace House",
     "address": "Lorong Bukit Rangin Perdana 2/34, Perumahan Bukit Rangin Perdana 2, 25150 Kuantan, Pahang",
     "postcode": "25150",
@@ -73920,7 +74425,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4283",
+    "id": "4311",
     "title": "3 Storey Shop Office",
     "address": "Jalan Bera Utama 3, Taman Bera Utama, 28300 Triang, Pahang",
     "postcode": "28300",
@@ -73937,7 +74442,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4284",
+    "id": "4312",
     "title": "1 Storey Terrace House",
     "address": "No. 9, Jalan DJP 4, Taman Desa Jaya Permai, 28400 Lanchang, Pahang",
     "postcode": "28400",
@@ -73954,7 +74459,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4285",
+    "id": "4313",
     "title": "2 Storey Semi Detached House",
     "address": "Lorong IM 10/23, Taman Bukit Istana, Bandar Indera Mahkota, 25200 Kuantan, Pahang",
     "postcode": "25200",
@@ -73971,7 +74476,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4286",
+    "id": "4314",
     "title": "1 Storey Terrace House",
     "address": "Lorong Baluk Baru 1/9, Perumahan Baluk Baru, 26100 Kuantan, Pahang",
     "postcode": "26100",
@@ -73988,7 +74493,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4287",
+    "id": "4315",
     "title": "Vacant Land",
     "address": "Lorong IM 5/14, Indera Mahkota 5, 25200 Kuantan, Pahang",
     "postcode": "25200",
@@ -74005,7 +74510,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4288",
+    "id": "4316",
     "title": "Detached House",
     "address": "Lorong Kampung Peramu 14, Kampung Baru Peramu Tanjung Lumpur, 26060, Pahang",
     "postcode": "26060",
@@ -74022,7 +74527,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4289",
+    "id": "4317",
     "title": "Terrace House",
     "address": "Lorong Pandan Makmur 1/6, Perumahan Pandan Makmur 1, 25150 Kuantan, Pahang",
     "postcode": "25150",
@@ -74039,7 +74544,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4290",
+    "id": "4318",
     "title": "Terrace House",
     "address": "Lorong Bandar Kuantan Putri 62, Perumahan Bandar Kuantan Putri, 25200 Kuantan, Pahang",
     "postcode": "25200",
@@ -74056,7 +74561,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4291",
+    "id": "4319",
     "title": "Terrace House",
     "address": "Jalan Sungai Baging, Taman Baging Jaya, 26080 Kuantan, Pahang",
     "postcode": "26080",
@@ -74073,7 +74578,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4292",
+    "id": "4320",
     "title": "Semi Detached House",
     "address": "Lorong Seri Damai Indah 12/2, Perumahan Seri Damai Indah, 26070 Kuantan, Pahang",
     "postcode": "26070",
@@ -74090,7 +74595,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4293",
+    "id": "4321",
     "title": "Terrace House",
     "address": "Lorong P.B.J 1/28, Perumahan Badak Jaya 1, 25150 Kuantan, Pahang",
     "postcode": "25150",
@@ -74107,7 +74612,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4294",
+    "id": "4322",
     "title": "1 Storey Terrace House",
     "address": "Lorong Pandan Perdana 6/5, Perumahan Pandan Perdana, 25150 Kuantan, Pahang",
     "postcode": "25150",
@@ -74124,7 +74629,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4295",
+    "id": "4323",
     "title": "2 Storey Terrace House",
     "address": "No. 27, Lorong Seri Teruntum 108, Taman Sri Teruntum, Kuantan, Pahang",
     "postcode": "",
@@ -74141,7 +74646,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4296",
+    "id": "4324",
     "title": "1 Storey Terrace House",
     "address": "No. 20, Lorong Sekilau 62, Taman Mahawangsa, Jalan Haji Ahmad, 25200 Kuantan, Pahang",
     "postcode": "25200",
@@ -74158,7 +74663,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4297",
+    "id": "4325",
     "title": "2 Storey Terrace House",
     "address": "No. 36, Jalan OZ 17, Taman Ozana Impian, 75450 Hang Tuah Jaya, Bukit Katil, Melaka",
     "postcode": "75450",
@@ -74175,7 +74680,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4298",
+    "id": "4326",
     "title": "1 Storey Terrace House",
     "address": "No. 14, Jalan Jati 20C, Taman Jati, Batu Berendam, Hang Tuah Jaya, 75350 Melaka Tengah, Melaka",
     "postcode": "75350",
@@ -74192,7 +74697,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4299",
+    "id": "4327",
     "title": "2.5 Storey Terrace House",
     "address": "No. 35, Jalan OR 6, Taman Ozana Residen, 75450 Hang Tuah Jaya, Melaka",
     "postcode": "75450",
@@ -74209,7 +74714,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4300",
+    "id": "4328",
     "title": "2.5 Storey Terrace House",
     "address": "Jalan OR 6, Taman Ozana Residen, 75450 Hang Tuah Jaya, Melaka",
     "postcode": "75450",
@@ -74226,7 +74731,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4301",
+    "id": "4329",
     "title": "1 Storey Terrace House",
     "address": "No. 8, Jalan Bertam Indah 5, Taman Bertam Indah, 76450, Melaka",
     "postcode": "76450",
@@ -74243,7 +74748,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4302",
+    "id": "4330",
     "title": "Terrace House",
     "address": "Jalan Manggis 2, Taman Gadong Indah, 75250, Melaka",
     "postcode": "75250",
@@ -74260,7 +74765,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4303",
+    "id": "4331",
     "title": "2 Storey Terrace House",
     "address": "Jalan Tasik Permai Utama, Taman Tasik Permai, 77400 Sungai Rambai, Melaka",
     "postcode": "77400",
@@ -74277,7 +74782,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4304",
+    "id": "4332",
     "title": "Apartment",
     "address": "Block Mawar 3, Jalan Murni 2, Rumah Pangsa Taman Malim Jaya, 75250, Melaka",
     "postcode": "75250",
@@ -74294,7 +74799,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4305",
+    "id": "4333",
     "title": "1 Storey Terrace House",
     "address": "No. 13, Jalan Anjung Tulip 9, Taman Anjung Gapam, 77200 Ayer Panas, Melaka",
     "postcode": "77200",
@@ -74311,7 +74816,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4306",
+    "id": "4334",
     "title": "1 Storey Terrace House",
     "address": "No. 12, Jalan Kompang 4, Taman Bertam Heights, 76450, Melaka",
     "postcode": "76450",
@@ -74328,7 +74833,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4307",
+    "id": "4335",
     "title": "2 Storey Terrace Shop Office",
     "address": "Nos. GD 164 & 164-1, Jalan Seri Manggis Fasa 2 Utama, Taman Seri Manggis Fasa 2, 78000 Alor Gajah, Melaka",
     "postcode": "78000",
@@ -74345,7 +74850,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4308",
+    "id": "4336",
     "title": "1 Storey Terrace House",
     "address": "Taman Rim Baru, 77000 Jasin, Melaka",
     "postcode": "77000",
@@ -74362,7 +74867,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4309",
+    "id": "4337",
     "title": "1 Storey Terrace House",
     "address": "Jalan Kompang 4, Taman Bertam Heights, 76450, Melaka",
     "postcode": "76450",
@@ -74379,7 +74884,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4310",
+    "id": "4338",
     "title": "Terrace House",
     "address": "Jalan Bukit Tambun Perdana 41, Taman Bukit Tambun Perdana, 76100 Durian Tunggal, Melaka",
     "postcode": "76100",
@@ -74396,7 +74901,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4311",
+    "id": "4339",
     "title": "2 Storey Terrace House",
     "address": "Jalan BB 1/10, Taman Bachang Baru (Riverville), Bachang, 75350 Hang Tuah Jaya, Melaka",
     "postcode": "75350",
@@ -74413,7 +74918,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4312",
+    "id": "4340",
     "title": "1 Storey Terrace House",
     "address": "Jalan Anjung Tulip 9, Taman Anjung Gapam, 77200 Ayer Panas, Melaka",
     "postcode": "77200",
@@ -74430,7 +74935,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4313",
+    "id": "4341",
     "title": "2 Storey Terrace House",
     "address": "DT 1958, Jalan Bukit Tambun Perdana 41, Taman Bukit Tambun Perdana, 76100 Durian Tunggal, Melaka",
     "postcode": "76100",
@@ -74447,7 +74952,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4314",
+    "id": "4342",
     "title": "Apartment",
     "address": "Unit No. B3-05-03, 4th Floor, Pangsapuri PR1MA @ Rumpun Bahagia, 75300, Melaka",
     "postcode": "75300",
@@ -74464,7 +74969,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4315",
+    "id": "4343",
     "title": "Flat",
     "address": "Unit No. A-4-03, Tingkat 4, Block A, Rumah Pangsa Taman Cheng Ria, 75250 Cheng, Melaka",
     "postcode": "75250",
@@ -74481,7 +74986,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4316",
+    "id": "4344",
     "title": "2 Storey Terrace House",
     "address": "Jalan MP 7, Taman Merdeka Permai, Batu Berendam 75350, Melaka",
     "postcode": "75350",
@@ -74498,7 +75003,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4317",
+    "id": "4345",
     "title": "1 Storey Terrace House",
     "address": "No. 142-R, Jalan Laksamana Cheng Ho, 75000, Melaka",
     "postcode": "75000",
@@ -74515,7 +75020,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4318",
+    "id": "4346",
     "title": "2 Storey Terrace House",
     "address": "JB 6127, Jalan Tasik Permai Utama, Taman Tasik Permai, 77400 Sungai Rambai, Melaka",
     "postcode": "77400",
@@ -74532,7 +75037,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4319",
+    "id": "4347",
     "title": "1 Storey Terrace House",
     "address": "No. JC 418, Taman Rim Baru, 77000 Jasin, Melaka",
     "postcode": "77000",
@@ -74549,7 +75054,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4320",
+    "id": "4348",
     "title": "2 Storey Terrace House",
     "address": "No. 44, Jalan BKD 32, Taman Bukit Katil Damai, 75450 Hang Tuah Jaya, Melaka",
     "postcode": "75450",
@@ -74566,7 +75071,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4321",
+    "id": "4349",
     "title": "2 Storey Terrace House",
     "address": "No. MP 1359, Jalan Melaka Perdana 12, Taman Melaka Perdana, 78000 Alor Gajah, Melaka",
     "postcode": "78000",
@@ -74583,7 +75088,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4322",
+    "id": "4350",
     "title": "2 Storey Terrace House",
     "address": "No. 53, Jalan PR1MA 16, Residensi PR1MA Pulau Sebang, 78000 Alor Gajah, Melaka",
     "postcode": "78000",
@@ -74600,7 +75105,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4323",
+    "id": "4351",
     "title": "2 Storey Terrace House",
     "address": "No. 1, Jalan Pahlawan 6A, Taman Pahlawan, Sungai Udang, 76300, Melaka",
     "postcode": "76300",
@@ -74617,7 +75122,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4324",
+    "id": "4352",
     "title": "Flat",
     "address": "Unit No. D5-6, Rumah Pangsa Taman Anika, Lorong Pandan, Melaka",
     "postcode": "",
@@ -74634,7 +75139,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4325",
+    "id": "4353",
     "title": "Terrace House",
     "address": "Jalan Belimbing Harmoni 9, Taman Belimbing Harmoni, 76100 Durian Tunggal, Melaka",
     "postcode": "76100",
@@ -74651,7 +75156,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4326",
+    "id": "4354",
     "title": "2 Storey Terrace House",
     "address": "Jalan Angkasa Nuri 23, Taman Angkasa Nuri, 76100 Durian Tunggal, Melaka",
     "postcode": "76100",
@@ -74668,7 +75173,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4327",
+    "id": "4355",
     "title": "1 Storey Terrace House",
     "address": "Jalan Tilapia 8, Taman Tiang Dua Bestari, 75460, Melaka",
     "postcode": "75460",
@@ -74685,7 +75190,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4328",
+    "id": "4356",
     "title": "2 Storey Terrace House",
     "address": "Jalan KJ 19, Taman Krubong Jaya, 75200 Krubong, Melaka",
     "postcode": "75200",
@@ -74702,7 +75207,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4329",
+    "id": "4357",
     "title": "1 Storey Terrace House",
     "address": "Jalan Rembia Perkasa 6, Taman Rembia Perkasa, 78000 Alor Gajah, Melaka",
     "postcode": "78000",
@@ -74719,7 +75224,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4330",
+    "id": "4358",
     "title": "2 Storey Terrace House",
     "address": "BB 326, Jalan Belimbing Harmoni 9, Taman Belimbing Harmoni, 76100 Durian Tunggal, Melaka",
     "postcode": "76100",
@@ -74736,7 +75241,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4331",
+    "id": "4359",
     "title": "1 Storey Terrace House",
     "address": "Jalan Selasih, Taman Seri Bayu Fasa 1, 78000 Alor Gajah, Melaka",
     "postcode": "78000",
@@ -74753,7 +75258,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4332",
+    "id": "4360",
     "title": "2 Storey Terrace House",
     "address": "Jalan Bukit Tambun Perdana 34, Taman Bukit Tambun Perdana, 76100 Durian Tunggal, Melaka",
     "postcode": "76100",
@@ -74770,7 +75275,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4333",
+    "id": "4361",
     "title": "2 Storey Terrace House",
     "address": "Jalan SB 2, Taman Seri Bertam, 76450 Tanjong Minyak, Melaka",
     "postcode": "76450",
@@ -74787,7 +75292,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4334",
+    "id": "4362",
     "title": "2 Storey Terrace House",
     "address": "DT 2515, Jalan Bukit Tambun Perdana 34, Taman Bukit Tambun Perdana, 76100 Durian Tunggal, Melaka",
     "postcode": "76100",
@@ -74804,7 +75309,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4335",
+    "id": "4363",
     "title": "2 Storey Terrace House",
     "address": "DT 1996, Jalan Angkasa Nuri 23, Taman Angkasa Nuri, 76100 Durian Tunggal, Melaka",
     "postcode": "76100",
@@ -74821,7 +75326,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4336",
+    "id": "4364",
     "title": "1 Storey Terrace House",
     "address": "RM 1356, Jalan Rembia Perkasa 6, Taman Rembia Perkasa, 78000 Alor Gajah, Melaka",
     "postcode": "78000",
@@ -74838,7 +75343,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4337",
+    "id": "4365",
     "title": "2 Storey Terrace House",
     "address": "No. 7, Jalan SB 2, Taman Seri Bertam, 76450 Tanjong Minyak, Melaka",
     "postcode": "76450",
@@ -74855,7 +75360,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4338",
+    "id": "4366",
     "title": "Flat",
     "address": "Rumah Pangsa Taman Anika, Lorong Pandan, Melaka",
     "postcode": "",
@@ -74872,7 +75377,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4339",
+    "id": "4367",
     "title": "1 Storey Terrace House",
     "address": "No. 10, Jalan M41, Taman Merdeka, 75350 Hang Tuah Jaya, Melaka",
     "postcode": "75350",
@@ -74889,7 +75394,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4340",
+    "id": "4368",
     "title": "2 Storey Terrace House",
     "address": "No. JD 2531, Jalan SJM P2/3, Taman Scientex Jasin Mutiara Fasa 1A2, 77200 Jasin, Melaka",
     "postcode": "77200",
@@ -74906,7 +75411,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4341",
+    "id": "4369",
     "title": "1 Storey Terrace House",
     "address": "No. SI 473, Jalan Seruling Jaya 16, Taman Seruling Jaya, 78300 Masjid Tanah, Melaka",
     "postcode": "78300",
@@ -74923,7 +75428,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4342",
+    "id": "4370",
     "title": "2 Storey Bungalow House",
     "address": "No. 161, Jalan Belia 11, Taman Belia Antarabangsa, 75450 Hang Tuah Jaya, Ayer Keroh, Melaka",
     "postcode": "75450",
@@ -74940,7 +75445,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4343",
+    "id": "4371",
     "title": "1 Storey Terrace House",
     "address": "No. 98, Jalan Tilapia 8, Taman Tiang Dua Bestari, 75460, Melaka",
     "postcode": "75460",
@@ -74957,7 +75462,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4344",
+    "id": "4372",
     "title": "1 Storey Terrace House",
     "address": "KM 47, Jalan Selasih, Taman Seri Bayu Fasa 1, 78000 Alor Gajah, Melaka",
     "postcode": "78000",
@@ -74974,7 +75479,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4345",
+    "id": "4373",
     "title": "Terrace House",
     "address": "No. 108, Jalan SB 7, Taman Seri Bertam, 76450, Melaka.",
     "postcode": "76450",
@@ -74991,7 +75496,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4346",
+    "id": "4374",
     "title": "2 Storey Cluster House",
     "address": "KM 97, Jalan Kasa Heights 21, Taman Kasa Heights, 78000 Alor Gajah, Melaka",
     "postcode": "78000",
@@ -75008,7 +75513,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4347",
+    "id": "4375",
     "title": "2 Storey Terrace House",
     "address": "Jalan BSJ P1/4, Bandar Scientex Jasin Presint 1 (Fasa 1A2), 77300 Merlimau, Melaka",
     "postcode": "77300",
@@ -75025,7 +75530,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4348",
+    "id": "4376",
     "title": "1 Storey Semi Detached House",
     "address": "Jalan TP 17A, Taman Terendak Permai, 76300 Sungai Udang, Melaka",
     "postcode": "76300",
@@ -75042,7 +75547,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4349",
+    "id": "4377",
     "title": "1 Storey Cluster House",
     "address": "Jalan Desa Bertam 29, Taman Desa Bertam, 76450, Melaka",
     "postcode": "76450",
@@ -75059,7 +75564,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4350",
+    "id": "4378",
     "title": "2 Storey Terrace House",
     "address": "No. 9, Jalan Bayan 3A, Taman Bukit Katil, 75450, Melaka",
     "postcode": "75450",
@@ -75076,7 +75581,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4351",
+    "id": "4379",
     "title": "1 Storey Terrace House",
     "address": "No. 42, Jalan KJ 49, Taman Krubong Jaya, 75260, Krubong, Melaka",
     "postcode": "75260",
@@ -75093,7 +75598,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4352",
+    "id": "4380",
     "title": "2 Storey Terrace House",
     "address": "No. 50, Jalan BKD 51, Taman Bukit Katil Damai 2, Bukit Katil, 75450 Hang Tuah Jaya, Melaka",
     "postcode": "75450",
@@ -75110,7 +75615,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4353",
+    "id": "4381",
     "title": "1 Storey Terrace House",
     "address": "Jalan SM 3, Taman Seri Manggis, 78000 Alor Gajah, Melaka",
     "postcode": "78000",
@@ -75127,7 +75632,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4354",
+    "id": "4382",
     "title": "Service Apartment",
     "address": "Unit No. T1-36-03, Pinggiran @ Sungai Melaka, 75100, Melaka",
     "postcode": "75100",
@@ -75144,7 +75649,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4355",
+    "id": "4383",
     "title": "2 Storey Terrace House",
     "address": "Jalan Bukit Tambun Perdana 27, Taman Bukit Tambun Perdana, 76100 Durian Tunggal, Melaka",
     "postcode": "76100",
@@ -75161,7 +75666,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4356",
+    "id": "4384",
     "title": "3 Storey Shop Office",
     "address": "Jalan Melaka Raya 29, Taman Melaka Raya, 75000, Melaka",
     "postcode": "75000",
@@ -75178,7 +75683,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4357",
+    "id": "4385",
     "title": "Terrace House",
     "address": "Lorong 1, Jalan TP 7B, Taman Terendak Permai, 76300 Sungai Udang, Melaka",
     "postcode": "76300",
@@ -75195,7 +75700,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4358",
+    "id": "4386",
     "title": "Studio Service Apartment",
     "address": "Unit No. T1-12-12 (Room No. 12.009), The Shore, No. 193, Pinggiran @ Sungai Melaka, Jalan Persisiran Bunga Raya, 75100, Melaka",
     "postcode": "75100",
@@ -75212,7 +75717,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4359",
+    "id": "4387",
     "title": "2 Storey Terrace House",
     "address": "JD 847, Jalan BSJ P1/4, Bandar Scientex Jasin Presint 1 (Fasa 1A2), 77300 Merlimau, Melaka",
     "postcode": "77300",
@@ -75229,7 +75734,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4360",
+    "id": "4388",
     "title": "1 Storey Semi Detached House",
     "address": "No. 54, Jalan TP 17A, Taman Terendak Permai, 76300 Sungai Udang, Melaka",
     "postcode": "76300",
@@ -75246,7 +75751,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4361",
+    "id": "4389",
     "title": "1 Storey Cluster House",
     "address": "No. 51, Jalan Desa Bertam 29, Taman Desa Bertam, 76450, Melaka",
     "postcode": "76450",
@@ -75263,7 +75768,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4362",
+    "id": "4390",
     "title": "1 Storey Terrace House",
     "address": "GD 78, Jalan SM 3, Taman Seri Manggis, 78000 Alor Gajah, Melaka",
     "postcode": "78000",
@@ -75280,7 +75785,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4363",
+    "id": "4391",
     "title": "1 Storey Terrace House",
     "address": "GD 78, Jalan SM 3, Taman Seri Manggis, Machap Umbo, 78000 Alor Gajah, Melaka",
     "postcode": "78000",
@@ -75297,7 +75802,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4364",
+    "id": "4392",
     "title": "2 Storey Terrace House",
     "address": "No. 22, Jalan Jasa Merdeka 7, Taman Dato Tamby Chik Karim, 75350 Hang Tuah Jaya, Batu Berendam, Melaka",
     "postcode": "75350",
@@ -75314,7 +75819,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4365",
+    "id": "4393",
     "title": "2 Storey Terrace House",
     "address": "DT 984, Jalan Bukit Tambun Perdana 27, Taman Bukit Tambun Perdana, 76100 Durian Tunggal, Melaka",
     "postcode": "76100",
@@ -75331,7 +75836,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4366",
+    "id": "4394",
     "title": "3 Storey Shop Office",
     "address": "No. 77 & 77-1 & 77-2, Jalan Melaka Raya 29, Taman Melaka Raya, 75000, Melaka",
     "postcode": "75000",
@@ -75348,7 +75853,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4367",
+    "id": "4395",
     "title": "1 Storey Terrace House",
     "address": "No. 8, Lorong 1, Jalan TP 7B, Taman Terendak Permai, 76300 Sungai Udang, Melaka",
     "postcode": "76300",
@@ -75365,7 +75870,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4368",
+    "id": "4396",
     "title": "1 Storey Terrace House",
     "address": "No. 7, Jalan Lintang Jaya 1, Taman Bukit Lintang Jaya, 75460, Melaka",
     "postcode": "75460",
@@ -75382,7 +75887,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4369",
+    "id": "4397",
     "title": "1 Storey Terrace House",
     "address": "No. JD 169, Jalan BBP 4, Presint 4, Bandar Botani Parkland Presint 4 (Fasa 2A), 77200 Bemban, Melaka",
     "postcode": "77200",
@@ -75399,7 +75904,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4370",
+    "id": "4398",
     "title": "2 Storey Terrace House",
     "address": "No. 42, Jalan Harmoni 3, Taman Bukit Tambun Perdana 2, 76100 Durian Tunggal, Melaka",
     "postcode": "76100",
@@ -75416,7 +75921,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4371",
+    "id": "4399",
     "title": "Terrace House",
     "address": "No. 34, Jalan SB 8, Taman Seri Bertam, 76450, Melaka",
     "postcode": "76450",
@@ -75433,7 +75938,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4372",
+    "id": "4400",
     "title": "1 Storey Terrace House",
     "address": "No. 24, Jalan TP 8, Taman Terendak Permai, 76300 Sungai Udang, Melaka",
     "postcode": "76300",
@@ -75450,7 +75955,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4373",
+    "id": "4401",
     "title": "Flat",
     "address": "Unit No. 4-16, 4th Floor, Rumah Pangsa Langkawi, Jalan Pantai Emas 8, Taman Pantai Emas, Pekan Klebang, 75200, Melaka",
     "postcode": "75200",
@@ -75467,7 +75972,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4374",
+    "id": "4402",
     "title": "1 Storey Detached House",
     "address": "No. 7, Lorong Perkasa 2/1, Taman Bukit Terendak, 76300 Sungai Udang, Melaka",
     "postcode": "76300",
@@ -75484,7 +75989,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4375",
+    "id": "4403",
     "title": "Terrace House",
     "address": "No. 13, Jalan SB 9, Taman Seri Bertam, 76450, Melaka",
     "postcode": "76450",
@@ -75501,7 +76006,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4376",
+    "id": "4404",
     "title": "1 Storey Terrace House",
     "address": "No. JA 1716, Jalan Panglima Pak 6, Taman Panglima Pak II, 77300 Merlimau, , Melaka",
     "postcode": "77300",
@@ -75518,7 +76023,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4377",
+    "id": "4405",
     "title": "1 Storey Terrace House",
     "address": "Jalan Panglima Pak 6, Taman Panglima Pak II, 77300 Merlimau, , Melaka",
     "postcode": "77300",
@@ -75535,7 +76040,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4378",
+    "id": "4406",
     "title": "1 Storey Terrace House",
     "address": "No. 25, Jalan Impiana Delima 3, Taman Impiana Kesang, Kesang Pajak, 77000 Jasin, Melaka",
     "postcode": "77000",
@@ -75552,7 +76057,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4379",
+    "id": "4407",
     "title": "2 Storey Bungalow House",
     "address": "No. 194, Jalan Belia 11, Taman Belia Antarabangsa, 75450 Hang Tuah Jaya, Melaka",
     "postcode": "75450",
@@ -75569,7 +76074,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4380",
+    "id": "4408",
     "title": "2 Storey Terrace House",
     "address": "No. 10, Jalan KJ 19, Taman Krubong Jaya, 75200 Krubong, Melaka",
     "postcode": "75200",
@@ -75586,7 +76091,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4381",
+    "id": "4409",
     "title": "1.5 Storey Semi Detached House",
     "address": "Lot 2076 (PT 463), Lorong Ghafar Baba 2, Kampung Ghafar Baba, 76400 Tanjung Kling, Melaka",
     "postcode": "76400",
@@ -75603,7 +76108,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4382",
+    "id": "4410",
     "title": "1 Storey Terrace House",
     "address": "Jalan Tilapia 8, Taman Tiang Dua Bestari, 75460, Melaka",
     "postcode": "75460",
@@ -75620,7 +76125,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4383",
+    "id": "4411",
     "title": "2 Storey Terrace House",
     "address": "Jalan Angkasa Nuri 20, Taman Angkasa Nuri, Durian Tunggal, 76100 Hang Tuah Jaya, Melaka",
     "postcode": "76100",
@@ -75637,7 +76142,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4384",
+    "id": "4412",
     "title": "1 Storey Terrace House",
     "address": "Jalan AMJ 2, Taman Ayer Molek, Bukit Lintang, 75460, Melaka",
     "postcode": "75460",
@@ -75654,7 +76159,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4385",
+    "id": "4413",
     "title": "Semi Detached House",
     "address": "Jalan Vista Belimbing 5, Taman Vista Belimbing, 76100 Durian Tunggal, Melaka",
     "postcode": "76100",
@@ -75671,7 +76176,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4386",
+    "id": "4414",
     "title": "1.5 Storey Terrace House",
     "address": "No. 104A, Jalan Seri Duta 4, Taman Muzaffar Shah, 75450 Hang Tuah Jaya, Melaka",
     "postcode": "75450",
@@ -75688,7 +76193,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4387",
+    "id": "4415",
     "title": "1 Storey Terrace House",
     "address": "No. 138, Jalan Tilapia 8, Taman Tiang Dua Bestari, 75460, Melaka",
     "postcode": "75460",
@@ -75705,7 +76210,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4388",
+    "id": "4416",
     "title": "2 Storey Terrace House",
     "address": "No. 10, Jalan Angkasa Nuri 20, Taman Angkasa Nuri, Durian Tunggal, 76100 Hang Tuah Jaya, Melaka",
     "postcode": "76100",
@@ -75722,7 +76227,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4389",
+    "id": "4417",
     "title": "1 Storey Terrace House",
     "address": "Jalan Seri Indah 2, Taman Seri Indah, 77000 Jasin, Melaka",
     "postcode": "77000",
@@ -75739,7 +76244,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4390",
+    "id": "4418",
     "title": "1 Storey Semi Detached House",
     "address": "No. BB 118, Jalan Vista Belimbing 5, Taman Vista Belimbing, 76100 Durian Tunggal, Melaka",
     "postcode": "76100",
@@ -75756,7 +76261,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4391",
+    "id": "4419",
     "title": "Apartment",
     "address": "Aras 2, Pangsapuri Taman Bachang Baru, Jalan Bachang Baru 1/3, 75350, Melaka",
     "postcode": "75350",
@@ -75773,7 +76278,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4392",
+    "id": "4420",
     "title": "Terrace House",
     "address": "Jalan TMP 2, Taman Melaka Perdana, Hang Tuah Jaya, 75450 Bukit Katil, Melaka",
     "postcode": "75450",
@@ -75790,7 +76295,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4393",
+    "id": "4421",
     "title": "1 Storey Terrace House",
     "address": "Jalan Kemboja JH, Taman Jasin Height, 77000 Jasin, Melaka",
     "postcode": "77000",
@@ -75807,7 +76312,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4394",
+    "id": "4422",
     "title": "1 Storey Terrace House",
     "address": "No. 13, Jalan SJ 5 (Jalan Semabok Jaya 5), Taman Semabok Jaya, 75050, Melaka",
     "postcode": "75050",
@@ -75824,7 +76329,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4395",
+    "id": "4423",
     "title": "Terrace House",
     "address": "Jalan CB 2, Taman Cheng Bestari, 75260, Melaka",
     "postcode": "75260",
@@ -75841,7 +76346,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4396",
+    "id": "4424",
     "title": "1 Storey Terrace House",
     "address": "No. JB 7208, Jalan Kemboja JH, Taman Jasin Height, 77000 Jasin, Melaka",
     "postcode": "77000",
@@ -75858,7 +76363,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4397",
+    "id": "4425",
     "title": "2 Storey Terrace House",
     "address": "Jalan Idaman 1/D, Taman Kelubi Idaman, 77000 Jasin, Melaka",
     "postcode": "77000",
@@ -75875,7 +76380,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4398",
+    "id": "4426",
     "title": "Service Apartment",
     "address": "Unit No. T1-12-15 (Hotel Room T1-12-03), The Shore, Pinggiran @ Sungai Melaka, 75100, Melaka",
     "postcode": "75100",
@@ -75892,7 +76397,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4399",
+    "id": "4427",
     "title": "Terrace House",
     "address": "Jalan Seri Buana 3, Taman Tangga Batu Perdana, 76400, Melaka",
     "postcode": "76400",
@@ -75909,7 +76414,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4400",
+    "id": "4428",
     "title": "Apartment",
     "address": "Unit No. A-04-02, Tingkat 4, Block A, Pangsapuri Bukit Beruang Permai, Seksyen 1, Bukit Beruang, 75450 Hang Tuah Jaya, Melaka",
     "postcode": "75450",
@@ -75926,7 +76431,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4401",
+    "id": "4429",
     "title": "1 Storey Shop House",
     "address": "No. 33, Jalan Ujong Pasir, 75050, Melaka",
     "postcode": "75050",
@@ -75943,7 +76448,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4402",
+    "id": "4430",
     "title": "1 Storey Semi Detached House",
     "address": "Jalan Seri Terendak 2, Taman Seri Terendak, 76300 Sungai Udang, Melaka",
     "postcode": "76300",
@@ -75960,7 +76465,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4403",
+    "id": "4431",
     "title": "Apartment",
     "address": "Jalan PJ 19, Pangsapuri Pertam Jaya Idaman, 75050, Melaka",
     "postcode": "75050",
@@ -75977,7 +76482,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4404",
+    "id": "4432",
     "title": "1 Storey Terrace House",
     "address": "Jalan Anjung Tulip 6, Taman Anjung Gapam, 77200 Ayer Panas, Melaka",
     "postcode": "77200",
@@ -75994,7 +76499,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4405",
+    "id": "4433",
     "title": "1 Storey Terrace House",
     "address": "Jalan Lesung Batu Impian 5, Taman Lesung Batu Impian, 78000 Alor Gajah, Melaka",
     "postcode": "78000",
@@ -76011,7 +76516,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4406",
+    "id": "4434",
     "title": "2 Storey Terrace House",
     "address": "No. JC 8815, Jalan Idaman 1, Taman Kelubi Idaman, 77000 Jasin, Melaka",
     "postcode": "77000",
@@ -76028,7 +76533,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4407",
+    "id": "4435",
     "title": "2 Storey Terrace House",
     "address": "Jalan Buit Tambun Perdana 22, Taman Bukit Tambun Perdana, 76100 Durian Tunggal, Melaka",
     "postcode": "76100",
@@ -76045,7 +76550,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4408",
+    "id": "4436",
     "title": "Service Apartment",
     "address": "Unit No. C-08-11, Tingkat 8, Pangsapuri Tun Perak @ Sungai Melaka, Jalan Tun Perak, 75300, Melaka",
     "postcode": "75300",
@@ -76062,7 +76567,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4409",
+    "id": "4437",
     "title": "Flat",
     "address": "3rd Floor, Block H, Rumah Pangsa Taman Cheng Ria, 75250 Cheng, Melaka",
     "postcode": "75250",
@@ -76079,7 +76584,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4410",
+    "id": "4438",
     "title": "1 Storey Terrace House",
     "address": "No. 13, Jalan BKD 21, Taman Bukit Katil Damai 2, 75450 Air Keroh, Melaka",
     "postcode": "75450",
@@ -76096,7 +76601,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4411",
+    "id": "4439",
     "title": "1 Storey Terrace House",
     "address": "Jalan BR 4, Taman Bukit Rambai, Bukit Rambai, 75250, Melaka",
     "postcode": "75250",
@@ -76113,7 +76618,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4412",
+    "id": "4440",
     "title": "Terrace House",
     "address": "Jalan TMU 19E, Taman Tanjong Minyak Utama, 75260, Melaka",
     "postcode": "75260",
@@ -76130,7 +76635,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4413",
+    "id": "4441",
     "title": "2 Storey Terrace House",
     "address": "No. J 9645, Jalan Megah 1, Taman Megah, 77200 Bemban, Melaka",
     "postcode": "77200",
@@ -76147,7 +76652,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4414",
+    "id": "4442",
     "title": "Apartment",
     "address": "Jalan Angsa Mas 6, Taman Angsa Mas, Gangsa, Durian Tunggal, 76100 Hang Tuah Jaya, Melaka",
     "postcode": "76100",
@@ -76164,7 +76669,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4415",
+    "id": "4443",
     "title": "2 Storey Terrace House",
     "address": "Jalan BB 18, Taman Bachang Baru, 75350, Melaka",
     "postcode": "75350",
@@ -76181,7 +76686,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4416",
+    "id": "4444",
     "title": "2 Storey Terrace House",
     "address": "No. 31, Jalan TAKH 14, Taman Ayer Keroh Heights 1, Ayer Keroh, 75450 Hang Tuah Jaya, Melaka",
     "postcode": "75450",
@@ -76198,7 +76703,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4417",
+    "id": "4445",
     "title": "2 Storey Semi Detached House",
     "address": "No. 41, Jalan Desa Bertam 20, Taman Desa Bertam, 76450, Melaka",
     "postcode": "76450",
@@ -76215,7 +76720,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4418",
+    "id": "4446",
     "title": "1 Storey Terrace House",
     "address": "Lorong 1, Jalan M2, Taman Merak, Bukit Baru, 75150 Hang Tuah Jaya, Melaka",
     "postcode": "75150",
@@ -76232,7 +76737,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4419",
+    "id": "4447",
     "title": "2 Storey Terrace House",
     "address": "No. 12, Jalan C.P 1/36, Taman Cheng Perdana, 75250, Melaka",
     "postcode": "75250",
@@ -76249,7 +76754,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4420",
+    "id": "4448",
     "title": "2 Storey Cluster House",
     "address": "Jalan Kasa Heights 21, Taman Kasa Heights, 78000 Alor Gajah, Melaka",
     "postcode": "78000",
@@ -76266,7 +76771,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4421",
+    "id": "4449",
     "title": "1 Storey Terrace House",
     "address": "Jalan BKD 44, Taman Bukit Katil Damai, Bukit Katil, 75450 Hang Tuah Jaya, Melaka",
     "postcode": "75450",
@@ -76283,7 +76788,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4422",
+    "id": "4450",
     "title": "2 Storey Terrace House",
     "address": "Jalan BBP 8, Presint 1, Bandar Botani Parkland Presint 1 (Fasa 1B), 77200 Bemban, Melaka",
     "postcode": "77200",
@@ -76300,7 +76805,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4423",
+    "id": "4451",
     "title": "2 Storey Terrace House",
     "address": "Jalan BKD 47, Taman Bukit Katil Damai, Bukit Katil, 75450 Hang Tuah Jaya, Melaka",
     "postcode": "75450",
@@ -76317,7 +76822,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4424",
+    "id": "4452",
     "title": "1 Storey Terrace House",
     "address": "Jalan PE 2, Taman Paya Emas, 76450, Melaka",
     "postcode": "76450",
@@ -76334,7 +76839,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4425",
+    "id": "4453",
     "title": "2 Storey Terrace House",
     "address": "No. 15, Jalan Angkasa Nuri 20, Taman Angkasa Nuri, Durian Tunggal, 76100 Hang Tuah Jaya, Melaka",
     "postcode": "76100",
@@ -76351,7 +76856,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4426",
+    "id": "4454",
     "title": "Agricultural Land erected with 2 Storey Detached House",
     "address": "Premises No. JB 4850, Jalan Melaka-Muar, Kampung Sebatu, 77400 Sungai Rambai, Melaka",
     "postcode": "77400",
@@ -76368,7 +76873,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4427",
+    "id": "4455",
     "title": "1.5 Storey Cluster Semi Detached House",
     "address": "No. 44, Jalan RU 13, Taman Rambai Utama, 75250, Melaka",
     "postcode": "75250",
@@ -76385,7 +76890,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4428",
+    "id": "4456",
     "title": "Terrace House",
     "address": "Jalan Impiana Delima 4, Taman Impiana Kesang, Ayer Panas, Hang Tuah Jaya, 77000, Melaka",
     "postcode": "77000",
@@ -76402,7 +76907,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4429",
+    "id": "4457",
     "title": "1 Storey Terrace House",
     "address": "Jalan Rembia Perkasa 16, Taman Rembia Perkasa, 78000 Alor Gajah, Melaka",
     "postcode": "78000",
@@ -76419,7 +76924,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4430",
+    "id": "4458",
     "title": "Terrace House",
     "address": "Jalan TMJ 2, Taman Mekar Jaya, Jasin, 77000, Melaka",
     "postcode": "77000",
@@ -76436,7 +76941,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4431",
+    "id": "4459",
     "title": "1 Storey Terrace House",
     "address": "KS 919, Jalan Kuala Permai 11, Taman Kuala Permai, 78200, Kuala Sungai Baru, Melaka",
     "postcode": "78200",
@@ -76453,7 +76958,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4432",
+    "id": "4460",
     "title": "1 Storey Detached House",
     "address": "Jalan Dang Anum 2, A'Famosa Golf Resort, Jalan Kemus, Simpang Empat, 78000 Alor Gajah, Melaka",
     "postcode": "78000",
@@ -76470,7 +76975,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4433",
+    "id": "4461",
     "title": "1 Storey Terrace House",
     "address": "JB 3088, Jalan MU 5, Taman Merlimau Utara, 77300, Merlimau, Melaka",
     "postcode": "77300",
@@ -76487,7 +76992,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4434",
+    "id": "4462",
     "title": "2 Storey Detached House",
     "address": "Lot No. 2084, Jalan Kubang Kerian-Bachok (Federal Route 211), 16150 Kota Bharu, Kelantan",
     "postcode": "16150",
@@ -76504,7 +77009,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4435",
+    "id": "4463",
     "title": "2 Storey Semi Detached Factory",
     "address": "PT 1208, Jalan Kubang Kacang, Kampung Tiong, Kubang Kacang, 16010 Kota Bharu, Kelantan",
     "postcode": "16010",
@@ -76521,7 +77026,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4436",
+    "id": "4464",
     "title": "Land",
     "address": "Lot 4820 - 4833 (15 Lot), Taman Jaza Perdana, Jalan Jaza Perdana, 17500 Tanah Merah, Kelantan",
     "postcode": "17500",
@@ -76538,7 +77043,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4437",
+    "id": "4465",
     "title": "3 Storey Shop House",
     "address": "No. PT 463 (Lot 1369), Jalan Sri Cemerlang, Seksyen 27, 15300 Kota Bharu, Kelantan",
     "postcode": "15300",
@@ -76555,7 +77060,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4438",
+    "id": "4466",
     "title": "Land",
     "address": "Lot 4820 - 4834 (15 Lot), Taman Jaza Perdana, Jalan Jaza Perdana, 17500 Tanah Merah, Kelantan",
     "postcode": "17500",
@@ -76572,7 +77077,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4439",
+    "id": "4467",
     "title": "1.5 Storey Detached House",
     "address": "PT 1481, Sri Kenangan, Kampung Mesira, Depan Tapak Kilang Bata, Morak, 16250 Tumpat, Kelantan",
     "postcode": "16250",
@@ -76589,7 +77094,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4440",
+    "id": "4468",
     "title": "3 Storey Shop House",
     "address": "Lot 1707, Taman Kuala Krai, 18000 Kuala Krai, Kelantan",
     "postcode": "18000",
@@ -76606,7 +77111,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4441",
+    "id": "4469",
     "title": "2 Storey Shop House",
     "address": "Lot 1706, Taman Kuala Krai, 18000 Kuala Krai, Kelantan",
     "postcode": "18000",
@@ -76623,7 +77128,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4442",
+    "id": "4470",
     "title": "3 Storey Shop House",
     "address": "Lot 17201, Krai Eco Park, 18000 Kuala Krai, Kelantan",
     "postcode": "17201",
@@ -76640,7 +77145,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4443",
+    "id": "4471",
     "title": "3 Storey Shop House",
     "address": "Krai Eco Park, 18000 Kuala Krai, Kelantan",
     "postcode": "18000",
@@ -76657,7 +77162,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4444",
+    "id": "4472",
     "title": "3 Storey Shop House",
     "address": "Lot 17202, Krai Eco Park, 18000 Kuala Krai, Kelantan",
     "postcode": "17202",
@@ -76674,7 +77179,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4445",
+    "id": "4473",
     "title": "3 Storey Shop House",
     "address": "Lot 17203, Krai Eco Park, 18000 Kuala Krai, Kelantan",
     "postcode": "17203",
@@ -76691,7 +77196,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4446",
+    "id": "4474",
     "title": "2 Storey Semi Detached House",
     "address": "Lot 13739, Kampung Padang Kerian, Daerah Sering Seksyen 73, 16150 Kota Bharu, Kelantan",
     "postcode": "13739",
@@ -76708,7 +77213,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4447",
+    "id": "4475",
     "title": "Agricultural Land",
     "address": "Lot No. 2249, Mukim Gading Galoh, 18500 Machang, Kelantan",
     "postcode": "18500",
@@ -76725,7 +77230,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4448",
+    "id": "4476",
     "title": "1 Storey Terrace House",
     "address": "Bandar Sri Aman, Pulai Chondong, 16600 Machang, Kelantan",
     "postcode": "16600",
@@ -76742,7 +77247,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4449",
+    "id": "4477",
     "title": "1 Storey Terrace House",
     "address": "PT 406 (Lot 3218), Jalan Chetok - Sungai Keladi, Taman Jintan, 16070 Pasir Mas, Kelantan",
     "postcode": "16070",
@@ -76759,7 +77264,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4450",
+    "id": "4478",
     "title": "1 Storey Terrace House",
     "address": "PT 262, Bandar Sri Aman, Pulai Chondong, 16600 Machang, Kelantan",
     "postcode": "16600",
@@ -76776,7 +77281,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4451",
+    "id": "4479",
     "title": "1 Storey Terrace House",
     "address": "PT 1347, Taman Dataran Ilmu, Kampung Padang Selising, 18500 Machang, Kelantan",
     "postcode": "18500",
@@ -76793,7 +77298,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4452",
+    "id": "4480",
     "title": "Shop House",
     "address": "PT 1076 (Lot 3862), Jalan Kuala Krai, Pasar Borong Wakaf Che Yeh, 15050, Kota Bahru, Kelantan",
     "postcode": "15050",
@@ -76810,7 +77315,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4453",
+    "id": "4481",
     "title": "Detached House",
     "address": "PT 652, Kampung Tok Ku, Sering, 16150 Kota Bharu, Kelantan",
     "postcode": "16150",
@@ -76827,7 +77332,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4454",
+    "id": "4482",
     "title": "2 Storey Terrace House",
     "address": "No. 58 (PT 15052), Jalan Prima A1/7, Residensi Prima Lubok Jong, 17070 Pasir Mas, Kelantan",
     "postcode": "15052",
@@ -76844,7 +77349,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4455",
+    "id": "4483",
     "title": "Terrace House",
     "address": "PT 710 & PT 779, Taman Bakti, Rantau Panjang, 17200, Pasir Mas, Kelantan",
     "postcode": "17200",
@@ -76861,7 +77366,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4456",
+    "id": "4484",
     "title": "Detached House",
     "address": "Lot 6495 (PT 2556), Taman SL Panglima, 17050 Pasir Mas, Kelantan",
     "postcode": "17050",
@@ -76878,7 +77383,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4457",
+    "id": "4485",
     "title": "Land",
     "address": "PT. 10199, Kampung Banggol Pauh, 17000 Pasir Mas, Kelantan",
     "postcode": "10199",
@@ -76895,7 +77400,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4458",
+    "id": "4486",
     "title": "Terrace House",
     "address": "PT 5788, Taman Sri Cempaka, Kampung Kolam, Kandis, 16300 Bachok, Kelantan",
     "postcode": "16300",
@@ -76912,7 +77417,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4459",
+    "id": "4487",
     "title": "Terrace House",
     "address": "Lot 14937 (PT 11590), Taman Sri Gading, Lubok Agol, 17500 Tanah Merah, Kelantan",
     "postcode": "14937",
@@ -76929,7 +77434,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4460",
+    "id": "4488",
     "title": "Shop House",
     "address": "PT 1075 (Lot 3863), Jalan Kuala Krai, Pasar Borong Wakaf Che Yeh, 15050 Kota Bharu, Kelantan",
     "postcode": "15050",
@@ -76946,7 +77451,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4461",
+    "id": "4489",
     "title": "3 Storey Shop House",
     "address": "Lot 17179, Krai Eco Park, 18000 Kuala Krai, Kelantan",
     "postcode": "17179",
@@ -76963,7 +77468,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4462",
+    "id": "4490",
     "title": "3 Storey Shop House",
     "address": "Lot 17204, Krai Eco Park, 18000 Kuala Krai, Kelantan",
     "postcode": "17204",
@@ -76980,7 +77485,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4463",
+    "id": "4491",
     "title": "2.5 Storey Detached House",
     "address": "PT 379, Kampung Padang Rokma, 16250 Wakaf Bharu, Kelantan",
     "postcode": "16250",
@@ -76997,7 +77502,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4464",
+    "id": "4492",
     "title": "1 Storey Semi Detached House",
     "address": "No. 26 (PT. 14741), Jalan Prima A2/2, Residensi Prima Lubok Jong, Jalan Pasir Mas - Rantau Panjang, 17070 Pasir Mas, Kelantan",
     "postcode": "14741",
@@ -77014,7 +77519,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4465",
+    "id": "4493",
     "title": "Terrace House",
     "address": "Lot 1448, Kampung Serdang, 16400 Kota Bharu, Kelantan",
     "postcode": "16400",
@@ -77031,7 +77536,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4466",
+    "id": "4494",
     "title": "Freehold Residential Land built upon with 4 Units of 2 Storey Shop House",
     "address": "Lot No. 544 (A & B & C & D), Taman Sri Mahang, 16450 Ketereh, Kelantan",
     "postcode": "16450",
@@ -77048,7 +77553,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4467",
+    "id": "4495",
     "title": "Shop Lot",
     "address": "Block 6, Pusat Perniagaan Dataran Rakyat, Bandar Baru Tunjong, 16010 Kota Bharu, Kelantan",
     "postcode": "16010",
@@ -77065,7 +77570,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4468",
+    "id": "4496",
     "title": "3 Storey Permanent Building (Bird Nesting)",
     "address": "Kampung Padang Bongor, Jalan Hospital, 15200 Kota Bharu, Kelantan",
     "postcode": "15200",
@@ -77082,7 +77587,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4469",
+    "id": "4497",
     "title": "3 Storey Shop Office",
     "address": "Kawasan Pasar Borong Wakaf Che Yeh, Jalan Kuala Krai, 15050 Kota Bharu, Kelantan",
     "postcode": "15050",
@@ -77099,7 +77604,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4470",
+    "id": "4498",
     "title": "Shop Lot",
     "address": "Pusat Perniagaan Dataran Rakyat, Bandar Baru Tunjong, 16010 Kota Bharu, Kelantan",
     "postcode": "16010",
@@ -77116,7 +77621,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4471",
+    "id": "4499",
     "title": "Shop Lot",
     "address": "Lot PT 920, Block 6, Pusat Perniagaan Dataran Rakyat, Bandar Baru Tunjong, 16010 Kota Bharu, Kelantan",
     "postcode": "16010",
@@ -77133,7 +77638,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4472",
+    "id": "4500",
     "title": "Shop Lot",
     "address": "Lot PT 921, Blok 6, Pusat Perniagaan Dataran Rakyat, Bandar Baru Tunjong, 16010 Kota Bharu, Kelantan",
     "postcode": "16010",
@@ -77150,7 +77655,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4473",
+    "id": "4501",
     "title": "3 Storey Permanent Building (Bird Nesting)",
     "address": "PT 846, Kampung Padang Bongor, Jalan Hospital, 15200 Kota Bharu, Kelantan",
     "postcode": "15200",
@@ -77167,7 +77672,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4474",
+    "id": "4502",
     "title": "3 Storey Shop Office",
     "address": "Lot 3447, Kawasan Pasar Borong Wakaf Che Yeh, Jalan Kuala Krai, 15050 Kota Bharu, Kelantan",
     "postcode": "15050",
@@ -77184,7 +77689,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4475",
+    "id": "4503",
     "title": "Shop Lot",
     "address": "PT 1115 & PT 1116, Pusat Perniagaan Dataran Rakyat, Bandar Baru Tunjong, 16010 Kota Bharu, Kelantan",
     "postcode": "16010",
@@ -77201,7 +77706,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4476",
+    "id": "4504",
     "title": "1 Storey Terrace House",
     "address": "Lot 4541 (PT 2345), Taman Sri Mesa, Jalan Batu Karang, Gual Periok, 17200 Pasir Mas, Kelantan",
     "postcode": "17200",
@@ -77218,7 +77723,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4477",
+    "id": "4505",
     "title": "Agricultural Land",
     "address": "Lot No. 23994, Kampung Serai Lima, Apam, Pasir Mas, Kelantan",
     "postcode": "23994",
@@ -77235,7 +77740,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4478",
+    "id": "4506",
     "title": "Residential Land",
     "address": "Lot 23126, Kampung Lubok Jong, Apam, 17070 Pasir Mas, Kelantan",
     "postcode": "23126",
@@ -77252,7 +77757,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4479",
+    "id": "4507",
     "title": "Land",
     "address": "Lot 13346, Jalan Bukit Mas - Bendang Nyior, Kampung Kubang Rusa, 17500 Tanah Merah, Kelantan",
     "postcode": "13346",
@@ -77269,7 +77774,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4480",
+    "id": "4508",
     "title": "Land",
     "address": "Lot 171, Jalan Kampung Pauh Seratus, 16080 Tumpat, Kelantan",
     "postcode": "16080",
@@ -77286,7 +77791,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4481",
+    "id": "4509",
     "title": "1 Storey Terrace House",
     "address": "PT. 4723, Taman Kota Harmoni, 17500 Tanah Merah, Kelantan",
     "postcode": "17500",
@@ -77303,7 +77808,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4482",
+    "id": "4510",
     "title": "Land",
     "address": "Lot 172, Jalan Kampung Pauh Seratus, 16080 Tumpat, Kelantan",
     "postcode": "16080",
@@ -77320,7 +77825,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4483",
+    "id": "4511",
     "title": "Land",
     "address": "Lot 13347, Jalan Bukit Mas - Bendang Nyior, Kampung Kubang Rusa, 17500 Tanah Merah, Kelantan",
     "postcode": "13347",
@@ -77337,7 +77842,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4484",
+    "id": "4512",
     "title": "Land",
     "address": "Lot 170, Jalan Kampung Pauh Seratus, 16080 Tumpat, Kelantan",
     "postcode": "16080",
@@ -77354,7 +77859,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4485",
+    "id": "4513",
     "title": "Land",
     "address": "Lot 166, Jalan Kampung Pauh Seratus, 16080 Tumpat, Kelantan",
     "postcode": "16080",
@@ -77371,7 +77876,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4486",
+    "id": "4514",
     "title": "Land",
     "address": "Lot 16, Jalan Kampung Pauh Seratus, 16080 Tumpat, Kelantan",
     "postcode": "16080",
@@ -77388,7 +77893,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4487",
+    "id": "4515",
     "title": "Land",
     "address": "Lot 168, Jalan Kampung Pauh Seratus, 16080 Tumpat, Kelantan",
     "postcode": "16080",
@@ -77405,7 +77910,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4488",
+    "id": "4516",
     "title": "Land",
     "address": "Lot 167, Jalan Kampung Pauh Seratus, 16080 Tumpat, Kelantan",
     "postcode": "16080",
@@ -77422,7 +77927,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4489",
+    "id": "4517",
     "title": "Terrace House",
     "address": "No. 2615-A, Jalan Padang Tembak, Perumahan Pkink Padang Tembak, 16100 Kota Bharu, Kelantan",
     "postcode": "16100",
@@ -77439,7 +77944,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4490",
+    "id": "4518",
     "title": "Shop Lot",
     "address": "Lot PT 803, Block 6, Pusat Perniagaan Dataran Rakyat, Bandar Baru Tunjong, 16010 Kota Bharu, Kelantan",
     "postcode": "16010",
@@ -77456,7 +77961,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4491",
+    "id": "4519",
     "title": "1 Storey Terrace House",
     "address": "Taman Binjai Kerak, Kampung Kerak Hulu, Batu 11, 16450 Ketereh, Kelantan",
     "postcode": "16450",
@@ -77473,7 +77978,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4492",
+    "id": "4520",
     "title": "2 Storey Detached House",
     "address": "PT. 855 & PT. 920, Kampung Padang Rokma, Taman Alam Jaya Fasa II, 16250 Tumpat, Kelantan",
     "postcode": "16250",
@@ -77490,7 +77995,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4493",
+    "id": "4521",
     "title": "1 Storey Bungalow",
     "address": "PT 7026, Kampung Kepas, Taman Sri Megah, 17000 Pasir Mas, Kelantan",
     "postcode": "17000",
@@ -77507,7 +78012,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4494",
+    "id": "4522",
     "title": "1 Storey Detached House",
     "address": "PT 12998, Taman Anjung Jelatok, Kampung Jelatok, Jalan Pasir Mas, 17500 Tanah Merah, Kelantan",
     "postcode": "12998",
@@ -77524,7 +78029,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4495",
+    "id": "4523",
     "title": "3 Storey Shop Office",
     "address": "Kawasan Pasar Borong Wakaf Che Yeh, Jalan Wakaf Che Yeh, 15100 Kota Bharu, Kelantan",
     "postcode": "15100",
@@ -77541,7 +78046,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4496",
+    "id": "4524",
     "title": "2 Storey Semi Detached House",
     "address": "PT 997, Kampung Terbak, Taman Indah, 16200 Tumpat, Kelantan",
     "postcode": "16200",
@@ -77558,7 +78063,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4497",
+    "id": "4525",
     "title": "4 Storey Terrace Shop Office",
     "address": "PT 5452, Lorong Hajah Nik Mariam, 18000 Kuala Krai, Kelantan",
     "postcode": "18000",
@@ -77575,7 +78080,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4498",
+    "id": "4526",
     "title": "1 Storey Terrace House",
     "address": "PT. 520, Taman Binjai Kerak, Kampung Kerak Hulu, Batu 11, 16450 Ketereh, Kelantan",
     "postcode": "16450",
@@ -77592,7 +78097,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4499",
+    "id": "4527",
     "title": "3 Storey Shop House",
     "address": "Lot 1710, Taman Kuala Krai, 18000 Kuala Krai, Kelantan",
     "postcode": "18000",
@@ -77609,7 +78114,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4500",
+    "id": "4528",
     "title": "Land",
     "address": "Lot 2079 - Lot 2086, Kampung Gong Pachat, 16800 Pasir Puteh, Kelantan",
     "postcode": "16800",
@@ -77626,7 +78131,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4501",
+    "id": "4529",
     "title": "Shop Lot",
     "address": "Block 6, Pusat Perniagaan Dataran Rakyat, Bandar Baru Tunjong, 16010 Kota Bharu, Kelantan",
     "postcode": "16010",
@@ -77643,7 +78148,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4502",
+    "id": "4530",
     "title": "3 Storey Shop Office",
     "address": "S62/ PT. 753, Kawasan Pasar Borong Wakaf Che Yeh, Jalan Wakaf Che Yeh, 15100 Kota Bharu, Kelantan",
     "postcode": "15100",
@@ -77660,7 +78165,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4503",
+    "id": "4531",
     "title": "Shop Lot",
     "address": "Lot PT 934, Block 6, Pusat Perniagaan Dataran Rakyat, Bandar Baru Tunjong, 16010 Kota Bharu, Kelantan",
     "postcode": "16010",
@@ -77677,7 +78182,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4504",
+    "id": "4532",
     "title": "1 Storey Bungalow",
     "address": "Lot. 1210, Kampung Gong China, Tanjung, 16020 Bachok, Kelantan",
     "postcode": "16020",
@@ -77694,7 +78199,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4505",
+    "id": "4533",
     "title": "2 Storey Shop House",
     "address": "Lot 2185, Taman Sri Bayu, 17200 Rantau Panjang, Kelantan",
     "postcode": "17200",
@@ -77711,7 +78216,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4506",
+    "id": "4534",
     "title": "2 Storey Detached House",
     "address": "PT 604, Belakang Sekolah Kebangsaan Othman Talib 2, Tendong, 17030 Pasir Mas, Kelantan",
     "postcode": "17030",
@@ -77728,7 +78233,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4507",
+    "id": "4535",
     "title": "Multipurpose Hall with an extension of Bird Nesting",
     "address": "Lorong 2, Dato' Haji Ibrahim, Kampung Kedondong, 16150 Kota Bharu, Kelantan",
     "postcode": "16150",
@@ -77745,7 +78250,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4508",
+    "id": "4536",
     "title": "Residential Land",
     "address": "geran Mukim 1792 (Lot 3177), Mukim Tebing Tinggi, 17500, Daerah Jajahan Tanah Merah, Kelantan",
     "postcode": "17500",
@@ -77762,7 +78267,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4509",
+    "id": "4537",
     "title": "Land",
     "address": "Geran Mukim 1772 (Lot 3157), Mukim Tebing Tinggi, 17500, Daerah Jajahan Tanah Merah, Kelantan",
     "postcode": "17500",
@@ -77779,7 +78284,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4510",
+    "id": "4538",
     "title": "Residential Land",
     "address": "Geran Mukim 1774 (Lot 3159), Mukim Tebing Tinggi, 17500, Daerah Jajahan Tanah Merah, Kelantan",
     "postcode": "17500",
@@ -77796,7 +78301,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4511",
+    "id": "4539",
     "title": "Land",
     "address": "Geran Mukim 1793 (Lot 3178), Mukim Tebing Tinggi, 17500, Daerah Jajahan Tanah Merah, Kelantan",
     "postcode": "17500",
@@ -77813,7 +78318,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4512",
+    "id": "4540",
     "title": "Land",
     "address": "Geran Mukim 1773, (Lot 3158), Mukim Tebing Tinggi, 17500 Daerah Jajahan Tanah Merah, Kelantan",
     "postcode": "17500",
@@ -77830,7 +78335,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4513",
+    "id": "4541",
     "title": "Land",
     "address": "Geran Mukim 1775 (Lot 3160), Mukim Tebing Tinggi, 17500, Daerah Jajahan Tanah Merah, Kelantan",
     "postcode": "17500",
@@ -77847,7 +78352,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4514",
+    "id": "4542",
     "title": "Land",
     "address": "Geran Mukim 1777 (Lot 3162), Mukim Tebing Tinggi, 17500, Daerah Jajahan Tanah Merah, Kelantan",
     "postcode": "17500",
@@ -77864,7 +78369,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4515",
+    "id": "4543",
     "title": "Land",
     "address": "Geran Mukim 1779 (Lot 3164), Mukim Tebing Tinggi, 17500, Daerah Jajahan Tanah Merah, Kelantan",
     "postcode": "17500",
@@ -77881,7 +78386,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4516",
+    "id": "4544",
     "title": "Land",
     "address": "Geran Mukim 1781 (Lot 3166), Mukim Tebing Tinggi, 17500 Daerah Jajahan Tanah Merah, Kelantan",
     "postcode": "17500",
@@ -77898,7 +78403,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4517",
+    "id": "4545",
     "title": "Land",
     "address": "Geran Mukim 1783 (Lot 3168), Mukim Tebing Tinggi, 17500, Daerah Jajahan Tanah Merah, Kelantan",
     "postcode": "17500",
@@ -77915,7 +78420,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4518",
+    "id": "4546",
     "title": "Land",
     "address": "Geran Mukim 1778 (Lot 3163), Mukim Tebing Tinggi, 17500 Daerah Jajahan Tanah Merah, Kelantan",
     "postcode": "17500",
@@ -77932,7 +78437,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4519",
+    "id": "4547",
     "title": "Land",
     "address": "Mukim Geran 1780 (Lot 3165), Mukim Tebing Tinggi, 17500 Daerah Jajahan Tanah Merah, Kelantan",
     "postcode": "17500",
@@ -77949,7 +78454,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4520",
+    "id": "4548",
     "title": "Land",
     "address": "Geran Mukim 1782 (Lot 3167), Mukim Tebing Tinggi, 17500, Daerah Jajahan Tanah Merah, Kelantan",
     "postcode": "17500",
@@ -77966,7 +78471,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4521",
+    "id": "4549",
     "title": "Residential Land",
     "address": "Geran Mukim 1784 (Lot 3169), Mukim Tebing Tinggi, 17500, Daerah Jajahan Tanah Merah, Kelantan",
     "postcode": "17500",
@@ -77983,7 +78488,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4522",
+    "id": "4550",
     "title": "Land",
     "address": "Geran Mukim 1785 (Lot 3170), Mukim Tebing Tinggi, 17500, Daerah Jajahan Tanah Merah, Kelantan",
     "postcode": "17500",
@@ -78000,7 +78505,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4523",
+    "id": "4551",
     "title": "Land",
     "address": "Geran Mukim 1786 (Lot 3171), Mukim Tebing Tinggi, 17500, Daerah Jajahan Tanah Merah, Kelantan",
     "postcode": "17500",
@@ -78017,7 +78522,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4524",
+    "id": "4552",
     "title": "Land",
     "address": "Geran Mukim 1787 (Lot 3172), Mukim Tebing Tinggi, 17500, Daerah Jajahan Tanah Merah, Kelantan",
     "postcode": "17500",
@@ -78034,7 +78539,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4525",
+    "id": "4553",
     "title": "Residential Land",
     "address": "Geran Mukim 1789 (Lot 3174), Mukim Tebing Tinggi, 17500, Daerah Jajahan Tanah Merah, Kelantan",
     "postcode": "17500",
@@ -78051,7 +78556,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4526",
+    "id": "4554",
     "title": "Land",
     "address": "Geran Mukim 1791 (Lot 3176), Mukim Tebing Tinggi, 17500, Daerah Jajahan Tanah Merah, Kelantan",
     "postcode": "17500",
@@ -78068,7 +78573,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4527",
+    "id": "4555",
     "title": "Land",
     "address": "Geran Mukim 1788 (Lot 3173), Mukim Tebing Tinggi, 17500, Daerah Jajahan Tanah Merah, Kelantan",
     "postcode": "17500",
@@ -78085,7 +78590,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4528",
+    "id": "4556",
     "title": "Residential Land",
     "address": "Geran Mukim 1790 (Lot 3175), Mukim Tebing Tinggi, 17500, Daerah Jajahan Tanah Merah, Kelantan",
     "postcode": "17500",
@@ -78102,7 +78607,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4529",
+    "id": "4557",
     "title": "Land",
     "address": "Geran Mukim 1776 (Lot 3161), Mukim Tebing Tinggi, 17500, Daerah Jajahan Tanah Merah, Kelantan",
     "postcode": "17500",
@@ -78119,7 +78624,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4530",
+    "id": "4558",
     "title": "Semi Detached House",
     "address": "No. 15 (PT. 14701), Jalan Prima A2/4, Residensi Prima Lubok Jong, 17070 Pasir Mas, Kelantan",
     "postcode": "14701",
@@ -78136,7 +78641,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4531",
+    "id": "4559",
     "title": "1 Storey Detached House",
     "address": "Taman Hafizah, Semerak, 16700 Pasir Puteh, Kelantan",
     "postcode": "16700",
@@ -78153,7 +78658,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4532",
+    "id": "4560",
     "title": "A Development Land together with a Unit of 1.5 Storey Shop House & 2 Units of 2 Storey Shop House",
     "address": "Kampung Gaal, 16800 Pasir Puteh, Kelantan",
     "postcode": "16800",
@@ -78170,7 +78675,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4533",
+    "id": "4561",
     "title": "1 Storey Terrace House",
     "address": "Lot PT 5902, Rumah Teres Belakang Kampung Raja Dagang, Cherang Ruku, 16700 Pasir Puteh, Kelantan",
     "postcode": "16700",
@@ -78187,7 +78692,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4534",
+    "id": "4562",
     "title": "4 Storey Shop Office",
     "address": "PT 301, Jalan Kota Darul Naim, 15150 Kota Bharu, Kelantan",
     "postcode": "15150",
@@ -78204,7 +78709,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4535",
+    "id": "4563",
     "title": "1 Storey Terrace House",
     "address": "Lot 1255, Taman Wira, Kampung Kedat, 17200 Rantau Panjang, Kelantan",
     "postcode": "17200",
@@ -78221,7 +78726,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4536",
+    "id": "4564",
     "title": "2 Storey Shop Office",
     "address": "PT (B) 1318, Taman Sri Intan, Jalan Besar Kweng Hitam, 18500 Machang, Kelantan",
     "postcode": "18500",
@@ -78238,7 +78743,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4537",
+    "id": "4565",
     "title": "1 Storey Terrace House",
     "address": "No. 5190, Jalan Kuala Krai, Taman Sungai Durian, 18000 Kuala Krai, Kelantan",
     "postcode": "18000",
@@ -78255,7 +78760,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4538",
+    "id": "4566",
     "title": "2 Storey Terrace House",
     "address": "No. 36 (PT. 15445), Jalan Prima B2/4, Residensi PR1MA Lubok Jong, Jalan Pasir Mas - Rantau Panjang, 17070 Pasir Mas, Kelantan",
     "postcode": "15445",
@@ -78272,7 +78777,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4539",
+    "id": "4567",
     "title": "Commercial Land",
     "address": "PT 1315, Batu 4/Pasir Mas, Jalan Utama, 15100 Kota Bharu, Kelantan",
     "postcode": "15100",
@@ -78289,7 +78794,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4540",
+    "id": "4568",
     "title": "2 Storey Shop Office",
     "address": "PT 1158, Jalan Pengkalan Chepa, Taman Bendahara, 16100 Kota Bharu, Kelantan",
     "postcode": "16100",
@@ -78306,7 +78811,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4541",
+    "id": "4569",
     "title": "Terrace House",
     "address": "Jalan Sri Cemerlang, 15300 Kota Bharu, Kelantan",
     "postcode": "15300",
@@ -78323,7 +78828,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4542",
+    "id": "4570",
     "title": "1 Storey Detached House",
     "address": "Lot 3266, Kampung Lubuk Kuin, Gunung, 16090 Bachok, Kelantan",
     "postcode": "16090",
@@ -78340,7 +78845,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4543",
+    "id": "4571",
     "title": "2 Storey Terrace House",
     "address": "PT 4481, Taman Wadi Iman Fasa II, Kok Lanas, 16450 Kota Bharu, Kelantan",
     "postcode": "16450",
@@ -78357,7 +78862,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4544",
+    "id": "4572",
     "title": "1 Storey Semi Permanent House",
     "address": "Lot No. 1773, Lorong Kubur Maras, Kampung Langgar, 15200 Kota Bharu, Kelantan",
     "postcode": "15200",
@@ -78374,7 +78879,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4545",
+    "id": "4573",
     "title": "2 Storey Shop House",
     "address": "Lot No. 21722, Taman Desa Barakah, 17500 Tanah Merah, Kelantan",
     "postcode": "21722",
@@ -78391,7 +78896,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4546",
+    "id": "4574",
     "title": "3 Storey Shop House",
     "address": "Lot No. 21737, Taman Desa Barakah, 17500 Tanah Merah, Kelantan",
     "postcode": "21737",
@@ -78408,7 +78913,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4547",
+    "id": "4575",
     "title": "Agricultural Land",
     "address": "Lot No. PT 1153 & PT 1154, Kampung Cherang Hangus, Mukim Apam, Pasir Mas, Kelantan",
     "postcode": "",
@@ -78425,7 +78930,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4548",
+    "id": "4576",
     "title": "1 Storey Terrace House",
     "address": "PT 10469, Jalan Wira 5A, Taman Desa Wira Jaya, 17070 Pasir Mas, Kelantan",
     "postcode": "10469",
@@ -78442,7 +78947,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4549",
+    "id": "4577",
     "title": "1 Storey Terrace House",
     "address": "PT 2936, Jalan Anggerik Putih-1, Taman Anggerik Putih, 18500 Machang, Kelantan",
     "postcode": "18500",
@@ -78459,7 +78964,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4550",
+    "id": "4578",
     "title": "3 Storey Shop Office",
     "address": "Jalan Pasir Puteh Sentral 1/2, Bandar Baru Pasir Puteh, 16800 Pasir Puteh, Kelantan",
     "postcode": "16800",
@@ -78476,7 +78981,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4551",
+    "id": "4579",
     "title": "1 Storey Terrace House",
     "address": "PT 2932, Jalan Anggerik Putih-1, Taman Anggerik Putih, 18500 Machang, Kelantan",
     "postcode": "18500",
@@ -78493,7 +78998,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4552",
+    "id": "4580",
     "title": "1 Storey Terrace House",
     "address": "PT 2869, Jalan Gemersik 3, Taman Sri Bayu, Jubakar Pantai, 16200 Tumpat, Kelantan",
     "postcode": "16200",
@@ -78510,7 +79015,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4553",
+    "id": "4581",
     "title": "1 Storey Semi Detached House",
     "address": "Lot 1890, Taman Sri Juntek, Kampung Pasir Pekan, Belakang Sekolah Kebangsaan Pohon Tanjong, 16250 Tumpat, Kelantan",
     "postcode": "16250",
@@ -78527,7 +79032,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4554",
+    "id": "4582",
     "title": "1 Storey Bungalow",
     "address": "PT 1995 (Lot 13963), Jalan Pengkalan Chepa, Kampung Baung, 16100 Kota Bharu, Kelantan",
     "postcode": "13963",
@@ -78544,7 +79049,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4555",
+    "id": "4583",
     "title": "1 Storey Detached House",
     "address": "PT. 3135, Kampung Kusar, Cabang Empat Salam, 17200 Rantau Panjang, Kelantan",
     "postcode": "17200",
@@ -78561,7 +79066,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4556",
+    "id": "4584",
     "title": "1 Storey Detached House",
     "address": "PT. 921 (Lot 1615), Jalan Pantai Cahaya Bulan, Jalan Pulau Pasir, Kampung Badang, 15350 Kota Bharu, Kelantan",
     "postcode": "15350",
@@ -78578,7 +79083,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4557",
+    "id": "4585",
     "title": "2 Storey Shop House",
     "address": "Taman Sungai Durian, 18000 Kuala Krai, Kelantan",
     "postcode": "18000",
@@ -78595,7 +79100,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4558",
+    "id": "4586",
     "title": "1 Storey Terrace House",
     "address": "PT 9098, Kampung Lubok Jong, Jalan Apam, 17000 Pasir Mas, Kelantan",
     "postcode": "17000",
@@ -78612,7 +79117,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4559",
+    "id": "4587",
     "title": "1 Storey Terrace House",
     "address": "Lot 3696, Kampung Padang Selising, 18500 Machang, Kelantan",
     "postcode": "18500",
@@ -78629,7 +79134,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4560",
+    "id": "4588",
     "title": "Commercial Land",
     "address": "GM 1968 (Lot 2471), Mukim Langgar, Kampung Langgar, 15200 Jajahan Kota Bharu, Kelantan",
     "postcode": "15200",
@@ -78646,7 +79151,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4561",
+    "id": "4589",
     "title": "Shop Office",
     "address": "Taman Bendahara, Pengkalan Chepa, 16100 Kota Bharu, Kelantan",
     "postcode": "16100",
@@ -78663,7 +79168,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4562",
+    "id": "4590",
     "title": "2 Storey Terrace House",
     "address": "Plot. 467, Taman Desa Salam, Padang Limau Nipis, 21400 Alor Limbat, Terengganu",
     "postcode": "21400",
@@ -78680,7 +79185,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4563",
+    "id": "4591",
     "title": "2 Storey Terrace House",
     "address": "No. A11-219 (Plot 219), Taman Desa Salam, Padang Limau Nipis, 21400 Marang, Terengganu",
     "postcode": "21400",
@@ -78697,7 +79202,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4564",
+    "id": "4592",
     "title": "1 Storey Bungalow House",
     "address": "Kampung Binjai Rendah, 21400 Marang, Terengganu",
     "postcode": "21400",
@@ -78714,7 +79219,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4565",
+    "id": "4593",
     "title": "1 Storey Detached House",
     "address": "Lot 3941, Taman Kurnia Jaya, 21600 Marang, Terengganu",
     "postcode": "21600",
@@ -78731,7 +79236,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4566",
+    "id": "4594",
     "title": "1 Storey Bungalow House",
     "address": "Lot 12553, Kampung Binjai Rendah, 21400 Marang, Terengganu",
     "postcode": "12553",
@@ -78748,7 +79253,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4567",
+    "id": "4595",
     "title": "1 Storey Terrace House",
     "address": "No. PT 1137, Taman An-Nur, Jebak Puyuh, Kampung Alor Keladi, 22000 Jertih, Terengganu",
     "postcode": "22000",
@@ -78765,7 +79270,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4568",
+    "id": "4596",
     "title": "2 Storey Bungalow House",
     "address": "PT 1365, Seri Ibai Resort, Bukit Besar, 20400 Kuala Terengganu, Terengganu",
     "postcode": "20400",
@@ -78782,7 +79287,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4569",
+    "id": "4597",
     "title": "2 Storey Terrace House",
     "address": "PT 4146, Jalan Apps 2/3, 24000 Kemaman, Terengganu",
     "postcode": "24000",
@@ -78799,7 +79304,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4570",
+    "id": "4598",
     "title": "Terrace House",
     "address": "No. 12167, Lorong 2, Taman Dato Ibrahim, 21600 Marang, Terengganu",
     "postcode": "12167",
@@ -78816,7 +79321,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4571",
+    "id": "4599",
     "title": "1 Storey Terrace House",
     "address": "PT 11681, Jalan Kubang Depu, Kampung Pulau Ribu, 22000 Besut, Terengganu",
     "postcode": "11681",
@@ -78833,7 +79338,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4572",
+    "id": "4600",
     "title": "1 Storey Semi Detached House",
     "address": "Lot 17661, Kampung Tebing Tembah, 23100 Paka, Dungun, Terengganu",
     "postcode": "17661",
@@ -78850,7 +79355,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4573",
+    "id": "4601",
     "title": "Agricultural Land",
     "address": "Lot 316, Gaung, Lubuk Kawah, 22000 Besut, Terengganu",
     "postcode": "22000",
@@ -78867,7 +79372,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4574",
+    "id": "4602",
     "title": "2 Storey Shop Office",
     "address": "PT 6869, Pusat Perniagaan Bukit Kuang II, 24000 Kemaman, Terengganu",
     "postcode": "24000",
@@ -78884,7 +79389,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4575",
+    "id": "4603",
     "title": "2 Storey Terrace House",
     "address": "Jalan Taman Permai, Kampung Bukit Gasing, 21600 Marang, Terengganu",
     "postcode": "21600",
@@ -78901,7 +79406,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4576",
+    "id": "4604",
     "title": "2 Storey Terrace House",
     "address": "Lot 4976, Jalan Taman Permai, Kampung Bukit Gasing, 21600 Marang, Terengganu",
     "postcode": "21600",
@@ -78918,7 +79423,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4577",
+    "id": "4605",
     "title": "2 Storey Detached House",
     "address": "Lot 895, Kampung Bharu Geliga Besar, 24000 Kemaman, Terengganu",
     "postcode": "24000",
@@ -78935,7 +79440,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4578",
+    "id": "4606",
     "title": "3 Storey Shop Office",
     "address": "MBKT-5132, Off Jalan Sultan Sulaiman, 20000 Kuala Terengganu, Terengganu",
     "postcode": "20000",
@@ -78952,7 +79457,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4579",
+    "id": "4607",
     "title": "Land",
     "address": "Lot 7356, Bukit Gasing, Pulau Kerengga, 21600 Marang, Terengganu",
     "postcode": "21600",
@@ -78969,7 +79474,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4580",
+    "id": "4608",
     "title": "Land",
     "address": "Lot 10217, Batu Star, Hulu Nerus, 21500 Setiu, Terengganu",
     "postcode": "10217",
@@ -78986,7 +79491,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4581",
+    "id": "4609",
     "title": "1 Storey Terrace House",
     "address": "PT 1120, Taman An-Nur, Kampung Gong Guchil, Jalan Kubang Depu, 22000 Besut, Terengganu",
     "postcode": "22000",
@@ -79003,7 +79508,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4582",
+    "id": "4610",
     "title": "1 Storey Terrace House",
     "address": "Lot 18580, Jalan Batu Rakit, Taman Jaza Sri Iman, 21020 Kuala Terengganu, Terengganu",
     "postcode": "18580",
@@ -79020,7 +79525,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4583",
+    "id": "4611",
     "title": "1 Storey Detached House",
     "address": "No. 7427, Jalan Tempurong, Bandar Baru Bukit Mentok, 24000 Chukai, Terengganu",
     "postcode": "24000",
@@ -79037,7 +79542,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4584",
+    "id": "4612",
     "title": "3 Storey Shop House",
     "address": "No. K-10270, Jalan Penghiburan Chukai, 24000 Kemaman, Terengganu",
     "postcode": "10270",
@@ -79054,7 +79559,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4585",
+    "id": "4613",
     "title": "2 Storey Terrace House",
     "address": "No. 9665, Taman Sri Pandan 3, Kampung Gong Pauh, 24000 Kemaman, Terengganu",
     "postcode": "24000",
@@ -79071,7 +79576,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4586",
+    "id": "4614",
     "title": "1 Storey Terrace House",
     "address": "Lot 4805 (PT 1148), Taman An-Nur, Jebak Puyuh, Kampung Alor Keladi, 22000 Jertih, Terengganu",
     "postcode": "22000",
@@ -79088,7 +79593,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4587",
+    "id": "4615",
     "title": "1 Storey Semi Detached House",
     "address": "Lot 55268, Jalan Undang, Kampung Mak Kemas, 21400 Bukit Payong, Terengganu",
     "postcode": "55268",
@@ -79105,7 +79610,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4588",
+    "id": "4616",
     "title": "1 Storey Detached House",
     "address": "Kampung Gong Pak Jin, Batu Rakit, 21020 Kuala Nerus, Terengganu",
     "postcode": "21020",
@@ -79122,7 +79627,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4589",
+    "id": "4617",
     "title": "1 Storey Detached House",
     "address": "Lot PT. 29540, Kampung Gong Pak Jin, Batu Rakit, 21020 Kuala Nerus, Terengganu",
     "postcode": "29540",
@@ -79139,7 +79644,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4590",
+    "id": "4618",
     "title": "2 Storey Terrace House",
     "address": "No. 6009, Jalan BTK 2/7, Perumahan Sri Mekar, Taman Binjai Tok Kapor 2, 24000 Kemaman, Terengganu",
     "postcode": "24000",
@@ -79156,7 +79661,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4591",
+    "id": "4619",
     "title": "1 Storey Bungalow",
     "address": "Lot 7452, Kampung Amer, Mukim Kampung Raja, 22200 Besut, Terengganu",
     "postcode": "22200",
@@ -79173,7 +79678,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4592",
+    "id": "4620",
     "title": "1 Storey Detached House",
     "address": "Lot 7807, Kampung Sungai Siput, Ajil, 21800 Hulu Terengganu, Terengganu",
     "postcode": "21800",
@@ -79190,7 +79695,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4593",
+    "id": "4621",
     "title": "1.5 Storey Terrace Factory",
     "address": "No. T27, Jalan Miel 3, Kawasan Perindustrian MIEL Teluk Kalung, 24000 Kemaman, Terengganu",
     "postcode": "24000",
@@ -79207,7 +79712,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4594",
+    "id": "4622",
     "title": "Land",
     "address": "Lot 7465, Kampung Lubok Pandan, 21040 Marang, Terengganu",
     "postcode": "21040",
@@ -79224,7 +79729,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4595",
+    "id": "4623",
     "title": "Office Unit",
     "address": "Lot PT 41085 3B, Perkedaian Tepoh, Kuala Nerus, 21060 Kuala Terengganu, Terengganu",
     "postcode": "41085",
@@ -79241,7 +79746,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4596",
+    "id": "4624",
     "title": "Office Unit",
     "address": "Lot PT 41085 2B, Perkedaian Tepoh, Kuala Nerus, 21060 Kuala Terengganu, Terengganu",
     "postcode": "41085",
@@ -79258,7 +79763,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4597",
+    "id": "4625",
     "title": "1.5 Storey Terrace House",
     "address": "No. 37, Jalan Paka Perdana 2, Jalan Klinik Kampung Gemia, 23100 Paka, Terengganu",
     "postcode": "23100",
@@ -79275,7 +79780,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4598",
+    "id": "4626",
     "title": "2 Storey Terrace House",
     "address": "No. 2719, Taman Desa MPKT, Mukim Chendering, 21080 Kuala Terengganu, Terengganu",
     "postcode": "21080",
@@ -79292,7 +79797,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4599",
+    "id": "4627",
     "title": "1 Storey Semi Detached House",
     "address": "Taman Sri Serada, Kampung Banggol Kemang, 20050 Kuala Terengganu, Terengganu",
     "postcode": "20050",
@@ -79309,7 +79814,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4600",
+    "id": "4628",
     "title": "1 Storey Semi Detached House",
     "address": "MBKT. 3070, Taman Sri Serada, Kampung Banggol Kemang, 20050 Kuala Terengganu, Terengganu",
     "postcode": "20050",
@@ -79326,7 +79831,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4601",
+    "id": "4629",
     "title": "1 Storey Semi Detached House",
     "address": "PT 20276K, Taman Permint Perdana Fasa III, Kampung Batin, Seberang Takir, 21300 Kuala Terengganu, Terengganu",
     "postcode": "21300",
@@ -79343,7 +79848,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4602",
+    "id": "4630",
     "title": "2 Storey Terrace House",
     "address": "No. 381, Jalan Gong Badak, Taman Perumahan Gong Badak, 21300 Kuala Nerus, Terengganu",
     "postcode": "21300",
@@ -79360,7 +79865,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4603",
+    "id": "4631",
     "title": "Vacant Land",
     "address": "PT 7724 (HSM 3289), Kampung Gong Batu, 22050 Setiu, Terengganu",
     "postcode": "22050",
@@ -79377,7 +79882,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4604",
+    "id": "4632",
     "title": "2 Storey Terrace House",
     "address": "Lot 4391 (PT. 1764P), Taman Alamanda 3, Jalan Pusara, Batu Buruk, 20300 Kuala Terengganu, Terengganu",
     "postcode": "20300",
@@ -79394,7 +79899,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4605",
+    "id": "4633",
     "title": "Shop Office",
     "address": "Jalan Putra A/4, Taman Bandar Putra, 24000 Kemaman, Terengganu",
     "postcode": "24000",
@@ -79411,7 +79916,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4606",
+    "id": "4634",
     "title": "1 Storey Terrace House",
     "address": "PT 5892, Jalan Batu Tumbuh, Kampung Gong Kepas Dalam, Taman Al Iman, 22200 Besut, Terengganu",
     "postcode": "22200",
@@ -79428,7 +79933,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4607",
+    "id": "4635",
     "title": "1 Storey Semi Detached House",
     "address": "PT 8128, Lorong Ketapang 2E, Taman Permai Indah 5, Kampung Bukit Kuang, 24000 Kemaman, Terengganu",
     "postcode": "24000",
@@ -79445,7 +79950,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4608",
+    "id": "4636",
     "title": "Detached House",
     "address": "Bandar Baru Bukit Mentok, 24000 Kemaman, Terengganu",
     "postcode": "24000",
@@ -79462,7 +79967,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4609",
+    "id": "4637",
     "title": "1 Storey Terrace House",
     "address": "Jalan Akasia 11, Bandar Baru Bukit Mentok, 24000 Chukai, Kemaman, Terengganu",
     "postcode": "24000",
@@ -79479,7 +79984,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4610",
+    "id": "4638",
     "title": "Detached House",
     "address": "Lorong Tegaru, Surau Kubang Tepak, Kampung Kubang Tepak, 21200, Terengganu",
     "postcode": "21200",
@@ -79496,7 +80001,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4611",
+    "id": "4639",
     "title": "1 Storey Semi Detached House",
     "address": "Lorong Ketapang 2E, Taman Permai Indah 5, Kampung Bukit Kuang, 24000 Kemaman, Terengganu",
     "postcode": "24000",
@@ -79513,7 +80018,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4612",
+    "id": "4640",
     "title": "Vacant Land",
     "address": "GM 5204 (Lot 6977), Daerah Nasi Dingin, Tanggul, 21700, Hulu Terengganu, Terengganu",
     "postcode": "21700",
@@ -79530,7 +80035,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4613",
+    "id": "4641",
     "title": "Detached House",
     "address": "Lot 3079, Jalan Nuri, Kampung Meraga Beris, Kijal, 24100 Kemaman, Terengganu",
     "postcode": "24100",
@@ -79547,7 +80052,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4614",
+    "id": "4642",
     "title": "Agricultural Land Erected With 1 Storey Detached House",
     "address": "Lot 3259, Lorong Sembilang, Kampung Saujana, 22110 Setiu, Terengganu",
     "postcode": "22110",
@@ -79564,7 +80069,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4615",
+    "id": "4643",
     "title": "Detached House",
     "address": "Lot 3080, Jalan Nuri, Kampung Meraga Beris, Kijal, 24100 Kemaman, Terengganu",
     "postcode": "24100",
@@ -79581,7 +80086,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4616",
+    "id": "4644",
     "title": "1 Storey Bungalow House",
     "address": "No. 96, Jalan Bestari Lorong 4, Rumah Murah Gong Pasir, 23000 Dungun, Terengganu",
     "postcode": "23000",
@@ -79598,7 +80103,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4617",
+    "id": "4645",
     "title": "1 Storey Terrace House",
     "address": "Lot 2690, Jalan Padang Landak, 22000 Jerteh, Terengganu",
     "postcode": "22000",
@@ -79615,7 +80120,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4618",
+    "id": "4646",
     "title": "Terrace House",
     "address": "PT 9001, Jalan Kedidi, Taman Perumahan Kijal, 24100 Kemaman, Terengganu",
     "postcode": "24100",
@@ -79632,7 +80137,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4619",
+    "id": "4647",
     "title": "Residential Land",
     "address": "No. 8 (Lot 2158), Kampung Baru Setia Jaya, Permaisuri, 21010 Setiu, Terengganu",
     "postcode": "21010",
@@ -79649,7 +80154,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4620",
+    "id": "4648",
     "title": "3 Storey Shop Office",
     "address": "Lot 10271, Jalan Penghiburan, Kampung Banggul, 24000 Kemaman, Terengganu",
     "postcode": "10271",
@@ -79666,7 +80171,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4621",
+    "id": "4649",
     "title": "Terrace House",
     "address": "PT 894, Taman Pelangi, 22000 Besut, Terengganu",
     "postcode": "22000",
@@ -79683,7 +80188,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4622",
+    "id": "4650",
     "title": "2 Storey Shop Office",
     "address": "PT 11620, Jalan Kemaman-Kuantan, Geliga Besar, 24000 Kemaman, Terengganu",
     "postcode": "11620",
@@ -79700,7 +80205,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4623",
+    "id": "4651",
     "title": "2 Storey Semi Detached House",
     "address": "No. 2155, Jalan Air Putih, Taman Samudra Timur, 24000 Kemaman, Terengganu",
     "postcode": "24000",
@@ -79717,7 +80222,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4624",
+    "id": "4652",
     "title": "2 Storey Terrace House",
     "address": "Lot 8108, Jalan Sekolah Kebangsaan Tengku Mahmud, 22200, Kampung Raja, Terengganu",
     "postcode": "22200",
@@ -79734,7 +80239,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4625",
+    "id": "4653",
     "title": "Land",
     "address": "Lot 887, Bukit Papan, 21700 Hulu Terengganu, Terengganu",
     "postcode": "21700",
@@ -79751,7 +80256,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4626",
+    "id": "4654",
     "title": "Terrace House",
     "address": "PT 8189, Taman SL Wira Perdana, 22020 Jerteh, Besut, Terengganu",
     "postcode": "22020",
@@ -79768,7 +80273,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4627",
+    "id": "4655",
     "title": "1 Storey Terrace House",
     "address": "PT 7664, Bandar Baru Bukit Mentok, 24000 Kemaman, Terengganu",
     "postcode": "24000",
@@ -79785,7 +80290,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4628",
+    "id": "4656",
     "title": "2 Storey Semi Detached House",
     "address": "Jalan Chabang, Taman Kertih Dahlia 4-1, Kampung Chabang, 24300 Kertih, Terengganu",
     "postcode": "24300",
@@ -79802,7 +80307,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4629",
+    "id": "4657",
     "title": "2 Storey Semi Detached House",
     "address": "Jalan Chabang, Taman Kertih Dahlia 4-1, Kampung Chabang, 24300 Kertih, Terengganu",
     "postcode": "24300",
@@ -79819,7 +80324,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4630",
+    "id": "4658",
     "title": "2 Storey Semi Detached House",
     "address": "Lot No. 106405, Jalan Chabang, Kampung Chabang, 24300 Kertih, Terengganu",
     "postcode": "24300",
@@ -79836,7 +80341,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4631",
+    "id": "4659",
     "title": "1 Storey Terrace House",
     "address": "Lot 19314, Jalan Batu Rakit, Wakaf Tengah, Taman Seri Buchu, 21020 Kuala Nerus, Terengganu",
     "postcode": "19314",
@@ -79853,7 +80358,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4632",
+    "id": "4660",
     "title": "10 Parcels of Vacant Detached Plot",
     "address": "Lot 8579 to Lot 8588, Wakaf Tapai, Bukit Payung, Marang, Terengganu",
     "postcode": "",
@@ -79870,7 +80375,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4633",
+    "id": "4661",
     "title": "1 Storey Factory",
     "address": "Lot 9639, Jalan Kemaman-Dungun, WHS Global Engineering, 24000 Kemaman, Terengganu",
     "postcode": "24000",
@@ -79887,7 +80392,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4634",
+    "id": "4662",
     "title": "1 Storey Terrace House",
     "address": "No. 6916, Taman Kuala Berang, Kuala Berang, 21700 Hulu Terengganu, Terengganu",
     "postcode": "21700",
@@ -79904,7 +80409,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4635",
+    "id": "4663",
     "title": "2.5 Storey Detached House",
     "address": "Lot No. 2547, Gong Limau, 24000 Chukai, Terengganu",
     "postcode": "24000",
@@ -79921,7 +80426,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4636",
+    "id": "4664",
     "title": "2 Storey Terrace House",
     "address": "Taman Permai, Kampung Bukit Gasing, Seberang Marang, 21600 Marang, Terengganu",
     "postcode": "21600",
@@ -79938,7 +80443,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4637",
+    "id": "4665",
     "title": "1 Storey Semi Detached House",
     "address": "Kampung Gong Pipit, Gelugur Kedai, 20050 Kuala Terengganu, Terengganu",
     "postcode": "20050",
@@ -79955,7 +80460,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4638",
+    "id": "4666",
     "title": "1 Storey Terrace House",
     "address": "Lot 12206, Kampung Gong Nangka, Taman Dato Ibrahim, 21600 Marang, Terengganu",
     "postcode": "12206",
@@ -79972,7 +80477,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4639",
+    "id": "4667",
     "title": "2 Storey Terrace House",
     "address": "MBKT-PT 33947 (51401), Taman Tembesu Perdana, Wakaf Tembesu, 21300 Kuala Terengganu, Terengganu",
     "postcode": "33947",
@@ -79989,7 +80494,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4640",
+    "id": "4668",
     "title": "1 Storey Semi Detached House",
     "address": "Jalan Tempurong, Bandar Baru Bukit Mentok, 24000 Cukai, Terengganu",
     "postcode": "24000",
@@ -80006,7 +80511,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4641",
+    "id": "4669",
     "title": "2 Storey Terrace House",
     "address": "Taman IG Pesona, Kampung Injin Gergaji, 24000 Cukai, Terengganu",
     "postcode": "24000",
@@ -80023,7 +80528,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4642",
+    "id": "4670",
     "title": "1 Storey Terrace House",
     "address": "Jalan Akasia 10, Bandar Baru Bukit Mentok, 24000 Kemaman, Terengganu",
     "postcode": "24000",
@@ -80040,7 +80545,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4643",
+    "id": "4671",
     "title": "1 Storey Semi Detached House",
     "address": "Jalan Paka-Dungun, Kampung Nyior, 23100 Paka, Terengganu",
     "postcode": "23100",
@@ -80057,7 +80562,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4644",
+    "id": "4672",
     "title": "1 Storey Semi Detached House",
     "address": "PT. 9057, Batu 3, Mukim Binjai, Taman Habeeb Satu, 24000 Kemaman, Terengganu",
     "postcode": "24000",
@@ -80074,7 +80579,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4645",
+    "id": "4673",
     "title": "1 Storey Semi Detached House",
     "address": "Lot 5963, Taman Paka Delima, Jalan Duku, 23100 Paka, Terengganu",
     "postcode": "23100",
@@ -80091,7 +80596,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4646",
+    "id": "4674",
     "title": "Terrace House",
     "address": "Lorong APPS 2/4 A5, Taman Alam Perdana, 24000 Kemaman, Terengganu",
     "postcode": "24000",
@@ -80108,7 +80613,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4647",
+    "id": "4675",
     "title": "Detached House",
     "address": "Lorong Paya Berenjut 2, Kampung Paya Berenjut, 24000 Kemaman, Terengganu",
     "postcode": "24000",
@@ -80125,7 +80630,7 @@ export const PROPERTIES: Property[] = [
     ]
   },
   {
-    "id": "4648",
+    "id": "4676",
     "title": "1 Storey Semi Detached House",
     "address": "Taman Laut 1, Jalan Kelisa, Paka, 23100, Dungun, Terengganu",
     "postcode": "23100",
